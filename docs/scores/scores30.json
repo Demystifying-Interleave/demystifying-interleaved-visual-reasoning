@@ -1,0 +1,6332 @@
+{
+ "ext_only": {
+  "ext_showo2sft4_direct": {
+   "BabyVision": 12.371134020618557,
+   "CountQA": 9.031413612565444,
+   "EmbSpatial": 50.54945054945055,
+   "FSC147": 2.689075630252101,
+   "HallusionBench": 49.316508937960045,
+   "MIHBench_count": 47.625,
+   "MMERealWorld_Lite": 25.794684731631058,
+   "MathVerse_TD": 10.65989847715736,
+   "MathVerse_VI": 9.390862944162437,
+   "MultihopSpatial": 27.133333333333333,
+   "OmniSpatial": 28.049575994781474,
+   "PixmoCount": 30.524344569288388,
+   "STARE_2d_va": 13.071895424836601,
+   "STARE_3d_va": 19.607843137254903,
+   "STARE_tangram_puzzle": 31.76691729323308,
+   "SpatialMQA": 30.390334572490705,
+   "VLMTunnel_circuit": 1.5555555555555556,
+   "VLMTunnel_scavenger": 0.4444444444444444,
+   "VisuLogic": 25.4,
+   "_errors": 1678,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ext_showo2sft4_latent": {
+   "BabyVision": 12.88659793814433,
+   "CountQA": 7.395287958115183,
+   "EmbSpatial": 50.76923076923077,
+   "FSC147": 2.773109243697479,
+   "HallusionBench": 48.89589905362776,
+   "MIHBench_count": 50.5,
+   "MMERealWorld_Lite": 29.129755080771236,
+   "MathVerse_TD": 16.243654822335024,
+   "MathVerse_VI": 11.548223350253807,
+   "MultihopSpatial": 27.2,
+   "OmniSpatial": 31.050228310502284,
+   "PixmoCount": 27.153558052434455,
+   "STARE_2d_va": 13.72549019607843,
+   "STARE_3d_va": 21.241830065359476,
+   "STARE_tangram_puzzle": 29.32330827067669,
+   "SpatialMQA": 31.78438661710037,
+   "VLMTunnel_circuit": 0.6666666666666666,
+   "VLMTunnel_scavenger": 7.333333333333333,
+   "VisuLogic": 25.2,
+   "_errors": 2459,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ext_showo2sft4_standard": {
+   "BabyVision": 12.628865979381443,
+   "CountQA": 7.329842931937173,
+   "EmbSpatial": 49.862637362637365,
+   "FSC147": 2.9411764705882355,
+   "HallusionBench": 50.05257623554154,
+   "MIHBench_count": 49.25,
+   "MMERealWorld_Lite": 27.9833246482543,
+   "MathVerse_TD": 12.817258883248732,
+   "MathVerse_VI": 9.390862944162437,
+   "MultihopSpatial": 26.333333333333332,
+   "OmniSpatial": 31.11545988258317,
+   "PixmoCount": 28.83895131086142,
+   "STARE_2d_va": 11.437908496732026,
+   "STARE_3d_va": 19.281045751633986,
+   "STARE_tangram_puzzle": 27.63157894736842,
+   "SpatialMQA": 30.66914498141264,
+   "VLMTunnel_circuit": 2.4444444444444446,
+   "VLMTunnel_scavenger": 8.666666666666666,
+   "VisuLogic": 25.7,
+   "_errors": 0,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ext_vilausft4_direct": {
+   "BabyVision": 8.762886597938145,
+   "CountQA": 3.992146596858639,
+   "EmbSpatial": 38.543956043956044,
+   "FSC147": 0.25210084033613445,
+   "HallusionBench": 50.36803364879075,
+   "MIHBench_count": 49.625,
+   "MMERealWorld_Lite": 24.491922876498176,
+   "MathVerse_TD": 15.609137055837563,
+   "MathVerse_VI": 15.609137055837563,
+   "MultihopSpatial": 20.4,
+   "OmniSpatial": 26.875407697325507,
+   "PixmoCount": 8.98876404494382,
+   "STARE_2d_va": 21.241830065359476,
+   "STARE_3d_va": 23.856209150326798,
+   "STARE_tangram_puzzle": 51.8796992481203,
+   "SpatialMQA": 24.070631970260223,
+   "VLMTunnel_circuit": 8.444444444444445,
+   "VLMTunnel_scavenger": 9.333333333333334,
+   "VisuLogic": 26.7,
+   "_errors": 0,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ext_vilausft4_latent": {
+   "BabyVision": 10.56701030927835,
+   "CountQA": 4.18848167539267,
+   "EmbSpatial": 37.142857142857146,
+   "FSC147": 0.42016806722689076,
+   "HallusionBench": 46.056782334384856,
+   "MIHBench_count": 48.125,
+   "MMERealWorld_Lite": 24.075039082855653,
+   "MathVerse_TD": 13.578680203045685,
+   "MathVerse_VI": 14.213197969543147,
+   "MultihopSpatial": 19.133333333333333,
+   "OmniSpatial": 25.831702544031312,
+   "PixmoCount": 11.235955056179776,
+   "STARE_2d_va": 17.973856209150327,
+   "STARE_3d_va": 18.627450980392158,
+   "STARE_tangram_puzzle": 49.43609022556391,
+   "SpatialMQA": 19.702602230483272,
+   "VLMTunnel_circuit": 6.0,
+   "VLMTunnel_scavenger": 9.11111111111111,
+   "VisuLogic": 25.4,
+   "_errors": 0,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ext_vilausft4_standard": {
+   "BabyVision": 9.02061855670103,
+   "CountQA": 4.319371727748691,
+   "EmbSpatial": 36.620879120879124,
+   "FSC147": 0.16806722689075632,
+   "HallusionBench": 45.63617245005258,
+   "MIHBench_count": 48.625,
+   "MMERealWorld_Lite": 24.283480979676916,
+   "MathVerse_TD": 12.436548223350254,
+   "MathVerse_VI": 12.690355329949238,
+   "MultihopSpatial": 17.0,
+   "OmniSpatial": 26.679712981082844,
+   "PixmoCount": 11.04868913857678,
+   "STARE_2d_va": 18.30065359477124,
+   "STARE_3d_va": 17.320261437908496,
+   "STARE_tangram_puzzle": 48.68421052631579,
+   "SpatialMQA": 18.680297397769518,
+   "VLMTunnel_circuit": 6.0,
+   "VLMTunnel_scavenger": 8.444444444444445,
+   "VisuLogic": 28.0,
+   "_errors": 1424,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  }
+ },
+ "inspire": {
+  "BLK_d": {
+   "BLINK": 61.3361388742767,
+   "BLINK_Jigsaw": 76.66666666666667,
+   "BabyVision": 13.402061855670103,
+   "CV-Bench-2D": 77.8164116828929,
+   "CV-Bench-3D": 82.08333333333333,
+   "ChartQA_h_bar": 31.756756756756758,
+   "ChartQA_v_bar": 29.319371727748692,
+   "CountQA": 30.039267015706805,
+   "EmbSpatial": 59.83516483516483,
+   "FSC147": 12.100840336134453,
+   "HallusionBench": 64.56361724500526,
+   "MIHBench_count": 56.125,
+   "MMERealWorld_Lite": 37.2068785825951,
+   "MMVP": 81.0,
+   "MathVerse_TD": 56.598984771573605,
+   "MathVerse_VI": 52.53807106598985,
+   "MultihopSpatial": 16.666666666666668,
+   "OmniSpatial": 42.07436399217221,
+   "PixmoCount": 59.36329588014981,
+   "SAT_circular": 64.66666666666667,
+   "STARE_2d_va": 38.23529411764706,
+   "STARE_3d_va": 41.1764705882353,
+   "STARE_tangram_puzzle": 53.19548872180451,
+   "SpatialMQA": 36.059479553903344,
+   "VLMTunnel_circuit": 20.22222222222222,
+   "VLMTunnel_scavenger": 10.666666666666666,
+   "VSP_maze": 11.5,
+   "VStarBench": 67.01570680628272,
+   "VisPuzzle": 84.5,
+   "VisuLogic": 36.3,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "BLK_s": {
+   "BLINK": 54.234613361388746,
+   "BLINK_Jigsaw": 56.0,
+   "BabyVision": 14.43298969072165,
+   "CV-Bench-2D": 77.88595271210013,
+   "CV-Bench-3D": 81.25,
+   "ChartQA_h_bar": 78.6036036036036,
+   "ChartQA_v_bar": 80.36649214659685,
+   "CountQA": 24.80366492146597,
+   "EmbSpatial": 68.76373626373626,
+   "FSC147": 10.92436974789916,
+   "HallusionBench": 69.4006309148265,
+   "MIHBench_count": 60.625,
+   "MMERealWorld_Lite": 44.18968212610735,
+   "MMVP": 80.0,
+   "MathVerse_TD": 66.37055837563452,
+   "MathVerse_VI": 60.27918781725889,
+   "MultihopSpatial": 38.86666666666667,
+   "OmniSpatial": 44.487932159165034,
+   "PixmoCount": 51.49812734082397,
+   "SAT_circular": 58.666666666666664,
+   "STARE_2d_va": 34.967320261437905,
+   "STARE_3d_va": 34.64052287581699,
+   "STARE_tangram_puzzle": 53.7593984962406,
+   "SpatialMQA": 44.33085501858736,
+   "VLMTunnel_circuit": 16.444444444444443,
+   "VLMTunnel_scavenger": 10.222222222222221,
+   "VSP_maze": 52.166666666666664,
+   "VStarBench": 62.303664921465966,
+   "VisPuzzle": 84.75,
+   "VisuLogic": 32.6,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "HO_d": {
+   "BLINK": 62.2304050499737,
+   "BLINK_Jigsaw": 76.66666666666667,
+   "BabyVision": 15.463917525773196,
+   "CV-Bench-2D": 76.91237830319889,
+   "CV-Bench-3D": 83.91666666666667,
+   "ChartQA_h_bar": 23.1981981981982,
+   "ChartQA_v_bar": 27.225130890052355,
+   "CountQA": 28.664921465968586,
+   "EmbSpatial": 57.88461538461539,
+   "FSC147": 12.857142857142858,
+   "HallusionBench": 60.35751840168244,
+   "MIHBench_count": 55.625,
+   "MMERealWorld_Lite": 31.474726420010423,
+   "MMVP": 79.33333333333333,
+   "MathVerse_TD": 58.629441624365484,
+   "MathVerse_VI": 49.23857868020305,
+   "MultihopSpatial": 13.733333333333333,
+   "OmniSpatial": 39.13894324853229,
+   "PixmoCount": 60.29962546816479,
+   "SAT_circular": 64.66666666666667,
+   "STARE_2d_va": 35.294117647058826,
+   "STARE_3d_va": 36.27450980392157,
+   "STARE_tangram_puzzle": 53.57142857142857,
+   "SpatialMQA": 33.27137546468401,
+   "VLMTunnel_circuit": 22.0,
+   "VLMTunnel_scavenger": 13.555555555555555,
+   "VSP_maze": 5.0,
+   "VStarBench": 61.2565445026178,
+   "VisPuzzle": 84.25,
+   "VisuLogic": 37.6,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "HO_s": {
+   "BLINK": 58.86375591793793,
+   "BLINK_Jigsaw": 72.0,
+   "BabyVision": 13.65979381443299,
+   "CV-Bench-2D": 79.13769123783032,
+   "CV-Bench-3D": 83.5,
+   "ChartQA_h_bar": 76.57657657657657,
+   "ChartQA_v_bar": 80.6282722513089,
+   "CountQA": 26.63612565445026,
+   "EmbSpatial": 68.98351648351648,
+   "FSC147": 11.176470588235293,
+   "HallusionBench": 69.50578338590957,
+   "MIHBench_count": 71.875,
+   "MMERealWorld_Lite": 46.48254299114122,
+   "MMVP": 80.33333333333333,
+   "MathVerse_TD": 67.13197969543147,
+   "MathVerse_VI": 60.786802030456855,
+   "MultihopSpatial": 37.06666666666667,
+   "OmniSpatial": 46.44487932159165,
+   "PixmoCount": 55.056179775280896,
+   "SAT_circular": 66.33333333333333,
+   "STARE_2d_va": 40.52287581699346,
+   "STARE_3d_va": 41.830065359477125,
+   "STARE_tangram_puzzle": 57.70676691729323,
+   "SpatialMQA": 43.58736059479554,
+   "VLMTunnel_circuit": 19.555555555555557,
+   "VLMTunnel_scavenger": 12.444444444444445,
+   "VSP_maze": 69.83333333333333,
+   "VStarBench": 63.87434554973822,
+   "VisPuzzle": 80.0,
+   "VisuLogic": 32.5,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "MEAN_d": {
+   "BLINK": 60.862703840084166,
+   "BLINK_Jigsaw": 69.33333333333333,
+   "BabyVision": 17.010309278350515,
+   "CV-Bench-2D": 75.31293463143254,
+   "CV-Bench-3D": 82.16666666666667,
+   "ChartQA_h_bar": 31.08108108108108,
+   "ChartQA_v_bar": 36.38743455497382,
+   "CountQA": 24.607329842931936,
+   "EmbSpatial": 61.92307692307692,
+   "FSC147": 11.008403361344538,
+   "HallusionBench": 55.41535226077813,
+   "MIHBench_count": 55.125,
+   "MMERealWorld_Lite": 35.69567483064096,
+   "MMVP": 79.33333333333333,
+   "MathVerse_TD": 56.7258883248731,
+   "MathVerse_VI": 52.28426395939086,
+   "MultihopSpatial": 15.266666666666667,
+   "OmniSpatial": 42.987606001304634,
+   "PixmoCount": 58.42696629213483,
+   "SAT_circular": 62.666666666666664,
+   "STARE_2d_va": 36.60130718954248,
+   "STARE_3d_va": 41.1764705882353,
+   "STARE_tangram_puzzle": 53.19548872180451,
+   "SpatialMQA": 35.4089219330855,
+   "VLMTunnel_circuit": 18.88888888888889,
+   "VLMTunnel_scavenger": 7.777777777777778,
+   "VSP_maze": 14.833333333333334,
+   "VStarBench": 55.49738219895288,
+   "VisPuzzle": 85.0,
+   "VisuLogic": 37.6,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "MEAN_s": {
+   "BLINK": 56.91741188847975,
+   "BLINK_Jigsaw": 59.333333333333336,
+   "BabyVision": 14.43298969072165,
+   "CV-Bench-2D": 78.99860917941585,
+   "CV-Bench-3D": 82.08333333333333,
+   "ChartQA_h_bar": 77.47747747747748,
+   "ChartQA_v_bar": 85.6020942408377,
+   "CountQA": 27.486910994764397,
+   "EmbSpatial": 67.99450549450549,
+   "FSC147": 10.0,
+   "HallusionBench": 68.03364879074658,
+   "MIHBench_count": 67.25,
+   "MMERealWorld_Lite": 44.60656591974987,
+   "MMVP": 76.66666666666667,
+   "MathVerse_TD": 66.11675126903553,
+   "MathVerse_VI": 60.53299492385787,
+   "MultihopSpatial": 39.13333333333333,
+   "OmniSpatial": 45.596868884540115,
+   "PixmoCount": 53.745318352059925,
+   "SAT_circular": 64.33333333333333,
+   "STARE_2d_va": 40.849673202614376,
+   "STARE_3d_va": 45.42483660130719,
+   "STARE_tangram_puzzle": 56.203007518796994,
+   "SpatialMQA": 42.00743494423792,
+   "VLMTunnel_circuit": 20.22222222222222,
+   "VLMTunnel_scavenger": 12.88888888888889,
+   "VSP_maze": 54.666666666666664,
+   "VStarBench": 67.01570680628272,
+   "VisPuzzle": 82.5,
+   "VisuLogic": 32.1,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "RO_d": {
+   "BLINK": 59.70541820094687,
+   "BLINK_Jigsaw": 73.33333333333333,
+   "BabyVision": 13.65979381443299,
+   "CV-Bench-2D": 75.31293463143254,
+   "CV-Bench-3D": 81.58333333333333,
+   "ChartQA_h_bar": 25.225225225225227,
+   "ChartQA_v_bar": 29.842931937172775,
+   "CountQA": 27.55235602094241,
+   "EmbSpatial": 57.77472527472528,
+   "FSC147": 11.764705882352942,
+   "HallusionBench": 59.516298633017875,
+   "MIHBench_count": 61.75,
+   "MMERealWorld_Lite": 35.435122459614384,
+   "MMVP": 79.66666666666667,
+   "MathVerse_TD": 56.09137055837564,
+   "MathVerse_VI": 52.53807106598985,
+   "MultihopSpatial": 14.466666666666667,
+   "OmniSpatial": 41.0958904109589,
+   "PixmoCount": 57.11610486891386,
+   "SAT_circular": 66.66666666666667,
+   "STARE_2d_va": 35.294117647058826,
+   "STARE_3d_va": 36.60130718954248,
+   "STARE_tangram_puzzle": 54.51127819548872,
+   "SpatialMQA": 30.483271375464685,
+   "VLMTunnel_circuit": 22.22222222222222,
+   "VLMTunnel_scavenger": 11.333333333333334,
+   "VSP_maze": 2.8333333333333335,
+   "VStarBench": 64.3979057591623,
+   "VisPuzzle": 83.25,
+   "VisuLogic": 36.3,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "RO_s": {
+   "BLINK": 60.38926880589164,
+   "BLINK_Jigsaw": 64.66666666666667,
+   "BabyVision": 15.206185567010309,
+   "CV-Bench-2D": 76.4951321279555,
+   "CV-Bench-3D": 82.58333333333333,
+   "ChartQA_h_bar": 78.15315315315316,
+   "ChartQA_v_bar": 81.67539267015707,
+   "CountQA": 22.971204188481675,
+   "EmbSpatial": 67.08791208791209,
+   "FSC147": 9.243697478991596,
+   "HallusionBench": 67.6130389064143,
+   "MIHBench_count": 69.0,
+   "MMERealWorld_Lite": 41.53204794163627,
+   "MMVP": 81.0,
+   "MathVerse_TD": 65.1015228426396,
+   "MathVerse_VI": 61.421319796954315,
+   "MultihopSpatial": 36.8,
+   "OmniSpatial": 45.140247879973906,
+   "PixmoCount": 49.06367041198502,
+   "SAT_circular": 66.33333333333333,
+   "STARE_2d_va": 39.21568627450981,
+   "STARE_3d_va": 48.36601307189542,
+   "STARE_tangram_puzzle": 54.13533834586466,
+   "SpatialMQA": 44.33085501858736,
+   "VLMTunnel_circuit": 20.0,
+   "VLMTunnel_scavenger": 11.333333333333334,
+   "VSP_maze": 19.166666666666668,
+   "VStarBench": 62.303664921465966,
+   "VisPuzzle": 84.75,
+   "VisuLogic": 31.8,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "T1_d": {
+   "BLINK": 62.177801157285636,
+   "BLINK_Jigsaw": 78.66666666666667,
+   "BabyVision": 15.206185567010309,
+   "CV-Bench-2D": 76.91237830319889,
+   "CV-Bench-3D": 84.16666666666667,
+   "ChartQA_h_bar": 27.027027027027028,
+   "ChartQA_v_bar": 34.29319371727749,
+   "CountQA": 28.534031413612567,
+   "EmbSpatial": 55.96153846153846,
+   "FSC147": 12.352941176470589,
+   "HallusionBench": 64.35331230283911,
+   "MIHBench_count": 49.375,
+   "MMERealWorld_Lite": 30.328295987493487,
+   "MMVP": 80.66666666666667,
+   "MathVerse_TD": 57.36040609137056,
+   "MathVerse_VI": 53.68020304568528,
+   "MultihopSpatial": 16.2,
+   "OmniSpatial": 40.63926940639269,
+   "PixmoCount": 61.048689138576776,
+   "SAT_circular": 67.33333333333333,
+   "STARE_2d_va": 39.21568627450981,
+   "STARE_3d_va": 36.928104575163395,
+   "STARE_tangram_puzzle": 53.00751879699248,
+   "SpatialMQA": 31.319702602230482,
+   "VLMTunnel_circuit": 20.88888888888889,
+   "VLMTunnel_scavenger": 12.666666666666666,
+   "VSP_maze": 2.0,
+   "VStarBench": 63.87434554973822,
+   "VisPuzzle": 84.5,
+   "VisuLogic": 36.6,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "T1_s": {
+   "BLINK": 59.23198316675434,
+   "BLINK_Jigsaw": 68.0,
+   "BabyVision": 13.402061855670103,
+   "CV-Bench-2D": 79.13769123783032,
+   "CV-Bench-3D": 83.25,
+   "ChartQA_h_bar": 79.50450450450451,
+   "ChartQA_v_bar": 81.41361256544502,
+   "CountQA": 27.356020942408378,
+   "EmbSpatial": 67.85714285714286,
+   "FSC147": 12.268907563025211,
+   "HallusionBench": 69.92639327024185,
+   "MIHBench_count": 66.875,
+   "MMERealWorld_Lite": 45.49244398124023,
+   "MMVP": 80.66666666666667,
+   "MathVerse_TD": 64.84771573604061,
+   "MathVerse_VI": 59.01015228426396,
+   "MultihopSpatial": 39.2,
+   "OmniSpatial": 43.31376386170907,
+   "PixmoCount": 53.37078651685393,
+   "SAT_circular": 63.333333333333336,
+   "STARE_2d_va": 35.947712418300654,
+   "STARE_3d_va": 44.77124183006536,
+   "STARE_tangram_puzzle": 57.89473684210526,
+   "SpatialMQA": 44.60966542750929,
+   "VLMTunnel_circuit": 18.88888888888889,
+   "VLMTunnel_scavenger": 12.666666666666666,
+   "VSP_maze": 55.333333333333336,
+   "VStarBench": 61.78010471204188,
+   "VisPuzzle": 82.5,
+   "VisuLogic": 30.1,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "TM_d": {
+   "BLINK": 62.388216728037875,
+   "BLINK_Jigsaw": 71.33333333333333,
+   "BabyVision": 16.49484536082474,
+   "CV-Bench-2D": 77.53824756606397,
+   "CV-Bench-3D": 84.66666666666667,
+   "ChartQA_h_bar": 31.756756756756758,
+   "ChartQA_v_bar": 28.01047120418848,
+   "CountQA": 28.730366492146597,
+   "EmbSpatial": 54.752747252747255,
+   "FSC147": 12.184873949579831,
+   "HallusionBench": 66.14090431125132,
+   "MIHBench_count": 52.0,
+   "MMERealWorld_Lite": 30.74517978113601,
+   "MMVP": 81.0,
+   "MathVerse_TD": 58.121827411167516,
+   "MathVerse_VI": 52.79187817258883,
+   "MultihopSpatial": 12.533333333333333,
+   "OmniSpatial": 41.48727984344423,
+   "PixmoCount": 63.48314606741573,
+   "SAT_circular": 62.333333333333336,
+   "STARE_2d_va": 40.52287581699346,
+   "STARE_3d_va": 42.810457516339866,
+   "STARE_tangram_puzzle": 53.19548872180451,
+   "SpatialMQA": 37.174721189591075,
+   "VLMTunnel_circuit": 22.0,
+   "VLMTunnel_scavenger": 12.222222222222221,
+   "VSP_maze": 2.3333333333333335,
+   "VStarBench": 63.35078534031414,
+   "VisPuzzle": 78.5,
+   "VisuLogic": 36.2,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "TM_s": {
+   "BLINK": 59.60021041557075,
+   "BLINK_Jigsaw": 70.66666666666667,
+   "BabyVision": 15.721649484536082,
+   "CV-Bench-2D": 79.13769123783032,
+   "CV-Bench-3D": 82.16666666666667,
+   "ChartQA_h_bar": 77.47747747747748,
+   "ChartQA_v_bar": 82.19895287958116,
+   "CountQA": 27.028795811518325,
+   "EmbSpatial": 68.68131868131869,
+   "FSC147": 12.436974789915967,
+   "HallusionBench": 69.08517350157729,
+   "MIHBench_count": 52.125,
+   "MMERealWorld_Lite": 44.971339239187074,
+   "MMVP": 77.0,
+   "MathVerse_TD": 69.79695431472081,
+   "MathVerse_VI": 61.16751269035533,
+   "MultihopSpatial": 37.733333333333334,
+   "OmniSpatial": 46.05348988910633,
+   "PixmoCount": 53.37078651685393,
+   "SAT_circular": 63.333333333333336,
+   "STARE_2d_va": 42.48366013071895,
+   "STARE_3d_va": 50.98039215686274,
+   "STARE_tangram_puzzle": 62.03007518796993,
+   "SpatialMQA": 46.09665427509294,
+   "VLMTunnel_circuit": 16.444444444444443,
+   "VLMTunnel_scavenger": 13.11111111111111,
+   "VSP_maze": 73.33333333333333,
+   "VStarBench": 64.3979057591623,
+   "VisPuzzle": 78.0,
+   "VisuLogic": 30.2,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "ans_d": {
+   "BLINK": 57.653866386112576,
+   "BLINK_Jigsaw": 82.0,
+   "BabyVision": 10.56701030927835,
+   "CV-Bench-2D": 78.02503477051461,
+   "CV-Bench-3D": 76.5,
+   "ChartQA_h_bar": 66.21621621621621,
+   "ChartQA_v_bar": 72.77486910994764,
+   "CountQA": 20.418848167539267,
+   "EmbSpatial": 64.28571428571429,
+   "FSC147": 5.46218487394958,
+   "HallusionBench": 60.672975814931654,
+   "MIHBench_count": 39.0,
+   "MMERealWorld_Lite": 42.36581552892131,
+   "MMVP": 85.0,
+   "MathVerse_TD": 38.83248730964467,
+   "MathVerse_VI": 37.69035532994924,
+   "MultihopSpatial": 24.2,
+   "OmniSpatial": 32.28962818003914,
+   "PixmoCount": 46.81647940074907,
+   "SAT_circular": 65.0,
+   "STARE_2d_va": 42.15686274509804,
+   "STARE_3d_va": 37.254901960784316,
+   "STARE_tangram_puzzle": 45.30075187969925,
+   "SpatialMQA": 23.42007434944238,
+   "VLMTunnel_circuit": 13.333333333333334,
+   "VLMTunnel_scavenger": 8.222222222222221,
+   "VSP_maze": 73.83333333333333,
+   "VStarBench": 68.58638743455498,
+   "VisPuzzle": 98.75,
+   "VisuLogic": 30.7,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "ans_s": {
+   "BLINK": 51.97264597580221,
+   "BLINK_Jigsaw": 55.333333333333336,
+   "BabyVision": 12.11340206185567,
+   "CV-Bench-2D": 77.39916550764951,
+   "CV-Bench-3D": 76.08333333333333,
+   "ChartQA_h_bar": 65.54054054054055,
+   "ChartQA_v_bar": 73.03664921465969,
+   "CountQA": 21.20418848167539,
+   "EmbSpatial": 63.65384615384615,
+   "FSC147": 5.630252100840337,
+   "HallusionBench": 61.09358569926393,
+   "MIHBench_count": 40.125,
+   "MMERealWorld_Lite": 42.782699322563836,
+   "MMVP": 84.33333333333333,
+   "MathVerse_TD": 38.83248730964467,
+   "MathVerse_VI": 37.18274111675127,
+   "MultihopSpatial": 23.466666666666665,
+   "OmniSpatial": 34.11611219830398,
+   "PixmoCount": 49.250936329588015,
+   "SAT_circular": 59.333333333333336,
+   "STARE_2d_va": 34.967320261437905,
+   "STARE_3d_va": 34.967320261437905,
+   "STARE_tangram_puzzle": 44.92481203007519,
+   "SpatialMQA": 21.00371747211896,
+   "VLMTunnel_circuit": 14.222222222222221,
+   "VLMTunnel_scavenger": 8.222222222222221,
+   "VSP_maze": 72.0,
+   "VStarBench": 66.49214659685863,
+   "VisPuzzle": 98.5,
+   "VisuLogic": 29.7,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "clean_d": {
+   "BLINK": 62.177801157285636,
+   "BLINK_Jigsaw": 86.66666666666667,
+   "BabyVision": 17.52577319587629,
+   "CV-Bench-2D": 76.0778859527121,
+   "CV-Bench-3D": 84.25,
+   "ChartQA_h_bar": 65.54054054054055,
+   "ChartQA_v_bar": 73.56020942408377,
+   "CountQA": 24.541884816753928,
+   "EmbSpatial": 65.38461538461539,
+   "FSC147": 9.327731092436975,
+   "HallusionBench": 68.55941114616193,
+   "MIHBench_count": 66.5,
+   "MMERealWorld_Lite": 44.398124022928606,
+   "MMVP": 81.66666666666667,
+   "MathVerse_TD": 60.025380710659896,
+   "MathVerse_VI": 52.91878172588832,
+   "MultihopSpatial": 38.2,
+   "OmniSpatial": 46.183953033268104,
+   "PixmoCount": 50.749063670411985,
+   "SAT_circular": 61.666666666666664,
+   "STARE_2d_va": 41.1764705882353,
+   "STARE_3d_va": 41.50326797385621,
+   "STARE_tangram_puzzle": 51.69172932330827,
+   "SpatialMQA": 43.95910780669145,
+   "VLMTunnel_circuit": 18.666666666666668,
+   "VLMTunnel_scavenger": 10.88888888888889,
+   "VSP_maze": 23.833333333333332,
+   "VStarBench": 64.92146596858639,
+   "VisPuzzle": 83.0,
+   "VisuLogic": 37.2,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "clean_s": {
+   "BLINK": 51.130983692793265,
+   "BLINK_Jigsaw": 47.333333333333336,
+   "BabyVision": 14.43298969072165,
+   "CV-Bench-2D": 78.85952712100139,
+   "CV-Bench-3D": 80.66666666666667,
+   "ChartQA_h_bar": 78.15315315315316,
+   "ChartQA_v_bar": 83.7696335078534,
+   "CountQA": 26.43979057591623,
+   "EmbSpatial": 67.6923076923077,
+   "FSC147": 10.588235294117647,
+   "HallusionBench": 69.71608832807571,
+   "MIHBench_count": 70.0,
+   "MMERealWorld_Lite": 47.21208963001563,
+   "MMVP": 78.66666666666667,
+   "MathVerse_TD": 65.98984771573605,
+   "MathVerse_VI": 58.121827411167516,
+   "MultihopSpatial": 36.333333333333336,
+   "OmniSpatial": 44.81409001956947,
+   "PixmoCount": 52.247191011235955,
+   "SAT_circular": 59.0,
+   "STARE_2d_va": 30.718954248366014,
+   "STARE_3d_va": 32.02614379084967,
+   "STARE_tangram_puzzle": 59.58646616541353,
+   "SpatialMQA": 43.30855018587361,
+   "VLMTunnel_circuit": 20.444444444444443,
+   "VLMTunnel_scavenger": 9.11111111111111,
+   "VSP_maze": 55.166666666666664,
+   "VStarBench": 62.82722513089005,
+   "VisPuzzle": 82.75,
+   "VisuLogic": 33.9,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "noimg_d": {
+   "BLINK": 62.335612835349814,
+   "BLINK_Jigsaw": 81.33333333333333,
+   "BabyVision": 14.43298969072165,
+   "CV-Bench-2D": 74.89568845618915,
+   "CV-Bench-3D": 82.75,
+   "ChartQA_h_bar": 42.11711711711712,
+   "ChartQA_v_bar": 45.287958115183244,
+   "CountQA": 28.468586387434556,
+   "EmbSpatial": 55.989010989010985,
+   "FSC147": 11.512605042016807,
+   "HallusionBench": 70.87276550998949,
+   "MIHBench_count": 61.25,
+   "MMERealWorld_Lite": 35.90411672746222,
+   "MMVP": 81.0,
+   "MathVerse_TD": 62.055837563451774,
+   "MathVerse_VI": 54.31472081218274,
+   "MultihopSpatial": 26.333333333333332,
+   "OmniSpatial": 43.44422700587084,
+   "PixmoCount": 56.17977528089887,
+   "SAT_circular": 63.0,
+   "STARE_2d_va": 36.27450980392157,
+   "STARE_3d_va": 46.07843137254902,
+   "STARE_tangram_puzzle": 51.50375939849624,
+   "SpatialMQA": 40.89219330855018,
+   "VLMTunnel_circuit": 21.11111111111111,
+   "VLMTunnel_scavenger": 8.0,
+   "VSP_maze": 27.666666666666668,
+   "VStarBench": 66.49214659685863,
+   "VisPuzzle": 86.25,
+   "VisuLogic": 37.4,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "noimg_s": {
+   "BLINK": 54.182009468700684,
+   "BLINK_Jigsaw": 56.666666666666664,
+   "BabyVision": 12.371134020618557,
+   "CV-Bench-2D": 77.67732962447845,
+   "CV-Bench-3D": 79.75,
+   "ChartQA_h_bar": 76.8018018018018,
+   "ChartQA_v_bar": 81.93717277486911,
+   "CountQA": 25.392670157068064,
+   "EmbSpatial": 67.66483516483517,
+   "FSC147": 10.420168067226891,
+   "HallusionBench": 69.61093585699264,
+   "MIHBench_count": 67.75,
+   "MMERealWorld_Lite": 45.07556018759771,
+   "MMVP": 79.0,
+   "MathVerse_TD": 67.76649746192894,
+   "MathVerse_VI": 63.70558375634518,
+   "MultihopSpatial": 37.266666666666666,
+   "OmniSpatial": 45.98825831702544,
+   "PixmoCount": 52.99625468164794,
+   "SAT_circular": 61.666666666666664,
+   "STARE_2d_va": 31.372549019607842,
+   "STARE_3d_va": 29.41176470588235,
+   "STARE_tangram_puzzle": 58.45864661654135,
+   "SpatialMQA": 43.95910780669145,
+   "VLMTunnel_circuit": 17.77777777777778,
+   "VLMTunnel_scavenger": 9.555555555555555,
+   "VSP_maze": 49.833333333333336,
+   "VStarBench": 60.20942408376963,
+   "VisPuzzle": 84.25,
+   "VisuLogic": 31.6,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "text_d": {
+   "BLINK": 63.17727511835876,
+   "BLINK_Jigsaw": 79.33333333333333,
+   "BabyVision": 12.88659793814433,
+   "CV-Bench-2D": 72.67037552155772,
+   "CV-Bench-3D": 81.5,
+   "ChartQA_h_bar": 59.45945945945946,
+   "ChartQA_v_bar": 70.15706806282722,
+   "CountQA": 27.61780104712042,
+   "EmbSpatial": 63.2967032967033,
+   "FSC147": 9.579831932773109,
+   "HallusionBench": 70.97791798107255,
+   "MIHBench_count": 62.25,
+   "MMERealWorld_Lite": 40.12506513809276,
+   "MMVP": 80.66666666666667,
+   "MathVerse_TD": 60.91370558375635,
+   "MathVerse_VI": 53.2994923857868,
+   "MultihopSpatial": 27.866666666666667,
+   "OmniSpatial": 47.74951076320939,
+   "PixmoCount": 56.92883895131086,
+   "SAT_circular": 64.33333333333333,
+   "STARE_2d_va": 41.1764705882353,
+   "STARE_3d_va": 43.790849673202615,
+   "STARE_tangram_puzzle": 53.7593984962406,
+   "SpatialMQA": 41.2639405204461,
+   "VLMTunnel_circuit": 18.444444444444443,
+   "VLMTunnel_scavenger": 12.0,
+   "VSP_maze": 46.5,
+   "VStarBench": 67.53926701570681,
+   "VisPuzzle": 83.25,
+   "VisuLogic": 37.7,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  },
+  "textcot": {
+   "BLINK": 61.3361388742767,
+   "BLINK_Jigsaw": 66.66666666666667,
+   "BabyVision": 16.49484536082474,
+   "CV-Bench-2D": 76.77329624478442,
+   "CV-Bench-3D": 85.08333333333333,
+   "ChartQA_h_bar": 40.990990990990994,
+   "ChartQA_v_bar": 40.83769633507853,
+   "CountQA": 27.028795811518325,
+   "EmbSpatial": 66.31868131868131,
+   "FSC147": 12.352941176470589,
+   "HallusionBench": 62.88117770767613,
+   "MIHBench_count": 48.75,
+   "MMERealWorld_Lite": 34.65346534653465,
+   "MMVP": 79.33333333333333,
+   "MathVerse_TD": 67.51269035532995,
+   "MathVerse_VI": 59.13705583756345,
+   "MultihopSpatial": 15.266666666666667,
+   "OmniSpatial": 45.40117416829746,
+   "PixmoCount": 57.86516853932584,
+   "SAT_circular": 67.0,
+   "STARE_2d_va": 40.849673202614376,
+   "STARE_3d_va": 41.1764705882353,
+   "STARE_tangram_puzzle": 52.81954887218045,
+   "SpatialMQA": 39.03345724907063,
+   "VLMTunnel_circuit": 17.555555555555557,
+   "VLMTunnel_scavenger": 11.333333333333334,
+   "VSP_maze": 2.3333333333333335,
+   "VStarBench": 62.82722513089005,
+   "VisPuzzle": 77.75,
+   "VisuLogic": 30.9,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "BabyVision": 388,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MMVP": 300,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "SAT_circular": 300,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400,
+    "VisuLogic": 1000
+   }
+  }
+ },
+ "rerun": {
+  "rerun16000_d": {
+   "BLINK": 61.441346659652815,
+   "BLINK_Jigsaw": 79.33333333333333,
+   "CV-Bench-2D": 75.59109874826147,
+   "CV-Bench-3D": 83.08333333333333,
+   "ChartQA_h_bar": 25.0,
+   "ChartQA_v_bar": 26.17801047120419,
+   "MMVP": 82.0,
+   "SAT_circular": 66.0,
+   "VSP_maze": 4.166666666666667,
+   "VStarBench": 64.92146596858639,
+   "VisPuzzle": 87.25,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "MMVP": 300,
+    "SAT_circular": 300,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400
+   }
+  },
+  "rerun16000_s": {
+   "BLINK": 58.390320883745396,
+   "BLINK_Jigsaw": 71.33333333333333,
+   "CV-Bench-2D": 78.02503477051461,
+   "CV-Bench-3D": 83.08333333333333,
+   "ChartQA_h_bar": 77.47747747747748,
+   "ChartQA_v_bar": 81.93717277486911,
+   "MMVP": 77.66666666666667,
+   "SAT_circular": 67.66666666666667,
+   "VSP_maze": 79.83333333333333,
+   "VStarBench": 63.87434554973822,
+   "VisPuzzle": 84.75,
+   "_n": {
+    "BLINK": 1901,
+    "BLINK_Jigsaw": 150,
+    "CV-Bench-2D": 1438,
+    "CV-Bench-3D": 1200,
+    "ChartQA_h_bar": 444,
+    "ChartQA_v_bar": 382,
+    "MMVP": 300,
+    "SAT_circular": 300,
+    "VSP_maze": 600,
+    "VStarBench": 191,
+    "VisPuzzle": 400
+   }
+  },
+  "rerun8000_s": {
+   "VSP_maze": 59.5,
+   "_n": {
+    "VSP_maze": 600
+   }
+  }
+ },
+ "stage1": {
+  "Bagel-7B|direct": {
+   "BLINK": 59.9,
+   "BLINK_Jigsaw": 52.0,
+   "BabyVision": 17.010309278350515,
+   "CV-Bench-2D": 75.5,
+   "CV-Bench-3D": 83.5,
+   "ChartQA_h_bar": 77.5,
+   "ChartQA_v_bar": 80.1,
+   "CountQA": 32.59162303664922,
+   "EmbSpatial": 48.214285714285715,
+   "FSC147": 13.865546218487395,
+   "HallusionBench": 66.14090431125132,
+   "MIHBench_count": 15.5,
+   "MMERealWorld_Lite": 33.350703491401774,
+   "MMVP": 81.3,
+   "MathVerse_TD": 57.10659898477157,
+   "MathVerse_VI": 51.26903553299493,
+   "MultihopSpatial": 33.266666666666666,
+   "OmniSpatial": 40.37834311806915,
+   "PixmoCount": 66.85393258426966,
+   "SAT_circular": 59.0,
+   "STARE_2d_va": 27.77777777777778,
+   "STARE_3d_va": 43.13725490196079,
+   "STARE_tangram_puzzle": 51.8796992481203,
+   "SpatialMQA": 29.36802973977695,
+   "VLMTunnel_circuit": 21.11111111111111,
+   "VLMTunnel_scavenger": 14.88888888888889,
+   "VSP_maze": 0.3,
+   "VStarBench": 70.7,
+   "VisPuzzle": 37.5,
+   "VisuLogic": 37.8,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ThinkMorph-7B|direct": {
+   "BLINK": 60.1,
+   "BLINK_Jigsaw": 70.0,
+   "BabyVision": 16.49484536082474,
+   "CV-Bench-2D": 77.5,
+   "CV-Bench-3D": 84.7,
+   "ChartQA_h_bar": 31.8,
+   "ChartQA_v_bar": 28.0,
+   "CountQA": 28.730366492146597,
+   "EmbSpatial": 54.752747252747255,
+   "FSC147": 12.184873949579831,
+   "HallusionBench": 66.14090431125132,
+   "MIHBench_count": 52.0,
+   "MMERealWorld_Lite": 30.74517978113601,
+   "MMVP": 81.0,
+   "MathVerse_TD": 58.121827411167516,
+   "MathVerse_VI": 52.79187817258883,
+   "MultihopSpatial": 12.533333333333333,
+   "OmniSpatial": 41.48727984344423,
+   "PixmoCount": 63.48314606741573,
+   "SAT_circular": 64.3,
+   "STARE_2d_va": 40.52287581699346,
+   "STARE_3d_va": 42.810457516339866,
+   "STARE_tangram_puzzle": 53.19548872180451,
+   "SpatialMQA": 37.174721189591075,
+   "VLMTunnel_circuit": 22.0,
+   "VLMTunnel_scavenger": 12.222222222222221,
+   "VSP_maze": 7.5,
+   "VStarBench": 62.8,
+   "VisPuzzle": 79.2,
+   "VisuLogic": 36.2,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ThinkMorph-7B|latent": {
+   "BLINK": 60.0,
+   "BLINK_Jigsaw": 68.0,
+   "BabyVision": 15.721649484536082,
+   "CV-Bench-2D": 79.1,
+   "CV-Bench-3D": 84.0,
+   "ChartQA_h_bar": 83.3,
+   "ChartQA_v_bar": 81.4,
+   "CountQA": 27.290575916230367,
+   "EmbSpatial": 68.04945054945055,
+   "FSC147": 10.840336134453782,
+   "HallusionBench": 68.66456361724501,
+   "MIHBench_count": 50.625,
+   "MMERealWorld_Lite": 45.336112558624286,
+   "MMVP": 79.3,
+   "MathVerse_TD": 68.2741116751269,
+   "MathVerse_VI": 61.421319796954315,
+   "MultihopSpatial": 38.06666666666667,
+   "OmniSpatial": 47.48858447488585,
+   "PixmoCount": 58.052434456928836,
+   "SAT_circular": 64.0,
+   "STARE_2d_va": 41.830065359477125,
+   "STARE_3d_va": 50.65359477124183,
+   "STARE_tangram_puzzle": 59.962406015037594,
+   "SpatialMQA": 43.12267657992565,
+   "VLMTunnel_circuit": 16.444444444444443,
+   "VLMTunnel_scavenger": 9.333333333333334,
+   "VSP_maze": 19.3,
+   "VStarBench": 64.4,
+   "VisPuzzle": 75.0,
+   "VisuLogic": 31.9,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "ThinkMorph-7B|standard": {
+   "BLINK": 60.3,
+   "BLINK_Jigsaw": 68.7,
+   "BabyVision": 15.721649484536082,
+   "CV-Bench-2D": 79.8,
+   "CV-Bench-3D": 83.8,
+   "ChartQA_h_bar": 81.3,
+   "ChartQA_v_bar": 83.2,
+   "CountQA": 27.028795811518325,
+   "EmbSpatial": 68.68131868131869,
+   "FSC147": 12.436974789915967,
+   "HallusionBench": 69.08517350157729,
+   "MIHBench_count": 52.125,
+   "MMERealWorld_Lite": 44.971339239187074,
+   "MMVP": 81.3,
+   "MathVerse_TD": 69.79695431472081,
+   "MathVerse_VI": 61.16751269035533,
+   "MultihopSpatial": 37.733333333333334,
+   "OmniSpatial": 46.05348988910633,
+   "PixmoCount": 53.37078651685393,
+   "SAT_circular": 63.0,
+   "STARE_2d_va": 42.48366013071895,
+   "STARE_3d_va": 50.98039215686274,
+   "STARE_tangram_puzzle": 62.03007518796993,
+   "SpatialMQA": 46.09665427509294,
+   "VLMTunnel_circuit": 16.444444444444443,
+   "VLMTunnel_scavenger": 13.11111111111111,
+   "VSP_maze": 37.7,
+   "VStarBench": 61.3,
+   "VisPuzzle": 77.0,
+   "VisuLogic": 30.2,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "U1-8B-MoT-SFT|direct": {
+   "BLINK": 66.9,
+   "BLINK_Jigsaw": 90.7,
+   "BabyVision": 20.876288659793815,
+   "CV-Bench-2D": 78.6,
+   "CV-Bench-3D": 91.8,
+   "ChartQA_h_bar": 77.5,
+   "ChartQA_v_bar": 80.9,
+   "CountQA": 28.206806282722514,
+   "EmbSpatial": 74.34065934065934,
+   "FSC147": 11.596638655462185,
+   "HallusionBench": 74.13249211356467,
+   "MIHBench_count": 79.625,
+   "MMERealWorld_Lite": 46.11776967170401,
+   "MMVP": 76.7,
+   "MathVerse_TD": 62.43654822335025,
+   "MathVerse_VI": 56.09137055837564,
+   "MultihopSpatial": 35.93333333333333,
+   "OmniSpatial": 47.42335290280496,
+   "PixmoCount": 58.98876404494382,
+   "SAT_circular": 79.0,
+   "STARE_2d_va": 62.091503267973856,
+   "STARE_3d_va": 67.6470588235294,
+   "STARE_tangram_puzzle": 59.21052631578947,
+   "SpatialMQA": 46.6542750929368,
+   "VLMTunnel_circuit": 20.88888888888889,
+   "VLMTunnel_scavenger": 12.444444444444445,
+   "VSP_maze": 39.0,
+   "VStarBench": 71.2,
+   "VisPuzzle": 51.8,
+   "VisuLogic": 26.3,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "U1-8B-MoT-SFT|latent": {
+   "BLINK": 62.7,
+   "BLINK_Jigsaw": 88.7,
+   "BabyVision": 17.2680412371134,
+   "CV-Bench-2D": 75.5,
+   "CV-Bench-3D": 85.5,
+   "ChartQA_h_bar": 81.8,
+   "ChartQA_v_bar": 85.9,
+   "CountQA": 14.201570680628272,
+   "EmbSpatial": 72.41758241758242,
+   "FSC147": 5.966386554621849,
+   "HallusionBench": 67.50788643533123,
+   "MIHBench_count": 71.0,
+   "MMERealWorld_Lite": 48.879624804585724,
+   "MMVP": 72.7,
+   "MathVerse_TD": 69.79695431472081,
+   "MathVerse_VI": 61.04060913705584,
+   "MultihopSpatial": 38.6,
+   "OmniSpatial": 42.922374429223744,
+   "PixmoCount": 31.273408239700373,
+   "SAT_circular": 73.3,
+   "STARE_2d_va": 57.189542483660134,
+   "STARE_3d_va": 62.091503267973856,
+   "STARE_tangram_puzzle": 49.62406015037594,
+   "SpatialMQA": 44.60966542750929,
+   "VLMTunnel_circuit": 20.22222222222222,
+   "VLMTunnel_scavenger": 9.333333333333334,
+   "VSP_maze": 38.8,
+   "VStarBench": 68.1,
+   "VisPuzzle": 50.5,
+   "VisuLogic": 23.6,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "U1-8B-MoT-SFT|native": {
+   "BLINK": 63.3,
+   "BLINK_Jigsaw": 87.3,
+   "CV-Bench-2D": 77.0,
+   "CV-Bench-3D": 87.1,
+   "ChartQA_h_bar": 80.0,
+   "ChartQA_v_bar": 85.1,
+   "MMVP": 78.7,
+   "SAT_circular": 73.0,
+   "VSP_maze": 41.5,
+   "VStarBench": 70.7,
+   "VisPuzzle": 49.0,
+   "_n": {}
+  },
+  "U1-8B-MoT-SFT|standard": {
+   "BLINK": 63.9,
+   "BLINK_Jigsaw": 88.7,
+   "BabyVision": 19.072164948453608,
+   "CV-Bench-2D": 77.4,
+   "CV-Bench-3D": 88.5,
+   "ChartQA_h_bar": 80.4,
+   "ChartQA_v_bar": 85.3,
+   "CountQA": 15.18324607329843,
+   "EmbSpatial": 70.27472527472527,
+   "FSC147": 6.974789915966387,
+   "HallusionBench": 67.92849631966351,
+   "MIHBench_count": 69.125,
+   "MMERealWorld_Lite": 49.34861907243356,
+   "MMVP": 78.0,
+   "MathVerse_TD": 70.43147208121827,
+   "MathVerse_VI": 63.3248730964467,
+   "MultihopSpatial": 38.6,
+   "OmniSpatial": 44.1617742987606,
+   "PixmoCount": 32.58426966292135,
+   "SAT_circular": 73.0,
+   "STARE_2d_va": 58.49673202614379,
+   "STARE_3d_va": 63.39869281045752,
+   "STARE_tangram_puzzle": 53.57142857142857,
+   "SpatialMQA": 46.00371747211896,
+   "VLMTunnel_circuit": 17.11111111111111,
+   "VLMTunnel_scavenger": 9.333333333333334,
+   "VSP_maze": 41.0,
+   "VStarBench": 68.6,
+   "VisPuzzle": 48.0,
+   "VisuLogic": 23.4,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "U1-8B-MoT|latent": {
+   "BLINK": 64.7,
+   "BLINK_Jigsaw": 90.0,
+   "CV-Bench-2D": 76.0,
+   "CV-Bench-3D": 88.6,
+   "ChartQA_h_bar": 78.2,
+   "ChartQA_v_bar": 84.8,
+   "MMVP": 77.0,
+   "SAT_circular": 72.7,
+   "VSP_maze": 36.5,
+   "VStarBench": 69.6,
+   "VisPuzzle": 52.5,
+   "_n": {}
+  },
+  "U1-8B-MoT|standard": {
+   "BLINK": 64.9,
+   "BLINK_Jigsaw": 90.0,
+   "CV-Bench-2D": 78.0,
+   "CV-Bench-3D": 89.2,
+   "ChartQA_h_bar": 81.5,
+   "ChartQA_v_bar": 85.1,
+   "MMVP": 78.3,
+   "SAT_circular": 74.7,
+   "VSP_maze": 42.0,
+   "VStarBench": 68.1,
+   "VisPuzzle": 49.2,
+   "_n": {}
+  },
+  "U1-A3B-MoT|direct": {
+   "BLINK": 66.8,
+   "BLINK_Jigsaw": 84.0,
+   "CV-Bench-2D": 81.2,
+   "CV-Bench-3D": 90.8,
+   "ChartQA_h_bar": 76.6,
+   "ChartQA_v_bar": 82.2,
+   "MMVP": 77.7,
+   "SAT_circular": 77.7,
+   "VSP_maze": 1.8,
+   "VStarBench": 73.8,
+   "VisPuzzle": 55.2,
+   "_n": {}
+  },
+  "U1-Interleaved|direct": {
+   "BLINK": 66.0,
+   "BLINK_Jigsaw": 96.7,
+   "BabyVision": 17.010309278350515,
+   "CV-Bench-2D": 77.9,
+   "CV-Bench-3D": 90.3,
+   "ChartQA_h_bar": 73.7,
+   "ChartQA_v_bar": 82.2,
+   "CountQA": 25.26178010471204,
+   "EmbSpatial": 75.65934065934066,
+   "FSC147": 9.663865546218487,
+   "HallusionBench": 70.13669821240799,
+   "MIHBench_count": 75.125,
+   "MMERealWorld_Lite": 46.84731631057843,
+   "MMVP": 78.0,
+   "MathVerse_TD": 61.421319796954315,
+   "MathVerse_VI": 53.934010152284266,
+   "MultihopSpatial": 35.06666666666667,
+   "OmniSpatial": 44.74885844748859,
+   "PixmoCount": 57.30337078651685,
+   "SAT_circular": 79.7,
+   "STARE_2d_va": 54.90196078431372,
+   "STARE_3d_va": 63.071895424836605,
+   "STARE_tangram_puzzle": 59.3984962406015,
+   "SpatialMQA": 44.98141263940521,
+   "VLMTunnel_circuit": 19.77777777777778,
+   "VLMTunnel_scavenger": 8.222222222222221,
+   "VSP_maze": 35.3,
+   "VStarBench": 71.7,
+   "VisPuzzle": 51.5,
+   "VisuLogic": 27.8,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "U1-Interleaved|latent": {
+   "BLINK": 61.1,
+   "BLINK_Jigsaw": 94.7,
+   "CV-Bench-2D": 74.5,
+   "CV-Bench-3D": 86.8,
+   "ChartQA_h_bar": 79.5,
+   "ChartQA_v_bar": 84.0,
+   "MMVP": 73.0,
+   "SAT_circular": 72.7,
+   "VSP_maze": 34.2,
+   "VStarBench": 70.2,
+   "VisPuzzle": 49.0,
+   "_n": {}
+  },
+  "U1-Interleaved|standard": {
+   "BLINK": 62.3,
+   "BLINK_Jigsaw": 96.0,
+   "CV-Bench-2D": 76.0,
+   "CV-Bench-3D": 89.2,
+   "ChartQA_h_bar": 80.0,
+   "ChartQA_v_bar": 85.6,
+   "MMVP": 75.3,
+   "SAT_circular": 75.0,
+   "VSP_maze": 35.8,
+   "VStarBench": 66.5,
+   "VisPuzzle": 50.8,
+   "_n": {}
+  },
+  "U1.5-8B-MoT|direct": {
+   "BLINK": 65.1,
+   "BLINK_Jigsaw": 90.7,
+   "BabyVision": 19.84536082474227,
+   "CV-Bench-2D": 80.0,
+   "CV-Bench-3D": 91.7,
+   "ChartQA_h_bar": 76.1,
+   "ChartQA_v_bar": 83.2,
+   "CountQA": 24.73821989528796,
+   "EmbSpatial": 74.25824175824175,
+   "FSC147": 7.563025210084033,
+   "HallusionBench": 70.55730809674027,
+   "MIHBench_count": 75.25,
+   "MMERealWorld_Lite": 51.43303804064617,
+   "MMVP": 78.0,
+   "MathVerse_TD": 63.19796954314721,
+   "MathVerse_VI": 56.598984771573605,
+   "MultihopSpatial": 35.266666666666666,
+   "OmniSpatial": 46.705805609915195,
+   "PixmoCount": 59.176029962546814,
+   "SAT_circular": 81.7,
+   "STARE_2d_va": 64.37908496732027,
+   "STARE_3d_va": 61.76470588235294,
+   "STARE_tangram_puzzle": 58.64661654135338,
+   "SpatialMQA": 47.76951672862454,
+   "VLMTunnel_circuit": 15.333333333333334,
+   "VLMTunnel_scavenger": 8.222222222222221,
+   "VSP_maze": 39.7,
+   "VStarBench": 72.2,
+   "VisPuzzle": 55.8,
+   "VisuLogic": 26.4,
+   "_n": {
+    "BabyVision": 388,
+    "CountQA": 1528,
+    "EmbSpatial": 3640,
+    "FSC147": 1190,
+    "HallusionBench": 951,
+    "MIHBench_count": 800,
+    "MMERealWorld_Lite": 1919,
+    "MathVerse_TD": 788,
+    "MathVerse_VI": 788,
+    "MultihopSpatial": 1500,
+    "OmniSpatial": 1533,
+    "PixmoCount": 534,
+    "STARE_2d_va": 306,
+    "STARE_3d_va": 306,
+    "STARE_tangram_puzzle": 532,
+    "SpatialMQA": 1076,
+    "VLMTunnel_circuit": 450,
+    "VLMTunnel_scavenger": 450,
+    "VisuLogic": 1000
+   }
+  },
+  "U1.5-8B-MoT|latent": {
+   "BLINK": 58.8,
+   "BLINK_Jigsaw": 72.7,
+   "CV-Bench-2D": 71.0,
+   "CV-Bench-3D": 87.0,
+   "ChartQA_h_bar": 66.7,
+   "ChartQA_v_bar": 72.2,
+   "MMVP": 70.3,
+   "SAT_circular": 79.0,
+   "VSP_maze": 27.0,
+   "VStarBench": 64.9,
+   "VisPuzzle": 43.8,
+   "_n": {}
+  },
+  "U1.5-8B-MoT|standard": {
+   "BLINK": 62.2,
+   "BLINK_Jigsaw": 92.0,
+   "CV-Bench-2D": 75.9,
+   "CV-Bench-3D": 89.2,
+   "ChartQA_h_bar": 76.1,
+   "ChartQA_v_bar": 82.7,
+   "MMVP": 74.0,
+   "SAT_circular": 81.0,
+   "VSP_maze": 32.8,
+   "VStarBench": 65.5,
+   "VisPuzzle": 44.5,
+   "_n": {}
+  }
+ },
+ "stage2": {
+  "ThinkMorph-7B": {
+   "BLINK": {
+    "black": [
+     -0.8,
+     0
+    ],
+    "gen": 68.2,
+    "gray": [
+     0.0,
+     0
+    ],
+    "input": [
+     3.2,
+     0
+    ],
+    "knockout": [
+     0.0,
+     0
+    ],
+    "latent": [
+     2.4,
+     0
+    ],
+    "mean": [
+     1.6,
+     0
+    ],
+    "mix_a0.25": [
+     1.6,
+     0
+    ],
+    "mix_a0.5": [
+     1.6,
+     0
+    ],
+    "n": [
+     126,
+     251
+    ],
+    "noise": [
+     0.0,
+     0
+    ],
+    "noise_s0.1": [
+     1.6,
+     0
+    ],
+    "noise_s0.25": [
+     -1.6,
+     0
+    ],
+    "noise_s0.5": [
+     3.2,
+     0
+    ],
+    "other": [
+     -4.0,
+     0
+    ],
+    "skip": [
+     0.8,
+     0
+    ],
+    "steps10": [
+     -0.8,
+     0
+    ],
+    "steps2": [
+     0.0,
+     0
+    ],
+    "steps5": [
+     2.4,
+     0
+    ]
+   },
+   "BLINK_Jigsaw": {
+    "black": [
+     2.8,
+     0
+    ],
+    "gen": 62.9,
+    "gray": [
+     5.7,
+     0
+    ],
+    "input": [
+     2.8,
+     0
+    ],
+    "knockout": [
+     2.8,
+     0
+    ],
+    "latent": [
+     5.7,
+     0
+    ],
+    "mean": [
+     2.8,
+     0
+    ],
+    "mix_a0.25": [
+     -2.9,
+     0
+    ],
+    "mix_a0.5": [
+     5.7,
+     0
+    ],
+    "n": [
+     35,
+     150
+    ],
+    "noise": [
+     5.7,
+     0
+    ],
+    "noise_s0.1": [
+     5.7,
+     0
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     -5.7,
+     0
+    ],
+    "other": [
+     -2.9,
+     0
+    ],
+    "skip": [
+     2.8,
+     0
+    ],
+    "steps10": [
+     0.0,
+     0
+    ],
+    "steps2": [
+     -5.7,
+     0
+    ],
+    "steps5": [
+     5.7,
+     0
+    ]
+   },
+   "CV-Bench-2D": {
+    "black": [
+     -2.7,
+     1
+    ],
+    "gen": 79.8,
+    "gray": [
+     -2.7,
+     1
+    ],
+    "input": [
+     -1.9,
+     0
+    ],
+    "knockout": [
+     -0.4,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     -4.7,
+     1
+    ],
+    "mix_a0.25": [
+     -0.8,
+     0
+    ],
+    "mix_a0.5": [
+     -0.8,
+     0
+    ],
+    "n": [
+     258,
+     269
+    ],
+    "noise": [
+     -2.7,
+     0
+    ],
+    "noise_s0.1": [
+     -0.4,
+     0
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     -0.4,
+     0
+    ],
+    "other": [
+     -10.9,
+     2
+    ],
+    "skip": [
+     0.4,
+     0
+    ],
+    "steps10": [
+     -1.9,
+     0
+    ],
+    "steps2": [
+     -1.5,
+     0
+    ],
+    "steps5": [
+     -0.8,
+     0
+    ]
+   },
+   "CV-Bench-3D": {
+    "black": [
+     0.6,
+     0
+    ],
+    "gen": 84.1,
+    "gray": [
+     1.2,
+     0
+    ],
+    "input": [
+     1.8,
+     0
+    ],
+    "knockout": [
+     1.2,
+     0
+    ],
+    "latent": [
+     0.6,
+     0
+    ],
+    "mean": [
+     1.2,
+     0
+    ],
+    "mix_a0.25": [
+     0.6,
+     0
+    ],
+    "mix_a0.5": [
+     2.3,
+     0
+    ],
+    "n": [
+     170,
+     200
+    ],
+    "noise": [
+     0.6,
+     0
+    ],
+    "noise_s0.1": [
+     0.6,
+     0
+    ],
+    "noise_s0.25": [
+     0.6,
+     0
+    ],
+    "noise_s0.5": [
+     -1.2,
+     0
+    ],
+    "other": [
+     -10.0,
+     1
+    ],
+    "skip": [
+     1.8,
+     0
+    ],
+    "steps10": [
+     1.2,
+     0
+    ],
+    "steps2": [
+     1.2,
+     0
+    ],
+    "steps5": [
+     1.2,
+     0
+    ]
+   },
+   "ChartQA_h_bar": {
+    "black": [
+     1.2,
+     0
+    ],
+    "gen": 76.6,
+    "gray": [
+     -0.8,
+     0
+    ],
+    "input": [
+     -1.2,
+     0
+    ],
+    "knockout": [
+     -2.8,
+     0
+    ],
+    "latent": [
+     -3.6,
+     0
+    ],
+    "mean": [
+     -1.6,
+     0
+    ],
+    "mix_a0.25": [
+     1.2,
+     0
+    ],
+    "mix_a0.5": [
+     1.6,
+     0
+    ],
+    "n": [
+     252,
+     252
+    ],
+    "noise": [
+     1.2,
+     0
+    ],
+    "noise_s0.1": [
+     -1.2,
+     0
+    ],
+    "noise_s0.25": [
+     1.6,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     -10.7,
+     2
+    ],
+    "skip": [
+     -4.0,
+     1
+    ],
+    "steps10": [
+     0.4,
+     0
+    ],
+    "steps2": [
+     0.0,
+     0
+    ],
+    "steps5": [
+     -0.8,
+     0
+    ]
+   },
+   "ChartQA_v_bar": {
+    "black": [
+     -1.0,
+     0
+    ],
+    "gen": 80.7,
+    "gray": [
+     -0.3,
+     0
+    ],
+    "input": [
+     0.0,
+     0
+    ],
+    "knockout": [
+     -4.0,
+     1
+    ],
+    "latent": [
+     -3.0,
+     0
+    ],
+    "mean": [
+     -1.7,
+     0
+    ],
+    "mix_a0.25": [
+     0.3,
+     0
+    ],
+    "mix_a0.5": [
+     -1.7,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     0.3,
+     0
+    ],
+    "noise_s0.1": [
+     -1.7,
+     0
+    ],
+    "noise_s0.25": [
+     0.7,
+     0
+    ],
+    "noise_s0.5": [
+     -0.7,
+     0
+    ],
+    "other": [
+     -7.0,
+     1
+    ],
+    "skip": [
+     -5.3,
+     1
+    ],
+    "steps10": [
+     0.7,
+     0
+    ],
+    "steps2": [
+     -0.3,
+     0
+    ],
+    "steps5": [
+     -1.3,
+     0
+    ]
+   },
+   "MMVP": {
+    "black": [
+     -0.4,
+     0
+    ],
+    "gen": 79.9,
+    "gray": [
+     0.0,
+     0
+    ],
+    "input": [
+     1.1,
+     0
+    ],
+    "knockout": [
+     -1.1,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     -2.1,
+     0
+    ],
+    "mix_a0.25": [
+     1.8,
+     0
+    ],
+    "mix_a0.5": [
+     -0.4,
+     0
+    ],
+    "n": [
+     284,
+     300
+    ],
+    "noise": [
+     -0.4,
+     0
+    ],
+    "noise_s0.1": [
+     -0.7,
+     0
+    ],
+    "noise_s0.25": [
+     0.7,
+     0
+    ],
+    "noise_s0.5": [
+     0.7,
+     0
+    ],
+    "other": [
+     -3.9,
+     0
+    ],
+    "skip": [
+     -0.7,
+     0
+    ],
+    "steps10": [
+     -1.1,
+     0
+    ],
+    "steps2": [
+     0.7,
+     0
+    ],
+    "steps5": [
+     0.7,
+     0
+    ]
+   },
+   "SAT_circular": {
+    "black": [
+     -2.5,
+     0
+    ],
+    "gen": 69.9,
+    "gray": [
+     -1.2,
+     0
+    ],
+    "input": [
+     -4.9,
+     0
+    ],
+    "knockout": [
+     -6.1,
+     1
+    ],
+    "latent": [
+     -4.3,
+     0
+    ],
+    "mean": [
+     -0.6,
+     0
+    ],
+    "mix_a0.25": [
+     -1.8,
+     0
+    ],
+    "mix_a0.5": [
+     -1.8,
+     0
+    ],
+    "n": [
+     163,
+     280
+    ],
+    "noise": [
+     -1.8,
+     0
+    ],
+    "noise_s0.1": [
+     -2.5,
+     0
+    ],
+    "noise_s0.25": [
+     -0.6,
+     0
+    ],
+    "noise_s0.5": [
+     -3.7,
+     0
+    ],
+    "other": [
+     -7.4,
+     1
+    ],
+    "skip": [
+     -5.5,
+     1
+    ],
+    "steps10": [
+     -2.5,
+     0
+    ],
+    "steps2": [
+     -3.7,
+     0
+    ],
+    "steps5": [
+     -4.9,
+     1
+    ]
+   },
+   "VSP_maze_task_main_original": {
+    "black": [
+     -17.4,
+     2
+    ],
+    "gen": 34.4,
+    "gray": [
+     -17.7,
+     2
+    ],
+    "input": [
+     -13.9,
+     2
+    ],
+    "knockout": [
+     -19.1,
+     2
+    ],
+    "latent": [
+     -16.0,
+     2
+    ],
+    "mean": [
+     -26.7,
+     2
+    ],
+    "mix_a0.25": [
+     -4.2,
+     0
+    ],
+    "mix_a0.5": [
+     0.7,
+     0
+    ],
+    "n": [
+     288,
+     300
+    ],
+    "noise": [
+     -19.5,
+     2
+    ],
+    "noise_s0.1": [
+     1.4,
+     0
+    ],
+    "noise_s0.25": [
+     1.0,
+     0
+    ],
+    "noise_s0.5": [
+     -1.1,
+     0
+    ],
+    "other": [
+     -29.5,
+     2
+    ],
+    "skip": [
+     -16.7,
+     2
+    ],
+    "steps10": [
+     0.0,
+     0
+    ],
+    "steps2": [
+     -16.3,
+     2
+    ],
+    "steps5": [
+     -14.2,
+     2
+    ]
+   },
+   "VStarBench": {
+    "black": [
+     -3.0,
+     0
+    ],
+    "gen": 66.7,
+    "gray": [
+     -4.6,
+     0
+    ],
+    "input": [
+     -6.1,
+     0
+    ],
+    "knockout": [
+     -7.6,
+     0
+    ],
+    "latent": [
+     -3.0,
+     0
+    ],
+    "mean": [
+     -9.1,
+     0
+    ],
+    "mix_a0.25": [
+     -3.0,
+     0
+    ],
+    "mix_a0.5": [
+     -10.6,
+     1
+    ],
+    "n": [
+     66,
+     66
+    ],
+    "noise": [
+     -6.1,
+     0
+    ],
+    "noise_s0.1": [
+     -3.0,
+     0
+    ],
+    "noise_s0.25": [
+     -7.6,
+     0
+    ],
+    "noise_s0.5": [
+     -3.0,
+     0
+    ],
+    "other": [
+     -3.0,
+     0
+    ],
+    "skip": [
+     -4.6,
+     0
+    ],
+    "steps10": [
+     -3.0,
+     0
+    ],
+    "steps2": [
+     -3.0,
+     0
+    ],
+    "steps5": [
+     -1.5,
+     0
+    ]
+   },
+   "VisPuzzle": {
+    "black": [
+     0.9,
+     0
+    ],
+    "gen": 75.0,
+    "gray": [
+     0.0,
+     0
+    ],
+    "input": [
+     0.0,
+     0
+    ],
+    "knockout": [
+     -2.8,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     0.9,
+     0
+    ],
+    "mix_a0.25": [
+     0.0,
+     0
+    ],
+    "mix_a0.5": [
+     -0.9,
+     0
+    ],
+    "n": [
+     108,
+     273
+    ],
+    "noise": [
+     0.0,
+     0
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     0.9,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     0.0,
+     0
+    ],
+    "skip": [
+     -0.9,
+     0
+    ],
+    "steps10": [
+     1.8,
+     0
+    ],
+    "steps2": [
+     1.8,
+     0
+    ],
+    "steps5": [
+     -0.9,
+     0
+    ]
+   }
+  },
+  "U1-8B-MoT": {
+   "BLINK": {
+    "black": [
+     -0.4,
+     0
+    ],
+    "gen": 68.12,
+    "gray": [
+     -2.2,
+     0
+    ],
+    "input": [
+     -1.3,
+     0
+    ],
+    "knockout": [
+     -1.3,
+     0
+    ],
+    "latent": [
+     -2.2,
+     0
+    ],
+    "mean": [
+     -0.9,
+     0
+    ],
+    "mix_a0.25": [
+     -2.6,
+     0
+    ],
+    "mix_a0.5": [
+     -2.6,
+     0
+    ],
+    "n": [
+     229,
+     300
+    ],
+    "noise": [
+     -2.2,
+     0
+    ],
+    "noise_s0.1": [
+     0.9,
+     0
+    ],
+    "noise_s0.25": [
+     -2.2,
+     0
+    ],
+    "noise_s0.5": [
+     -0.4,
+     0
+    ],
+    "other": [
+     -3.9,
+     0
+    ],
+    "skip": [
+     -1.7,
+     0
+    ],
+    "steps10": [
+     -1.3,
+     0
+    ],
+    "steps2": [
+     0.4,
+     0
+    ],
+    "steps5": [
+     0.9,
+     0
+    ]
+   },
+   "BLINK_Jigsaw": {
+    "black": [
+     -1.4,
+     0
+    ],
+    "gen": 90.71,
+    "gray": [
+     -2.1,
+     0
+    ],
+    "input": [
+     -3.6,
+     0
+    ],
+    "knockout": [
+     -2.1,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     -0.7,
+     0
+    ],
+    "mix_a0.25": [
+     -1.4,
+     0
+    ],
+    "mix_a0.5": [
+     -0.7,
+     0
+    ],
+    "n": [
+     140,
+     150
+    ],
+    "noise": [
+     -1.4,
+     0
+    ],
+    "noise_s0.1": [
+     -3.6,
+     0
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     -2.8,
+     0
+    ],
+    "other": [
+     -4.3,
+     0
+    ],
+    "skip": [
+     -2.8,
+     0
+    ],
+    "steps10": [
+     0.0,
+     0
+    ],
+    "steps2": [
+     0.7,
+     0
+    ],
+    "steps5": [
+     -2.1,
+     0
+    ]
+   },
+   "CV-Bench-2D": {
+    "black": [
+     2.0,
+     0
+    ],
+    "gen": 78.0,
+    "gray": [
+     1.3,
+     0
+    ],
+    "input": [
+     3.0,
+     0
+    ],
+    "knockout": [
+     1.3,
+     0
+    ],
+    "latent": [
+     1.7,
+     0
+    ],
+    "mean": [
+     2.0,
+     0
+    ],
+    "mix_a0.25": [
+     -0.7,
+     0
+    ],
+    "mix_a0.5": [
+     -0.7,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     1.0,
+     0
+    ],
+    "noise_s0.1": [
+     -1.0,
+     0
+    ],
+    "noise_s0.25": [
+     -1.0,
+     0
+    ],
+    "noise_s0.5": [
+     1.0,
+     0
+    ],
+    "other": [
+     -9.0,
+     1
+    ],
+    "skip": [
+     1.7,
+     0
+    ],
+    "steps10": [
+     0.7,
+     0
+    ],
+    "steps2": [
+     2.0,
+     0
+    ],
+    "steps5": [
+     0.0,
+     0
+    ]
+   },
+   "CV-Bench-3D": {
+    "black": [
+     0.7,
+     0
+    ],
+    "gen": 87.54,
+    "gray": [
+     0.4,
+     0
+    ],
+    "input": [
+     1.1,
+     0
+    ],
+    "knockout": [
+     -0.7,
+     0
+    ],
+    "latent": [
+     -3.9,
+     0
+    ],
+    "mean": [
+     1.8,
+     0
+    ],
+    "mix_a0.25": [
+     0.0,
+     0
+    ],
+    "mix_a0.5": [
+     0.7,
+     0
+    ],
+    "n": [
+     281,
+     300
+    ],
+    "noise": [
+     1.1,
+     0
+    ],
+    "noise_s0.1": [
+     -1.4,
+     0
+    ],
+    "noise_s0.25": [
+     0.4,
+     0
+    ],
+    "noise_s0.5": [
+     0.7,
+     0
+    ],
+    "other": [
+     0.7,
+     0
+    ],
+    "skip": [
+     -0.4,
+     0
+    ],
+    "steps10": [
+     0.7,
+     0
+    ],
+    "steps2": [
+     2.1,
+     0
+    ],
+    "steps5": [
+     0.4,
+     0
+    ]
+   },
+   "ChartQA_h_bar": {
+    "black": [
+     1.6,
+     0
+    ],
+    "gen": 80.33,
+    "gray": [
+     2.5,
+     0
+    ],
+    "input": [
+     4.1,
+     0
+    ],
+    "knockout": [
+     4.1,
+     0
+    ],
+    "latent": [
+     -5.7,
+     0
+    ],
+    "mean": [
+     2.5,
+     0
+    ],
+    "mix_a0.25": [
+     2.5,
+     0
+    ],
+    "mix_a0.5": [
+     0.8,
+     0
+    ],
+    "n": [
+     122,
+     300
+    ],
+    "noise": [
+     -0.8,
+     0
+    ],
+    "noise_s0.1": [
+     1.6,
+     0
+    ],
+    "noise_s0.25": [
+     2.5,
+     0
+    ],
+    "noise_s0.5": [
+     2.5,
+     0
+    ],
+    "other": [
+     0.0,
+     0
+    ],
+    "skip": [
+     -4.1,
+     0
+    ],
+    "steps10": [
+     0.0,
+     0
+    ],
+    "steps2": [
+     2.5,
+     0
+    ],
+    "steps5": [
+     0.8,
+     0
+    ]
+   },
+   "ChartQA_v_bar": {
+    "black": [
+     4.2,
+     0
+    ],
+    "gen": 78.17,
+    "gray": [
+     5.6,
+     1
+    ],
+    "input": [
+     4.9,
+     0
+    ],
+    "knockout": [
+     4.2,
+     0
+    ],
+    "latent": [
+     4.9,
+     0
+    ],
+    "mean": [
+     1.4,
+     0
+    ],
+    "mix_a0.25": [
+     3.5,
+     0
+    ],
+    "mix_a0.5": [
+     0.0,
+     0
+    ],
+    "n": [
+     142,
+     300
+    ],
+    "noise": [
+     4.2,
+     0
+    ],
+    "noise_s0.1": [
+     -1.4,
+     0
+    ],
+    "noise_s0.25": [
+     2.1,
+     0
+    ],
+    "noise_s0.5": [
+     3.5,
+     0
+    ],
+    "other": [
+     1.4,
+     0
+    ],
+    "skip": [
+     2.8,
+     0
+    ],
+    "steps10": [
+     4.9,
+     0
+    ],
+    "steps2": [
+     4.2,
+     0
+    ],
+    "steps5": [
+     2.8,
+     0
+    ]
+   },
+   "MMVP": {
+    "black": [
+     1.3,
+     0
+    ],
+    "gen": 77.33,
+    "gray": [
+     1.7,
+     0
+    ],
+    "input": [
+     2.7,
+     0
+    ],
+    "knockout": [
+     -2.3,
+     0
+    ],
+    "latent": [
+     -4.0,
+     0
+    ],
+    "mean": [
+     -0.3,
+     0
+    ],
+    "mix_a0.25": [
+     -2.0,
+     0
+    ],
+    "mix_a0.5": [
+     -1.0,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     -0.3,
+     0
+    ],
+    "noise_s0.1": [
+     -1.7,
+     0
+    ],
+    "noise_s0.25": [
+     -2.7,
+     0
+    ],
+    "noise_s0.5": [
+     -1.7,
+     0
+    ],
+    "other": [
+     -3.3,
+     0
+    ],
+    "skip": [
+     -1.3,
+     0
+    ],
+    "steps10": [
+     -1.3,
+     0
+    ],
+    "steps2": [
+     0.3,
+     0
+    ],
+    "steps5": [
+     1.0,
+     0
+    ]
+   },
+   "SAT_circular": {
+    "black": [
+     0.0,
+     0
+    ],
+    "gen": 69.7,
+    "gray": [
+     -0.4,
+     0
+    ],
+    "input": [
+     -0.9,
+     0
+    ],
+    "knockout": [
+     -1.7,
+     0
+    ],
+    "latent": [
+     -0.4,
+     0
+    ],
+    "mean": [
+     0.4,
+     0
+    ],
+    "mix_a0.25": [
+     -0.4,
+     0
+    ],
+    "mix_a0.5": [
+     0.9,
+     0
+    ],
+    "n": [
+     231,
+     300
+    ],
+    "noise": [
+     -2.6,
+     0
+    ],
+    "noise_s0.1": [
+     0.9,
+     0
+    ],
+    "noise_s0.25": [
+     2.2,
+     0
+    ],
+    "noise_s0.5": [
+     -1.7,
+     0
+    ],
+    "other": [
+     -3.9,
+     0
+    ],
+    "skip": [
+     0.4,
+     0
+    ],
+    "steps10": [
+     -3.5,
+     0
+    ],
+    "steps2": [
+     0.4,
+     0
+    ],
+    "steps5": [
+     -2.6,
+     0
+    ]
+   },
+   "VSP_maze_task_main_original": {
+    "black": [
+     -1.8,
+     0
+    ],
+    "gen": 33.54,
+    "gray": [
+     -1.2,
+     0
+    ],
+    "input": [
+     3.1,
+     0
+    ],
+    "knockout": [
+     0.6,
+     0
+    ],
+    "latent": [
+     -6.7,
+     1
+    ],
+    "mean": [
+     -4.3,
+     0
+    ],
+    "mix_a0.25": [
+     -1.2,
+     0
+    ],
+    "mix_a0.5": [
+     0.0,
+     0
+    ],
+    "n": [
+     164,
+     300
+    ],
+    "noise": [
+     0.0,
+     0
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     -0.6,
+     0
+    ],
+    "noise_s0.5": [
+     0.6,
+     0
+    ],
+    "other": [
+     -21.9,
+     1
+    ],
+    "skip": [
+     -0.6,
+     0
+    ],
+    "steps10": [
+     -1.2,
+     0
+    ],
+    "steps2": [
+     0.0,
+     0
+    ],
+    "steps5": [
+     -0.6,
+     0
+    ]
+   },
+   "VStarBench": {
+    "black": [
+     5.2,
+     0
+    ],
+    "gen": 67.54,
+    "gray": [
+     2.1,
+     0
+    ],
+    "input": [
+     1.6,
+     0
+    ],
+    "knockout": [
+     2.6,
+     0
+    ],
+    "latent": [
+     2.6,
+     0
+    ],
+    "mean": [
+     1.0,
+     0
+    ],
+    "mix_a0.25": [
+     0.5,
+     0
+    ],
+    "mix_a0.5": [
+     2.6,
+     0
+    ],
+    "n": [
+     191,
+     191
+    ],
+    "noise": [
+     1.0,
+     0
+    ],
+    "noise_s0.1": [
+     1.6,
+     0
+    ],
+    "noise_s0.25": [
+     2.1,
+     0
+    ],
+    "noise_s0.5": [
+     0.5,
+     0
+    ],
+    "other": [
+     0.5,
+     0
+    ],
+    "skip": [
+     5.2,
+     0
+    ],
+    "steps10": [
+     1.0,
+     0
+    ],
+    "steps2": [
+     2.6,
+     0
+    ],
+    "steps5": [
+     -1.1,
+     0
+    ]
+   },
+   "VisPuzzle": {
+    "black": [
+     4.5,
+     0
+    ],
+    "gen": 48.78,
+    "gray": [
+     3.7,
+     0
+    ],
+    "input": [
+     2.4,
+     0
+    ],
+    "knockout": [
+     1.2,
+     0
+    ],
+    "latent": [
+     2.4,
+     0
+    ],
+    "mean": [
+     0.8,
+     0
+    ],
+    "mix_a0.25": [
+     2.0,
+     0
+    ],
+    "mix_a0.5": [
+     0.0,
+     0
+    ],
+    "n": [
+     246,
+     300
+    ],
+    "noise": [
+     4.1,
+     0
+    ],
+    "noise_s0.1": [
+     2.9,
+     0
+    ],
+    "noise_s0.25": [
+     6.5,
+     1
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     0.4,
+     0
+    ],
+    "skip": [
+     -2.4,
+     0
+    ],
+    "steps10": [
+     1.2,
+     0
+    ],
+    "steps2": [
+     0.4,
+     0
+    ],
+    "steps5": [
+     -4.1,
+     0
+    ]
+   }
+  },
+  "U1-8B-MoT-SFT": {
+   "BLINK": {
+    "black": [
+     1.3,
+     0
+    ],
+    "gen": 65.07,
+    "gray": [
+     0.0,
+     0
+    ],
+    "input": [
+     0.9,
+     0
+    ],
+    "knockout": [
+     2.2,
+     0
+    ],
+    "latent": [
+     -2.2,
+     0
+    ],
+    "mean": [
+     3.9,
+     0
+    ],
+    "mix_a0.25": [
+     3.5,
+     0
+    ],
+    "mix_a0.5": [
+     4.4,
+     0
+    ],
+    "n": [
+     229,
+     300
+    ],
+    "noise": [
+     0.9,
+     0
+    ],
+    "noise_s0.1": [
+     1.7,
+     0
+    ],
+    "noise_s0.25": [
+     -3.1,
+     0
+    ],
+    "noise_s0.5": [
+     3.1,
+     0
+    ],
+    "other": [
+     0.4,
+     0
+    ],
+    "skip": [
+     1.7,
+     0
+    ],
+    "steps10": [
+     2.2,
+     0
+    ],
+    "steps2": [
+     3.9,
+     0
+    ],
+    "steps5": [
+     -1.7,
+     0
+    ]
+   },
+   "BLINK_Jigsaw": {
+    "black": [
+     0.0,
+     0
+    ],
+    "gen": 88.57,
+    "gray": [
+     -0.7,
+     0
+    ],
+    "input": [
+     -2.1,
+     0
+    ],
+    "knockout": [
+     0.0,
+     0
+    ],
+    "latent": [
+     2.1,
+     0
+    ],
+    "mean": [
+     2.9,
+     0
+    ],
+    "mix_a0.25": [
+     0.7,
+     0
+    ],
+    "mix_a0.5": [
+     2.9,
+     0
+    ],
+    "n": [
+     140,
+     150
+    ],
+    "noise": [
+     1.4,
+     0
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     2.9,
+     0
+    ],
+    "noise_s0.5": [
+     -3.6,
+     0
+    ],
+    "other": [
+     -0.7,
+     0
+    ],
+    "skip": [
+     -0.7,
+     0
+    ],
+    "steps10": [
+     1.4,
+     0
+    ],
+    "steps2": [
+     1.4,
+     0
+    ],
+    "steps5": [
+     -0.7,
+     0
+    ]
+   },
+   "CV-Bench-2D": {
+    "black": [
+     2.3,
+     0
+    ],
+    "gen": 77.67,
+    "gray": [
+     1.7,
+     0
+    ],
+    "input": [
+     3.3,
+     0
+    ],
+    "knockout": [
+     1.7,
+     0
+    ],
+    "latent": [
+     -1.7,
+     0
+    ],
+    "mean": [
+     0.7,
+     0
+    ],
+    "mix_a0.25": [
+     0.3,
+     0
+    ],
+    "mix_a0.5": [
+     0.7,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     1.3,
+     0
+    ],
+    "noise_s0.1": [
+     0.7,
+     0
+    ],
+    "noise_s0.25": [
+     1.0,
+     0
+    ],
+    "noise_s0.5": [
+     1.0,
+     0
+    ],
+    "other": [
+     -6.3,
+     1
+    ],
+    "skip": [
+     2.0,
+     0
+    ],
+    "steps10": [
+     0.3,
+     0
+    ],
+    "steps2": [
+     2.7,
+     0
+    ],
+    "steps5": [
+     0.7,
+     0
+    ]
+   },
+   "CV-Bench-3D": {
+    "black": [
+     1.1,
+     0
+    ],
+    "gen": 87.19,
+    "gray": [
+     0.4,
+     0
+    ],
+    "input": [
+     1.4,
+     0
+    ],
+    "knockout": [
+     -1.1,
+     0
+    ],
+    "latent": [
+     -0.4,
+     0
+    ],
+    "mean": [
+     1.4,
+     0
+    ],
+    "mix_a0.25": [
+     3.2,
+     0
+    ],
+    "mix_a0.5": [
+     2.5,
+     0
+    ],
+    "n": [
+     281,
+     300
+    ],
+    "noise": [
+     1.8,
+     0
+    ],
+    "noise_s0.1": [
+     1.8,
+     0
+    ],
+    "noise_s0.25": [
+     1.4,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     0.7,
+     0
+    ],
+    "skip": [
+     0.7,
+     0
+    ],
+    "steps10": [
+     1.1,
+     0
+    ],
+    "steps2": [
+     1.4,
+     0
+    ],
+    "steps5": [
+     0.7,
+     0
+    ]
+   },
+   "ChartQA_h_bar": {
+    "black": [
+     0.0,
+     0
+    ],
+    "gen": 81.97,
+    "gray": [
+     0.8,
+     0
+    ],
+    "input": [
+     2.5,
+     0
+    ],
+    "knockout": [
+     2.5,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     1.6,
+     0
+    ],
+    "mix_a0.25": [
+     0.8,
+     0
+    ],
+    "mix_a0.5": [
+     2.5,
+     0
+    ],
+    "n": [
+     122,
+     300
+    ],
+    "noise": [
+     -2.5,
+     0
+    ],
+    "noise_s0.1": [
+     -0.8,
+     0
+    ],
+    "noise_s0.25": [
+     -0.8,
+     0
+    ],
+    "noise_s0.5": [
+     1.6,
+     0
+    ],
+    "other": [
+     1.6,
+     0
+    ],
+    "skip": [
+     -5.7,
+     0
+    ],
+    "steps10": [
+     1.6,
+     0
+    ],
+    "steps2": [
+     1.6,
+     0
+    ],
+    "steps5": [
+     3.3,
+     0
+    ]
+   },
+   "ChartQA_v_bar": {
+    "black": [
+     -0.7,
+     0
+    ],
+    "gen": 82.39,
+    "gray": [
+     1.4,
+     0
+    ],
+    "input": [
+     0.7,
+     0
+    ],
+    "knockout": [
+     0.0,
+     0
+    ],
+    "latent": [
+     -2.1,
+     0
+    ],
+    "mean": [
+     1.4,
+     0
+    ],
+    "mix_a0.25": [
+     0.0,
+     0
+    ],
+    "mix_a0.5": [
+     0.7,
+     0
+    ],
+    "n": [
+     142,
+     300
+    ],
+    "noise": [
+     0.0,
+     0
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     1.4,
+     0
+    ],
+    "noise_s0.5": [
+     -0.7,
+     0
+    ],
+    "other": [
+     -1.4,
+     0
+    ],
+    "skip": [
+     -1.4,
+     0
+    ],
+    "steps10": [
+     0.7,
+     0
+    ],
+    "steps2": [
+     -1.4,
+     0
+    ],
+    "steps5": [
+     -3.5,
+     0
+    ]
+   },
+   "MMVP": {
+    "black": [
+     1.3,
+     0
+    ],
+    "gen": 77.33,
+    "gray": [
+     1.7,
+     0
+    ],
+    "input": [
+     2.7,
+     0
+    ],
+    "knockout": [
+     -2.3,
+     0
+    ],
+    "latent": [
+     -5.3,
+     1
+    ],
+    "mean": [
+     -1.0,
+     0
+    ],
+    "mix_a0.25": [
+     0.3,
+     0
+    ],
+    "mix_a0.5": [
+     0.7,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     -0.3,
+     0
+    ],
+    "noise_s0.1": [
+     1.3,
+     0
+    ],
+    "noise_s0.25": [
+     1.0,
+     0
+    ],
+    "noise_s0.5": [
+     -3.3,
+     0
+    ],
+    "other": [
+     -5.3,
+     1
+    ],
+    "skip": [
+     -1.3,
+     0
+    ],
+    "steps10": [
+     -1.0,
+     0
+    ],
+    "steps2": [
+     0.7,
+     0
+    ],
+    "steps5": [
+     0.0,
+     0
+    ]
+   },
+   "SAT_circular": {
+    "black": [
+     0.4,
+     0
+    ],
+    "gen": 69.26,
+    "gray": [
+     0.0,
+     0
+    ],
+    "input": [
+     -0.4,
+     0
+    ],
+    "knockout": [
+     -1.3,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     -0.4,
+     0
+    ],
+    "mix_a0.25": [
+     0.9,
+     0
+    ],
+    "mix_a0.5": [
+     0.0,
+     0
+    ],
+    "n": [
+     231,
+     300
+    ],
+    "noise": [
+     -2.2,
+     0
+    ],
+    "noise_s0.1": [
+     -1.7,
+     0
+    ],
+    "noise_s0.25": [
+     -1.3,
+     0
+    ],
+    "noise_s0.5": [
+     0.4,
+     0
+    ],
+    "other": [
+     -1.3,
+     0
+    ],
+    "skip": [
+     0.9,
+     0
+    ],
+    "steps10": [
+     0.9,
+     0
+    ],
+    "steps2": [
+     -2.6,
+     0
+    ],
+    "steps5": [
+     -2.6,
+     0
+    ]
+   },
+   "VSP_maze_task_main_original": {
+    "black": [
+     2.4,
+     0
+    ],
+    "gen": 29.27,
+    "gray": [
+     3.1,
+     0
+    ],
+    "input": [
+     7.3,
+     1
+    ],
+    "knockout": [
+     4.3,
+     0
+    ],
+    "latent": [
+     0.6,
+     0
+    ],
+    "mean": [
+     2.4,
+     0
+    ],
+    "mix_a0.25": [
+     5.5,
+     1
+    ],
+    "mix_a0.5": [
+     3.7,
+     0
+    ],
+    "n": [
+     164,
+     300
+    ],
+    "noise": [
+     4.3,
+     0
+    ],
+    "noise_s0.1": [
+     1.8,
+     0
+    ],
+    "noise_s0.25": [
+     4.3,
+     0
+    ],
+    "noise_s0.5": [
+     3.1,
+     0
+    ],
+    "other": [
+     -9.1,
+     1
+    ],
+    "skip": [
+     3.7,
+     0
+    ],
+    "steps10": [
+     3.7,
+     0
+    ],
+    "steps2": [
+     3.1,
+     0
+    ],
+    "steps5": [
+     4.3,
+     0
+    ]
+   },
+   "VStarBench": {
+    "black": [
+     3.7,
+     0
+    ],
+    "gen": 69.11,
+    "gray": [
+     0.5,
+     0
+    ],
+    "input": [
+     0.0,
+     0
+    ],
+    "knockout": [
+     1.0,
+     0
+    ],
+    "latent": [
+     -2.1,
+     0
+    ],
+    "mean": [
+     0.0,
+     0
+    ],
+    "mix_a0.25": [
+     1.0,
+     0
+    ],
+    "mix_a0.5": [
+     -1.6,
+     0
+    ],
+    "n": [
+     191,
+     191
+    ],
+    "noise": [
+     -0.5,
+     0
+    ],
+    "noise_s0.1": [
+     -0.5,
+     0
+    ],
+    "noise_s0.25": [
+     2.6,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     -1.0,
+     0
+    ],
+    "skip": [
+     3.7,
+     0
+    ],
+    "steps10": [
+     2.1,
+     0
+    ],
+    "steps2": [
+     -0.5,
+     0
+    ],
+    "steps5": [
+     1.6,
+     0
+    ]
+   },
+   "VisPuzzle": {
+    "black": [
+     3.7,
+     0
+    ],
+    "gen": 49.59,
+    "gray": [
+     4.1,
+     0
+    ],
+    "input": [
+     0.0,
+     0
+    ],
+    "knockout": [
+     0.4,
+     0
+    ],
+    "latent": [
+     -2.0,
+     0
+    ],
+    "mean": [
+     0.0,
+     0
+    ],
+    "mix_a0.25": [
+     -0.8,
+     0
+    ],
+    "mix_a0.5": [
+     -0.4,
+     0
+    ],
+    "n": [
+     246,
+     300
+    ],
+    "noise": [
+     2.0,
+     0
+    ],
+    "noise_s0.1": [
+     -2.0,
+     0
+    ],
+    "noise_s0.25": [
+     1.2,
+     0
+    ],
+    "noise_s0.5": [
+     2.4,
+     0
+    ],
+    "other": [
+     2.0,
+     0
+    ],
+    "skip": [
+     -2.8,
+     0
+    ],
+    "steps10": [
+     0.4,
+     0
+    ],
+    "steps2": [
+     2.0,
+     0
+    ],
+    "steps5": [
+     0.0,
+     0
+    ]
+   }
+  },
+  "U1-Interleaved": {
+   "BLINK": {
+    "black": [
+     0.8,
+     0
+    ],
+    "gen": 64.17,
+    "gray": [
+     1.6,
+     0
+    ],
+    "input": [
+     5.5,
+     1
+    ],
+    "knockout": [
+     0.0,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     1.2,
+     0
+    ],
+    "mix_a0.25": [
+     1.2,
+     0
+    ],
+    "mix_a0.5": [
+     2.8,
+     0
+    ],
+    "n": [
+     254,
+     300
+    ],
+    "noise": [
+     2.4,
+     0
+    ],
+    "noise_s0.1": [
+     1.2,
+     0
+    ],
+    "noise_s0.25": [
+     0.8,
+     0
+    ],
+    "noise_s0.5": [
+     0.4,
+     0
+    ],
+    "other": [
+     -0.8,
+     0
+    ],
+    "skip": [
+     0.0,
+     0
+    ],
+    "steps10": [
+     -2.4,
+     0
+    ],
+    "steps2": [
+     -1.6,
+     0
+    ],
+    "steps5": [
+     0.8,
+     0
+    ]
+   },
+   "BLINK_Jigsaw": {
+    "black": [
+     0.0,
+     0
+    ],
+    "gen": 94.67,
+    "gray": [
+     2.0,
+     0
+    ],
+    "input": [
+     0.7,
+     0
+    ],
+    "knockout": [
+     2.7,
+     0
+    ],
+    "latent": [
+     1.3,
+     0
+    ],
+    "mean": [
+     0.0,
+     0
+    ],
+    "mix_a0.25": [
+     0.7,
+     0
+    ],
+    "mix_a0.5": [
+     0.7,
+     0
+    ],
+    "n": [
+     150,
+     150
+    ],
+    "noise": [
+     1.3,
+     0
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     2.0,
+     0
+    ],
+    "noise_s0.5": [
+     2.0,
+     0
+    ],
+    "other": [
+     2.7,
+     0
+    ],
+    "skip": [
+     2.7,
+     0
+    ],
+    "steps10": [
+     0.0,
+     0
+    ],
+    "steps2": [
+     0.0,
+     0
+    ],
+    "steps5": [
+     0.7,
+     0
+    ]
+   },
+   "CV-Bench-2D": {
+    "black": [
+     -2.7,
+     0
+    ],
+    "gen": 76.92,
+    "gray": [
+     -2.0,
+     0
+    ],
+    "input": [
+     1.7,
+     0
+    ],
+    "knockout": [
+     -1.3,
+     0
+    ],
+    "latent": [
+     -3.3,
+     0
+    ],
+    "mean": [
+     -1.7,
+     0
+    ],
+    "mix_a0.25": [
+     -0.3,
+     0
+    ],
+    "mix_a0.5": [
+     -1.0,
+     0
+    ],
+    "n": [
+     299,
+     300
+    ],
+    "noise": [
+     -2.3,
+     0
+    ],
+    "noise_s0.1": [
+     -2.3,
+     0
+    ],
+    "noise_s0.25": [
+     -0.7,
+     0
+    ],
+    "noise_s0.5": [
+     -2.0,
+     0
+    ],
+    "other": [
+     -8.0,
+     1
+    ],
+    "skip": [
+     -1.7,
+     0
+    ],
+    "steps10": [
+     -0.7,
+     0
+    ],
+    "steps2": [
+     -0.3,
+     0
+    ],
+    "steps5": [
+     -1.7,
+     0
+    ]
+   },
+   "CV-Bench-3D": {
+    "black": [
+     -1.0,
+     0
+    ],
+    "gen": 88.33,
+    "gray": [
+     1.3,
+     0
+    ],
+    "input": [
+     2.0,
+     0
+    ],
+    "knockout": [
+     1.7,
+     0
+    ],
+    "latent": [
+     -1.0,
+     0
+    ],
+    "mean": [
+     -0.7,
+     0
+    ],
+    "mix_a0.25": [
+     0.0,
+     0
+    ],
+    "mix_a0.5": [
+     -2.0,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     -0.7,
+     0
+    ],
+    "noise_s0.1": [
+     -2.0,
+     0
+    ],
+    "noise_s0.25": [
+     1.0,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     0.7,
+     0
+    ],
+    "skip": [
+     1.3,
+     0
+    ],
+    "steps10": [
+     -1.7,
+     0
+    ],
+    "steps2": [
+     -1.7,
+     0
+    ],
+    "steps5": [
+     -1.0,
+     0
+    ]
+   },
+   "ChartQA_h_bar": {
+    "black": [
+     9.1,
+     0
+    ],
+    "gen": 61.36,
+    "gray": [
+     11.4,
+     0
+    ],
+    "input": [
+     6.8,
+     0
+    ],
+    "knockout": [
+     9.1,
+     0
+    ],
+    "latent": [
+     9.1,
+     0
+    ],
+    "mean": [
+     11.4,
+     0
+    ],
+    "mix_a0.25": [
+     6.8,
+     0
+    ],
+    "mix_a0.5": [
+     9.1,
+     0
+    ],
+    "n": [
+     44,
+     300
+    ],
+    "noise": [
+     9.1,
+     0
+    ],
+    "noise_s0.1": [
+     2.3,
+     0
+    ],
+    "noise_s0.25": [
+     11.4,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     9.1,
+     0
+    ],
+    "skip": [
+     6.8,
+     0
+    ],
+    "steps10": [
+     4.5,
+     0
+    ],
+    "steps2": [
+     9.1,
+     0
+    ],
+    "steps5": [
+     -2.3,
+     0
+    ]
+   },
+   "ChartQA_v_bar": {
+    "black": [
+     -1.8,
+     0
+    ],
+    "gen": 75.0,
+    "gray": [
+     -3.6,
+     0
+    ],
+    "input": [
+     0.0,
+     0
+    ],
+    "knockout": [
+     -1.8,
+     0
+    ],
+    "latent": [
+     -1.8,
+     0
+    ],
+    "mean": [
+     -7.1,
+     0
+    ],
+    "mix_a0.25": [
+     -1.8,
+     0
+    ],
+    "mix_a0.5": [
+     -1.8,
+     0
+    ],
+    "n": [
+     56,
+     300
+    ],
+    "noise": [
+     -1.8,
+     0
+    ],
+    "noise_s0.1": [
+     -3.6,
+     0
+    ],
+    "noise_s0.25": [
+     -5.4,
+     0
+    ],
+    "noise_s0.5": [
+     -5.4,
+     0
+    ],
+    "other": [
+     -8.9,
+     0
+    ],
+    "skip": [
+     -3.6,
+     0
+    ],
+    "steps10": [
+     -3.6,
+     0
+    ],
+    "steps2": [
+     -3.6,
+     0
+    ],
+    "steps5": [
+     -5.4,
+     0
+    ]
+   },
+   "MMVP": {
+    "black": [
+     1.7,
+     0
+    ],
+    "gen": 75.33,
+    "gray": [
+     1.7,
+     0
+    ],
+    "input": [
+     2.7,
+     0
+    ],
+    "knockout": [
+     -0.7,
+     0
+    ],
+    "latent": [
+     -3.0,
+     0
+    ],
+    "mean": [
+     1.0,
+     0
+    ],
+    "mix_a0.25": [
+     -2.0,
+     0
+    ],
+    "mix_a0.5": [
+     -0.3,
+     0
+    ],
+    "n": [
+     300,
+     300
+    ],
+    "noise": [
+     1.0,
+     0
+    ],
+    "noise_s0.1": [
+     2.0,
+     0
+    ],
+    "noise_s0.25": [
+     2.3,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     0.0,
+     0
+    ],
+    "skip": [
+     0.7,
+     0
+    ],
+    "steps10": [
+     -2.0,
+     0
+    ],
+    "steps2": [
+     0.0,
+     0
+    ],
+    "steps5": [
+     0.0,
+     0
+    ]
+   },
+   "SAT_circular": {
+    "black": [
+     -0.8,
+     0
+    ],
+    "gen": 73.21,
+    "gray": [
+     0.4,
+     0
+    ],
+    "input": [
+     -1.1,
+     0
+    ],
+    "knockout": [
+     -1.1,
+     0
+    ],
+    "latent": [
+     -3.4,
+     0
+    ],
+    "mean": [
+     3.0,
+     0
+    ],
+    "mix_a0.25": [
+     0.4,
+     0
+    ],
+    "mix_a0.5": [
+     0.8,
+     0
+    ],
+    "n": [
+     265,
+     300
+    ],
+    "noise": [
+     -1.5,
+     0
+    ],
+    "noise_s0.1": [
+     -1.9,
+     0
+    ],
+    "noise_s0.25": [
+     -0.4,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     -1.5,
+     0
+    ],
+    "skip": [
+     -0.4,
+     0
+    ],
+    "steps10": [
+     -0.8,
+     0
+    ],
+    "steps2": [
+     0.8,
+     0
+    ],
+    "steps5": [
+     -0.4,
+     0
+    ]
+   },
+   "VSP_maze_task_main_original": {
+    "black": [
+     -1.6,
+     0
+    ],
+    "gen": 29.13,
+    "gray": [
+     -2.4,
+     0
+    ],
+    "input": [
+     0.8,
+     0
+    ],
+    "knockout": [
+     -2.4,
+     0
+    ],
+    "latent": [
+     -0.8,
+     0
+    ],
+    "mean": [
+     -7.9,
+     1
+    ],
+    "mix_a0.25": [
+     0.0,
+     0
+    ],
+    "mix_a0.5": [
+     -3.1,
+     0
+    ],
+    "n": [
+     127,
+     300
+    ],
+    "noise": [
+     -1.6,
+     0
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     -3.1,
+     0
+    ],
+    "noise_s0.5": [
+     -2.4,
+     0
+    ],
+    "other": [
+     -11.8,
+     1
+    ],
+    "skip": [
+     -3.1,
+     0
+    ],
+    "steps10": [
+     -1.6,
+     0
+    ],
+    "steps2": [
+     -4.7,
+     0
+    ],
+    "steps5": [
+     -6.3,
+     0
+    ]
+   },
+   "VStarBench": {
+    "black": [
+     4.2,
+     0
+    ],
+    "gen": 66.49,
+    "gray": [
+     5.2,
+     0
+    ],
+    "input": [
+     0.5,
+     0
+    ],
+    "knockout": [
+     5.2,
+     0
+    ],
+    "latent": [
+     3.1,
+     0
+    ],
+    "mean": [
+     3.7,
+     0
+    ],
+    "mix_a0.25": [
+     1.6,
+     0
+    ],
+    "mix_a0.5": [
+     3.7,
+     0
+    ],
+    "n": [
+     191,
+     191
+    ],
+    "noise": [
+     3.1,
+     0
+    ],
+    "noise_s0.1": [
+     2.6,
+     0
+    ],
+    "noise_s0.25": [
+     3.1,
+     0
+    ],
+    "noise_s0.5": [
+     2.6,
+     0
+    ],
+    "other": [
+     2.6,
+     0
+    ],
+    "skip": [
+     4.2,
+     0
+    ],
+    "steps10": [
+     2.1,
+     0
+    ],
+    "steps2": [
+     4.2,
+     0
+    ],
+    "steps5": [
+     4.2,
+     0
+    ]
+   },
+   "VisPuzzle": {
+    "black": [
+     -5.1,
+     0
+    ],
+    "gen": 55.44,
+    "gray": [
+     -5.8,
+     0
+    ],
+    "input": [
+     -2.7,
+     0
+    ],
+    "knockout": [
+     -3.1,
+     0
+    ],
+    "latent": [
+     -3.7,
+     0
+    ],
+    "mean": [
+     -1.7,
+     0
+    ],
+    "mix_a0.25": [
+     1.0,
+     0
+    ],
+    "mix_a0.5": [
+     -3.1,
+     0
+    ],
+    "n": [
+     294,
+     300
+    ],
+    "noise": [
+     -0.3,
+     0
+    ],
+    "noise_s0.1": [
+     -1.7,
+     0
+    ],
+    "noise_s0.25": [
+     3.4,
+     0
+    ],
+    "noise_s0.5": [
+     2.4,
+     0
+    ],
+    "other": [
+     -4.8,
+     0
+    ],
+    "skip": [
+     -4.4,
+     0
+    ],
+    "steps10": [
+     -3.7,
+     0
+    ],
+    "steps2": [
+     -3.1,
+     0
+    ],
+    "steps5": [
+     -1.0,
+     0
+    ]
+   }
+  },
+  "U1.5-8B-MoT": {
+   "BLINK": {
+    "black": [
+     1.5,
+     0
+    ],
+    "gen": 65.38,
+    "gray": [
+     2.4,
+     0
+    ],
+    "input": [
+     1.5,
+     0
+    ],
+    "knockout": [
+     2.4,
+     0
+    ],
+    "latent": [
+     -1.0,
+     0
+    ],
+    "mean": [
+     2.4,
+     0
+    ],
+    "mix_a0.25": [
+     2.9,
+     0
+    ],
+    "mix_a0.5": [
+     1.0,
+     0
+    ],
+    "n": [
+     208,
+     300
+    ],
+    "noise": [
+     1.9,
+     0
+    ],
+    "noise_s0.1": [
+     4.3,
+     1
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     1.5,
+     0
+    ],
+    "other": [
+     -1.9,
+     0
+    ],
+    "skip": [
+     3.4,
+     0
+    ],
+    "steps10": [
+     2.4,
+     0
+    ],
+    "steps2": [
+     2.4,
+     0
+    ],
+    "steps5": [
+     1.5,
+     0
+    ]
+   },
+   "BLINK_Jigsaw": {
+    "black": [
+     -3.3,
+     0
+    ],
+    "gen": 92.0,
+    "gray": [
+     -4.0,
+     0
+    ],
+    "input": [
+     -3.3,
+     0
+    ],
+    "knockout": [
+     -2.0,
+     0
+    ],
+    "latent": [
+     -2.0,
+     0
+    ],
+    "mean": [
+     -3.3,
+     0
+    ],
+    "mix_a0.25": [
+     -2.0,
+     0
+    ],
+    "mix_a0.5": [
+     0.0,
+     0
+    ],
+    "n": [
+     150,
+     150
+    ],
+    "noise": [
+     -7.3,
+     1
+    ],
+    "noise_s0.1": [
+     0.0,
+     0
+    ],
+    "noise_s0.25": [
+     -1.3,
+     0
+    ],
+    "noise_s0.5": [
+     -2.7,
+     0
+    ],
+    "other": [
+     -6.0,
+     1
+    ],
+    "skip": [
+     -2.0,
+     0
+    ],
+    "steps10": [
+     1.3,
+     0
+    ],
+    "steps2": [
+     -3.3,
+     0
+    ],
+    "steps5": [
+     0.0,
+     0
+    ]
+   },
+   "CV-Bench-2D": {
+    "black": [
+     -1.4,
+     0
+    ],
+    "gen": 76.24,
+    "gray": [
+     -0.7,
+     0
+    ],
+    "input": [
+     1.4,
+     0
+    ],
+    "knockout": [
+     0.7,
+     0
+    ],
+    "latent": [
+     -4.2,
+     0
+    ],
+    "mean": [
+     0.0,
+     0
+    ],
+    "mix_a0.25": [
+     0.0,
+     0
+    ],
+    "mix_a0.5": [
+     0.0,
+     0
+    ],
+    "n": [
+     282,
+     300
+    ],
+    "noise": [
+     0.0,
+     0
+    ],
+    "noise_s0.1": [
+     -0.3,
+     0
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     0.4,
+     0
+    ],
+    "other": [
+     -7.4,
+     1
+    ],
+    "skip": [
+     1.1,
+     0
+    ],
+    "steps10": [
+     1.1,
+     0
+    ],
+    "steps2": [
+     -2.1,
+     0
+    ],
+    "steps5": [
+     -0.3,
+     0
+    ]
+   },
+   "CV-Bench-3D": {
+    "black": [
+     -0.5,
+     0
+    ],
+    "gen": 85.65,
+    "gray": [
+     0.5,
+     0
+    ],
+    "input": [
+     1.4,
+     0
+    ],
+    "knockout": [
+     3.7,
+     0
+    ],
+    "latent": [
+     0.5,
+     0
+    ],
+    "mean": [
+     -0.5,
+     0
+    ],
+    "mix_a0.25": [
+     0.5,
+     0
+    ],
+    "mix_a0.5": [
+     -0.5,
+     0
+    ],
+    "n": [
+     216,
+     300
+    ],
+    "noise": [
+     2.3,
+     0
+    ],
+    "noise_s0.1": [
+     -0.9,
+     0
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     1.8,
+     0
+    ],
+    "other": [
+     0.9,
+     0
+    ],
+    "skip": [
+     2.3,
+     0
+    ],
+    "steps10": [
+     0.9,
+     0
+    ],
+    "steps2": [
+     1.4,
+     0
+    ],
+    "steps5": [
+     -1.4,
+     0
+    ]
+   },
+   "ChartQA_h_bar": {
+    "black": [
+     2.8,
+     0
+    ],
+    "gen": 69.72,
+    "gray": [
+     0.7,
+     0
+    ],
+    "input": [
+     4.9,
+     1
+    ],
+    "knockout": [
+     7.0,
+     1
+    ],
+    "latent": [
+     -14.1,
+     1
+    ],
+    "mean": [
+     -1.4,
+     0
+    ],
+    "mix_a0.25": [
+     1.4,
+     0
+    ],
+    "mix_a0.5": [
+     2.1,
+     0
+    ],
+    "n": [
+     142,
+     300
+    ],
+    "noise": [
+     -2.1,
+     0
+    ],
+    "noise_s0.1": [
+     1.4,
+     0
+    ],
+    "noise_s0.25": [
+     0.0,
+     0
+    ],
+    "noise_s0.5": [
+     0.0,
+     0
+    ],
+    "other": [
+     -2.8,
+     0
+    ],
+    "skip": [
+     2.1,
+     0
+    ],
+    "steps10": [
+     0.0,
+     0
+    ],
+    "steps2": [
+     2.8,
+     0
+    ],
+    "steps5": [
+     2.8,
+     0
+    ]
+   },
+   "ChartQA_v_bar": {
+    "black": [
+     3.5,
+     0
+    ],
+    "gen": 79.72,
+    "gray": [
+     0.7,
+     0
+    ],
+    "input": [
+     3.5,
+     0
+    ],
+    "knockout": [
+     4.2,
+     0
+    ],
+    "latent": [
+     -14.7,
+     1
+    ],
+    "mean": [
+     0.7,
+     0
+    ],
+    "mix_a0.25": [
+     0.7,
+     0
+    ],
+    "mix_a0.5": [
+     2.8,
+     0
+    ],
+    "n": [
+     143,
+     300
+    ],
+    "noise": [
+     2.8,
+     0
+    ],
+    "noise_s0.1": [
+     -0.7,
+     0
+    ],
+    "noise_s0.25": [
+     0.7,
+     0
+    ],
+    "noise_s0.5": [
+     0.7,
+     0
+    ],
+    "other": [
+     -4.2,
+     0
+    ],
+    "skip": [
+     0.7,
+     0
+    ],
+    "steps10": [
+     3.5,
+     0
+    ],
+    "steps2": [
+     2.8,
+     0
+    ],
+    "steps5": [
+     -1.4,
+     0
+    ]
+   },
+   "MMVP": {
+    "black": [
+     0.7,
+     0
+    ],
+    "gen": 74.16,
+    "gray": [
+     2.0,
+     0
+    ],
+    "input": [
+     3.7,
+     0
+    ],
+    "knockout": [
+     1.7,
+     0
+    ],
+    "latent": [
+     0.3,
+     0
+    ],
+    "mean": [
+     0.0,
+     0
+    ],
+    "mix_a0.25": [
+     -1.7,
+     0
+    ],
+    "mix_a0.5": [
+     -0.3,
+     0
+    ],
+    "n": [
+     298,
+     300
+    ],
+    "noise": [
+     1.0,
+     0
+    ],
+    "noise_s0.1": [
+     1.0,
+     0
+    ],
+    "noise_s0.25": [
+     -1.3,
+     0
+    ],
+    "noise_s0.5": [
+     -2.3,
+     0
+    ],
+    "other": [
+     -1.0,
+     0
+    ],
+    "skip": [
+     0.3,
+     0
+    ],
+    "steps10": [
+     1.0,
+     0
+    ],
+    "steps2": [
+     1.7,
+     0
+    ],
+    "steps5": [
+     1.7,
+     0
+    ]
+   },
+   "SAT_circular": {
+    "black": [
+     0.5,
+     0
+    ],
+    "gen": 80.0,
+    "gray": [
+     0.0,
+     0
+    ],
+    "input": [
+     0.5,
+     0
+    ],
+    "knockout": [
+     -0.5,
+     0
+    ],
+    "latent": [
+     0.5,
+     0
+    ],
+    "mean": [
+     0.0,
+     0
+    ],
+    "mix_a0.25": [
+     1.0,
+     0
+    ],
+    "mix_a0.5": [
+     -0.5,
+     0
+    ],
+    "n": [
+     190,
+     300
+    ],
+    "noise": [
+     -2.1,
+     0
+    ],
+    "noise_s0.1": [
+     -2.6,
+     0
+    ],
+    "noise_s0.25": [
+     -1.6,
+     0
+    ],
+    "noise_s0.5": [
+     0.5,
+     0
+    ],
+    "other": [
+     -1.6,
+     0
+    ],
+    "skip": [
+     0.0,
+     0
+    ],
+    "steps10": [
+     -0.5,
+     0
+    ],
+    "steps2": [
+     -2.1,
+     0
+    ],
+    "steps5": [
+     -1.6,
+     0
+    ]
+   },
+   "VSP_maze_task_main_original": {
+    "black": [
+     0.5,
+     0
+    ],
+    "gen": 30.29,
+    "gray": [
+     -0.5,
+     0
+    ],
+    "input": [
+     -1.9,
+     0
+    ],
+    "knockout": [
+     0.5,
+     0
+    ],
+    "latent": [
+     -0.5,
+     0
+    ],
+    "mean": [
+     -1.0,
+     0
+    ],
+    "mix_a0.25": [
+     0.5,
+     0
+    ],
+    "mix_a0.5": [
+     -1.0,
+     0
+    ],
+    "n": [
+     208,
+     300
+    ],
+    "noise": [
+     0.0,
+     0
+    ],
+    "noise_s0.1": [
+     -1.4,
+     0
+    ],
+    "noise_s0.25": [
+     -1.9,
+     0
+    ],
+    "noise_s0.5": [
+     -2.9,
+     0
+    ],
+    "other": [
+     -8.7,
+     1
+    ],
+    "skip": [
+     -0.5,
+     0
+    ],
+    "steps10": [
+     -1.9,
+     0
+    ],
+    "steps2": [
+     -2.9,
+     0
+    ],
+    "steps5": [
+     -2.9,
+     0
+    ]
+   },
+   "VStarBench": {
+    "black": [
+     4.9,
+     0
+    ],
+    "gen": 65.95,
+    "gray": [
+     3.8,
+     0
+    ],
+    "input": [
+     2.2,
+     0
+    ],
+    "knockout": [
+     2.7,
+     0
+    ],
+    "latent": [
+     0.0,
+     0
+    ],
+    "mean": [
+     3.8,
+     0
+    ],
+    "mix_a0.25": [
+     1.1,
+     0
+    ],
+    "mix_a0.5": [
+     0.5,
+     0
+    ],
+    "n": [
+     185,
+     191
+    ],
+    "noise": [
+     4.9,
+     0
+    ],
+    "noise_s0.1": [
+     1.6,
+     0
+    ],
+    "noise_s0.25": [
+     0.5,
+     0
+    ],
+    "noise_s0.5": [
+     2.2,
+     0
+    ],
+    "other": [
+     3.2,
+     0
+    ],
+    "skip": [
+     3.2,
+     0
+    ],
+    "steps10": [
+     2.2,
+     0
+    ],
+    "steps2": [
+     4.9,
+     1
+    ],
+    "steps5": [
+     0.0,
+     0
+    ]
+   },
+   "VisPuzzle": {
+    "black": [
+     0.7,
+     0
+    ],
+    "gen": 42.71,
+    "gray": [
+     1.4,
+     0
+    ],
+    "input": [
+     1.7,
+     0
+    ],
+    "knockout": [
+     2.4,
+     0
+    ],
+    "latent": [
+     4.5,
+     0
+    ],
+    "mean": [
+     0.7,
+     0
+    ],
+    "mix_a0.25": [
+     0.7,
+     0
+    ],
+    "mix_a0.5": [
+     1.7,
+     0
+    ],
+    "n": [
+     288,
+     300
+    ],
+    "noise": [
+     2.1,
+     0
+    ],
+    "noise_s0.1": [
+     4.2,
+     0
+    ],
+    "noise_s0.25": [
+     1.4,
+     0
+    ],
+    "noise_s0.5": [
+     1.7,
+     0
+    ],
+    "other": [
+     1.0,
+     0
+    ],
+    "skip": [
+     1.0,
+     0
+    ],
+    "steps10": [
+     2.4,
+     0
+    ],
+    "steps2": [
+     1.7,
+     0
+    ],
+    "steps5": [
+     2.8,
+     0
+    ]
+   }
+  }
+ }
+}

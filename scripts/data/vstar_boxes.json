@@ -1,0 +1,4019 @@
+{
+"0": {
+"file": "direct_attributes__sa_4690.json",
+"bbox_xywh": [
+[
+564,
+142,
+155,
+157
+]
+],
+"target": [
+"glove"
+],
+"category": "direct_attributes",
+"img_wh": [
+2000,
+1500
+]
+},
+"1": {
+"file": "direct_attributes__sa_86101.json",
+"bbox_xywh": [
+[
+1599,
+935,
+45,
+163
+]
+],
+"target": [
+"dustpan"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"2": {
+"file": "direct_attributes__sa_10997.json",
+"bbox_xywh": [
+[
+661,
+880,
+73,
+150
+]
+],
+"target": [
+"poster"
+],
+"category": "direct_attributes",
+"img_wh": [
+2247,
+1500
+]
+},
+"3": {
+"file": "direct_attributes__sa_40973.json",
+"bbox_xywh": [
+[
+1825,
+685,
+31,
+27
+]
+],
+"target": [
+"woman's scarf"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"4": {
+"file": "direct_attributes__sa_33579.json",
+"bbox_xywh": [
+[
+1353,
+305,
+100,
+153
+]
+],
+"target": [
+"woman with yellow backpack"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"5": {
+"file": "direct_attributes__sa_3568.json",
+"bbox_xywh": [
+[
+1544,
+969,
+127,
+84
+]
+],
+"target": [
+"cart"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"6": {
+"file": "direct_attributes__sa_9019.json",
+"bbox_xywh": [
+[
+1041,
+174,
+70,
+156
+]
+],
+"target": [
+"candles"
+],
+"category": "direct_attributes",
+"img_wh": [
+1998,
+1500
+]
+},
+"7": {
+"file": "direct_attributes__sa_33492.json",
+"bbox_xywh": [
+[
+172,
+218,
+19,
+25
+]
+],
+"target": [
+"Apple logo"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"9": {
+"file": "direct_attributes__sa_39518.json",
+"bbox_xywh": [
+[
+1424,
+740,
+58,
+37
+]
+],
+"target": [
+"tissue box"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"10": {
+"file": "direct_attributes__sa_7428.json",
+"bbox_xywh": [
+[
+1332,
+636,
+21,
+16
+]
+],
+"target": [
+"man's helmet"
+],
+"category": "direct_attributes",
+"img_wh": [
+2023,
+1500
+]
+},
+"11": {
+"file": "direct_attributes__sa_5413.json",
+"bbox_xywh": [
+[
+416,
+1171,
+36,
+45
+]
+],
+"target": [
+"woman's shirt"
+],
+"category": "direct_attributes",
+"img_wh": [
+2018,
+1500
+]
+},
+"12": {
+"file": "direct_attributes__sa_4460.json",
+"bbox_xywh": [
+[
+1137,
+881,
+88,
+62
+]
+],
+"target": [
+"slippers"
+],
+"category": "direct_attributes",
+"img_wh": [
+2251,
+1500
+]
+},
+"13": {
+"file": "direct_attributes__sa_50442.json",
+"bbox_xywh": [
+[
+233,
+747,
+57,
+64
+]
+],
+"target": [
+"cart"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"14": {
+"file": "direct_attributes__sa_37675.json",
+"bbox_xywh": [
+[
+509,
+419,
+185,
+165
+]
+],
+"target": [
+"clock"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2269
+]
+},
+"15": {
+"file": "direct_attributes__sa_24546.json",
+"bbox_xywh": [
+[
+1411,
+1201,
+41,
+25
+]
+],
+"target": [
+"suitcase"
+],
+"category": "direct_attributes",
+"img_wh": [
+2249,
+1500
+]
+},
+"16": {
+"file": "direct_attributes__sa_17.json",
+"bbox_xywh": [
+[
+1682,
+1175,
+28,
+31
+]
+],
+"target": [
+"little girl's shirt"
+],
+"category": "direct_attributes",
+"img_wh": [
+1933,
+1500
+]
+},
+"17": {
+"file": "direct_attributes__sa_9230.json",
+"bbox_xywh": [
+[
+1202,
+1095,
+128,
+74
+]
+],
+"target": [
+"bicycle"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"18": {
+"file": "direct_attributes__sa_9611.json",
+"bbox_xywh": [
+[
+1505,
+610,
+85,
+87
+]
+],
+"target": [
+"stool"
+],
+"category": "direct_attributes",
+"img_wh": [
+2169,
+1500
+]
+},
+"19": {
+"file": "direct_attributes__sa_50451.json",
+"bbox_xywh": [
+[
+543,
+1032,
+46,
+44
+]
+],
+"target": [
+"bucket"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"20": {
+"file": "direct_attributes__sa_65370.json",
+"bbox_xywh": [
+[
+877,
+1234,
+10,
+25
+]
+],
+"target": [
+"shovel"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"21": {
+"file": "direct_attributes__sa_47397.json",
+"bbox_xywh": [
+[
+846,
+419,
+73,
+139
+]
+],
+"target": [
+"blue sail"
+],
+"category": "direct_attributes",
+"img_wh": [
+2901,
+1413
+]
+},
+"22": {
+"file": "direct_attributes__sa_10919.json",
+"bbox_xywh": [
+[
+1403,
+723,
+63,
+32
+]
+],
+"target": [
+"SUV car"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2246
+]
+},
+"23": {
+"file": "direct_attributes__sa_26968.json",
+"bbox_xywh": [
+[
+1160,
+1055,
+28,
+74
+]
+],
+"target": [
+"pink-haired woman"
+],
+"category": "direct_attributes",
+"img_wh": [
+2000,
+1500
+]
+},
+"26": {
+"file": "direct_attributes__sa_5387.json",
+"bbox_xywh": [
+[
+1295,
+80,
+40,
+53
+]
+],
+"target": [
+"parachute"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"27": {
+"file": "direct_attributes__sa_23893.json",
+"bbox_xywh": [
+[
+108,
+805,
+46,
+58
+]
+],
+"target": [
+"motorcycle"
+],
+"category": "direct_attributes",
+"img_wh": [
+2000,
+1500
+]
+},
+"28": {
+"file": "direct_attributes__sa_7018.json",
+"bbox_xywh": [
+[
+583,
+1762,
+28,
+42
+]
+],
+"target": [
+"woman's jacket"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2031
+]
+},
+"29": {
+"file": "direct_attributes__sa_6965.json",
+"bbox_xywh": [
+[
+939,
+1014,
+19,
+11
+]
+],
+"target": [
+"man's cap"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2000
+]
+},
+"30": {
+"file": "direct_attributes__sa_52155.json",
+"bbox_xywh": [
+[
+719,
+726,
+21,
+67
+]
+],
+"target": [
+"pet collar"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"31": {
+"file": "direct_attributes__sa_30034.json",
+"bbox_xywh": [
+[
+806,
+1076,
+25,
+28
+]
+],
+"target": [
+"telephone"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"32": {
+"file": "direct_attributes__sa_5674.json",
+"bbox_xywh": [
+[
+43,
+632,
+26,
+68
+]
+],
+"target": [
+"water bottle"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"33": {
+"file": "direct_attributes__sa_5346.json",
+"bbox_xywh": [
+[
+1069,
+980,
+44,
+18
+]
+],
+"target": [
+"man's cap"
+],
+"category": "direct_attributes",
+"img_wh": [
+1690,
+1500
+]
+},
+"34": {
+"file": "direct_attributes__sa_39678.json",
+"bbox_xywh": [
+[
+668,
+822,
+19,
+19
+]
+],
+"target": [
+"helmet"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"35": {
+"file": "direct_attributes__sa_11528.json",
+"bbox_xywh": [
+[
+170,
+1318,
+19,
+32
+]
+],
+"target": [
+"woman's bikini"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2259
+]
+},
+"36": {
+"file": "direct_attributes__sa_4988.json",
+"bbox_xywh": [
+[
+1356,
+1073,
+70,
+33
+]
+],
+"target": [
+"flower"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"37": {
+"file": "direct_attributes__sa_16306.json",
+"bbox_xywh": [
+[
+1372,
+832,
+44,
+29
+]
+],
+"target": [
+"clock"
+],
+"category": "direct_attributes",
+"img_wh": [
+2254,
+1500
+]
+},
+"38": {
+"file": "direct_attributes__sa_6422.json",
+"bbox_xywh": [
+[
+410,
+740,
+109,
+101
+]
+],
+"target": [
+"motorcycle"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"39": {
+"file": "direct_attributes__sa_56573.json",
+"bbox_xywh": [
+[
+674,
+1014,
+20,
+39
+]
+],
+"target": [
+"bag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"40": {
+"file": "direct_attributes__sa_4658.json",
+"bbox_xywh": [
+[
+0,
+1007,
+100,
+91
+]
+],
+"target": [
+"motorcycle"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"41": {
+"file": "direct_attributes__sa_13337.json",
+"bbox_xywh": [
+[
+500,
+1276,
+19,
+14
+]
+],
+"target": [
+"man's cap"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2250
+]
+},
+"42": {
+"file": "direct_attributes__sa_10204.json",
+"bbox_xywh": [
+[
+520,
+1002,
+64,
+29
+]
+],
+"target": [
+"van"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"44": {
+"file": "direct_attributes__sa_65476.json",
+"bbox_xywh": [
+[
+270,
+629,
+50,
+8
+]
+],
+"target": [
+"toothbrush"
+],
+"category": "direct_attributes",
+"img_wh": [
+3000,
+1500
+]
+},
+"45": {
+"file": "direct_attributes__sa_42562.json",
+"bbox_xywh": [
+[
+1738,
+944,
+20,
+49
+]
+],
+"target": [
+"handbag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"46": {
+"file": "direct_attributes__sa_30411.json",
+"bbox_xywh": [
+[
+23,
+896,
+15,
+9
+]
+],
+"target": [
+"man's cap"
+],
+"category": "direct_attributes",
+"img_wh": [
+2258,
+1500
+]
+},
+"47": {
+"file": "direct_attributes__sa_10415.json",
+"bbox_xywh": [
+[
+383,
+1246,
+22,
+43
+]
+],
+"target": [
+"fire hydrant"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"48": {
+"file": "direct_attributes__sa_79105.json",
+"bbox_xywh": [
+[
+566,
+854,
+246,
+78
+]
+],
+"target": [
+"seesaw"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"50": {
+"file": "direct_attributes__sa_80352.json",
+"bbox_xywh": [
+[
+304,
+1111,
+30,
+28
+]
+],
+"target": [
+"motorcycle helmet"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"51": {
+"file": "direct_attributes__sa_25212.json",
+"bbox_xywh": [
+[
+1776,
+994,
+8,
+8
+]
+],
+"target": [
+"helmet"
+],
+"category": "direct_attributes",
+"img_wh": [
+2241,
+1500
+]
+},
+"52": {
+"file": "direct_attributes__sa_19483.json",
+"bbox_xywh": [
+[
+343,
+779,
+109,
+212
+]
+],
+"target": [
+"luggage"
+],
+"category": "direct_attributes",
+"img_wh": [
+2226,
+1500
+]
+},
+"53": {
+"file": "direct_attributes__sa_7081.json",
+"bbox_xywh": [
+[
+1088,
+1018,
+51,
+66
+]
+],
+"target": [
+"trash can"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"54": {
+"file": "direct_attributes__sa_35748.json",
+"bbox_xywh": [
+[
+1749,
+895,
+53,
+49
+]
+],
+"target": [
+"scooter"
+],
+"category": "direct_attributes",
+"img_wh": [
+2249,
+1500
+]
+},
+"55": {
+"file": "direct_attributes__sa_59482.json",
+"bbox_xywh": [
+[
+1766,
+464,
+29,
+95
+]
+],
+"target": [
+"dress"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"56": {
+"file": "direct_attributes__sa_25835.json",
+"bbox_xywh": [
+[
+344,
+745,
+32,
+62
+]
+],
+"target": [
+"cyclist"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"58": {
+"file": "direct_attributes__sa_25219.json",
+"bbox_xywh": [
+[
+1634,
+1140,
+27,
+31
+]
+],
+"target": [
+"flag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2000,
+1500
+]
+},
+"59": {
+"file": "direct_attributes__sa_38195.json",
+"bbox_xywh": [
+[
+1550,
+1112,
+44,
+70
+]
+],
+"target": [
+"cyclist"
+],
+"category": "direct_attributes",
+"img_wh": [
+2249,
+1500
+]
+},
+"60": {
+"file": "direct_attributes__sa_20519.json",
+"bbox_xywh": [
+[
+652,
+1250,
+63,
+39
+]
+],
+"target": [
+"dog"
+],
+"category": "direct_attributes",
+"img_wh": [
+2265,
+1500
+]
+},
+"61": {
+"file": "direct_attributes__sa_717.json",
+"bbox_xywh": [
+[
+615,
+634,
+61,
+58
+]
+],
+"target": [
+"dog"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"62": {
+"file": "direct_attributes__sa_66699.json",
+"bbox_xywh": [
+[
+1826,
+1251,
+48,
+41
+]
+],
+"target": [
+"motorcycle"
+],
+"category": "direct_attributes",
+"img_wh": [
+5759,
+1440
+]
+},
+"63": {
+"file": "direct_attributes__sa_4020.json",
+"bbox_xywh": [
+[
+1315,
+1216,
+115,
+68
+]
+],
+"target": [
+"car"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2218
+]
+},
+"64": {
+"file": "direct_attributes__sa_10225.json",
+"bbox_xywh": [
+[
+1403,
+998,
+65,
+184
+]
+],
+"target": [
+"kid"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+1827
+]
+},
+"65": {
+"file": "direct_attributes__sa_80880.json",
+"bbox_xywh": [
+[
+1818,
+391,
+137,
+295
+]
+],
+"target": [
+"broom"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"66": {
+"file": "direct_attributes__sa_84131.json",
+"bbox_xywh": [
+[
+1283,
+881,
+39,
+49
+]
+],
+"target": [
+"bucket"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"67": {
+"file": "direct_attributes__sa_30935.json",
+"bbox_xywh": [
+[
+1091,
+741,
+50,
+25
+]
+],
+"target": [
+"scarf"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"68": {
+"file": "direct_attributes__sa_10033.json",
+"bbox_xywh": [
+[
+1648,
+678,
+29,
+81
+]
+],
+"target": [
+"flag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"70": {
+"file": "direct_attributes__sa_38610.json",
+"bbox_xywh": [
+[
+1223,
+643,
+29,
+18
+]
+],
+"target": [
+"dog"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"71": {
+"file": "direct_attributes__sa_10701.json",
+"bbox_xywh": [
+[
+1146,
+785,
+25,
+27
+]
+],
+"target": [
+"paraglider"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2250
+]
+},
+"72": {
+"file": "direct_attributes__sa_19272.json",
+"bbox_xywh": [
+[
+1510,
+1337,
+26,
+57
+]
+],
+"target": [
+"woman's dress"
+],
+"category": "direct_attributes",
+"img_wh": [
+2000,
+1500
+]
+},
+"73": {
+"file": "direct_attributes__sa_7347.json",
+"bbox_xywh": [
+[
+518,
+897,
+108,
+111
+]
+],
+"target": [
+"cleaning cloth"
+],
+"category": "direct_attributes",
+"img_wh": [
+1827,
+1500
+]
+},
+"75": {
+"file": "direct_attributes__sa_28392.json",
+"bbox_xywh": [
+[
+23,
+1132,
+37,
+28
+]
+],
+"target": [
+"backpack"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"77": {
+"file": "direct_attributes__sa_63876.json",
+"bbox_xywh": [
+[
+638,
+992,
+54,
+51
+]
+],
+"target": [
+"baby carriage"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2000
+]
+},
+"78": {
+"file": "direct_attributes__sa_16854.json",
+"bbox_xywh": [
+[
+494,
+891,
+14,
+30
+]
+],
+"target": [
+"watch"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"79": {
+"file": "direct_attributes__sa_7065.json",
+"bbox_xywh": [
+[
+1150,
+896,
+101,
+53
+]
+],
+"target": [
+"bus"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"80": {
+"file": "direct_attributes__sa_55722.json",
+"bbox_xywh": [
+[
+1507,
+1146,
+79,
+42
+]
+],
+"target": [
+"flute"
+],
+"category": "direct_attributes",
+"img_wh": [
+2248,
+1500
+]
+},
+"81": {
+"file": "direct_attributes__sa_26085.json",
+"bbox_xywh": [
+[
+84,
+793,
+40,
+46
+]
+],
+"target": [
+"flag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"82": {
+"file": "direct_attributes__sa_66657.json",
+"bbox_xywh": [
+[
+117,
+1234,
+8,
+12
+]
+],
+"target": [
+"soda can"
+],
+"category": "direct_attributes",
+"img_wh": [
+2247,
+1500
+]
+},
+"83": {
+"file": "direct_attributes__sa_31511.json",
+"bbox_xywh": [
+[
+2278,
+1010,
+18,
+35
+]
+],
+"target": [
+"handbag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2505,
+1500
+]
+},
+"84": {
+"file": "direct_attributes__sa_68625.json",
+"bbox_xywh": [
+[
+1744,
+920,
+15,
+48
+]
+],
+"target": [
+"straw"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"85": {
+"file": "direct_attributes__sa_34040.json",
+"bbox_xywh": [
+[
+655,
+1207,
+119,
+55
+]
+],
+"target": [
+"bus"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2250
+]
+},
+"86": {
+"file": "direct_attributes__sa_29509.json",
+"bbox_xywh": [
+[
+2067,
+1002,
+10,
+19
+]
+],
+"target": [
+"trash can"
+],
+"category": "direct_attributes",
+"img_wh": [
+2264,
+1500
+]
+},
+"87": {
+"file": "direct_attributes__sa_41908.json",
+"bbox_xywh": [
+[
+1967,
+1225,
+15,
+20
+]
+],
+"target": [
+"guard's glove"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"88": {
+"file": "direct_attributes__sa_7429.json",
+"bbox_xywh": [
+[
+909,
+416,
+178,
+55
+]
+],
+"target": [
+"comb"
+],
+"category": "direct_attributes",
+"img_wh": [
+2254,
+1500
+]
+},
+"89": {
+"file": "direct_attributes__sa_55332.json",
+"bbox_xywh": [
+[
+223,
+2057,
+51,
+45
+]
+],
+"target": [
+"electric rickshaw"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2250
+]
+},
+"90": {
+"file": "direct_attributes__sa_17108.json",
+"bbox_xywh": [
+[
+1045,
+1043,
+87,
+116
+]
+],
+"target": [
+"truck"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"91": {
+"file": "direct_attributes__sa_4203.json",
+"bbox_xywh": [
+[
+175,
+473,
+92,
+76
+]
+],
+"target": [
+"chair"
+],
+"category": "direct_attributes",
+"img_wh": [
+3000,
+1500
+]
+},
+"92": {
+"file": "direct_attributes__sa_16825.json",
+"bbox_xywh": [
+[
+182,
+1295,
+26,
+69
+]
+],
+"target": [
+"messenger bag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2225,
+1500
+]
+},
+"93": {
+"file": "direct_attributes__sa_42585.json",
+"bbox_xywh": [
+[
+926,
+1285,
+23,
+29
+]
+],
+"target": [
+"helmet"
+],
+"category": "direct_attributes",
+"img_wh": [
+2667,
+1500
+]
+},
+"94": {
+"file": "direct_attributes__sa_9877.json",
+"bbox_xywh": [
+[
+2137,
+994,
+57,
+72
+]
+],
+"target": [
+"backpack"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"95": {
+"file": "direct_attributes__sa_11405.json",
+"bbox_xywh": [
+[
+1415,
+1045,
+39,
+15
+]
+],
+"target": [
+"watchband"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2000
+]
+},
+"96": {
+"file": "direct_attributes__sa_66471.json",
+"bbox_xywh": [
+[
+1037,
+757,
+12,
+11
+]
+],
+"target": [
+"bottle cap"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"97": {
+"file": "direct_attributes__sa_11290.json",
+"bbox_xywh": [
+[
+1973,
+1232,
+59,
+37
+]
+],
+"target": [
+"umbrella"
+],
+"category": "direct_attributes",
+"img_wh": [
+2241,
+1500
+]
+},
+"98": {
+"file": "direct_attributes__sa_5281.json",
+"bbox_xywh": [
+[
+1952,
+1145,
+64,
+83
+]
+],
+"target": [
+"flag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"99": {
+"file": "direct_attributes__sa_59664.json",
+"bbox_xywh": [
+[
+292,
+901,
+26,
+17
+]
+],
+"target": [
+"dog"
+],
+"category": "direct_attributes",
+"img_wh": [
+2419,
+1500
+]
+},
+"100": {
+"file": "direct_attributes__sa_38669.json",
+"bbox_xywh": [
+[
+3225,
+925,
+36,
+84
+]
+],
+"target": [
+"woman's handbag"
+],
+"category": "direct_attributes",
+"img_wh": [
+3299,
+1500
+]
+},
+"101": {
+"file": "direct_attributes__sa_27986.json",
+"bbox_xywh": [
+[
+2055,
+1038,
+25,
+23
+]
+],
+"target": [
+"life buoy"
+],
+"category": "direct_attributes",
+"img_wh": [
+3267,
+1500
+]
+},
+"102": {
+"file": "direct_attributes__sa_86882.json",
+"bbox_xywh": [
+[
+1015,
+1095,
+50,
+48
+]
+],
+"target": [
+"mailbox"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"103": {
+"file": "direct_attributes__sa_70112.json",
+"bbox_xywh": [
+[
+587,
+1305,
+68,
+56
+]
+],
+"target": [
+"lock"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2001
+]
+},
+"104": {
+"file": "direct_attributes__sa_7668.json",
+"bbox_xywh": [
+[
+1958,
+405,
+97,
+58
+]
+],
+"target": [
+"tent"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"105": {
+"file": "direct_attributes__sa_7609.json",
+"bbox_xywh": [
+[
+1348,
+789,
+22,
+17
+]
+],
+"target": [
+"bottle cap"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"106": {
+"file": "direct_attributes__sa_11370.json",
+"bbox_xywh": [
+[
+980,
+613,
+12,
+43
+]
+],
+"target": [
+"earring"
+],
+"category": "direct_attributes",
+"img_wh": [
+1500,
+2250
+]
+},
+"107": {
+"file": "direct_attributes__sa_1244.json",
+"bbox_xywh": [
+[
+1929,
+811,
+105,
+52
+]
+],
+"target": [
+"apples"
+],
+"category": "direct_attributes",
+"img_wh": [
+2460,
+1500
+]
+},
+"108": {
+"file": "direct_attributes__sa_51837.json",
+"bbox_xywh": [
+[
+117,
+723,
+42,
+44
+]
+],
+"target": [
+"swim ring"
+],
+"category": "direct_attributes",
+"img_wh": [
+2251,
+1500
+]
+},
+"109": {
+"file": "direct_attributes__sa_58805.json",
+"bbox_xywh": [
+[
+1872,
+1287,
+62,
+49
+]
+],
+"target": [
+"tablecloth"
+],
+"category": "direct_attributes",
+"img_wh": [
+2249,
+1500
+]
+},
+"110": {
+"file": "direct_attributes__sa_31451.json",
+"bbox_xywh": [
+[
+888,
+1363,
+18,
+12
+]
+],
+"target": [
+"hat"
+],
+"category": "direct_attributes",
+"img_wh": [
+2258,
+1500
+]
+},
+"111": {
+"file": "direct_attributes__sa_10885.json",
+"bbox_xywh": [
+[
+317,
+493,
+40,
+110
+]
+],
+"target": [
+"flag"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"112": {
+"file": "direct_attributes__sa_7683.json",
+"bbox_xywh": [
+[
+1809,
+1219,
+176,
+63
+]
+],
+"target": [
+"bench"
+],
+"category": "direct_attributes",
+"img_wh": [
+2250,
+1500
+]
+},
+"113": {
+"file": "direct_attributes__sa_9957.json",
+"bbox_xywh": [
+[
+2303,
+422,
+138,
+121
+]
+],
+"target": [
+"plastic bucket"
+],
+"category": "direct_attributes",
+"img_wh": [
+2667,
+1500
+]
+},
+"114": {
+"file": "direct_attributes__sa_10052.json",
+"bbox_xywh": [
+[
+2583,
+1227,
+94,
+58
+]
+],
+"target": [
+"plastic basin"
+],
+"category": "direct_attributes",
+"img_wh": [
+3302,
+1500
+]
+},
+"115": {
+"file": "relative_position__sa_69962.json",
+"bbox_xywh": [
+[
+1478,
+386,
+63,
+121
+],
+[
+1778,
+323,
+150,
+135
+]
+],
+"target": [
+"hand lamp",
+"telephone"
+],
+"category": "relative_position",
+"img_wh": [
+2249,
+1500
+]
+},
+"116": {
+"file": "relative_position__sa_19421.json",
+"bbox_xywh": [
+[
+1353,
+1069,
+24,
+18
+],
+[
+1621,
+1080,
+90,
+37
+]
+],
+"target": [
+"red car",
+"police car"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"117": {
+"file": "relative_position__sa_7228.json",
+"bbox_xywh": [
+[
+136,
+835,
+91,
+80
+]
+],
+"target": [
+"drum"
+],
+"category": "relative_position",
+"img_wh": [
+2259,
+1500
+]
+},
+"118": {
+"file": "relative_position__sa_6183.json",
+"bbox_xywh": [
+[
+1455,
+1302,
+117,
+77
+],
+[
+684,
+945,
+150,
+110
+]
+],
+"target": [
+"dog",
+"motorcycle"
+],
+"category": "relative_position",
+"img_wh": [
+2248,
+1500
+]
+},
+"119": {
+"file": "relative_position__sa_41869.json",
+"bbox_xywh": [
+[
+1396,
+879,
+23,
+45
+]
+],
+"target": [
+"cyclist"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"120": {
+"file": "relative_position__sa_79349.json",
+"bbox_xywh": [
+[
+652,
+855,
+31,
+34
+],
+[
+410,
+840,
+28,
+42
+]
+],
+"target": [
+"baby stroller",
+"person in orange"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"121": {
+"file": "relative_position__sa_4137.json",
+"bbox_xywh": [
+[
+1922,
+1011,
+64,
+77
+],
+[
+1035,
+692,
+71,
+62
+]
+],
+"target": [
+"red backpack",
+"clock"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"122": {
+"file": "relative_position__sa_28639.json",
+"bbox_xywh": [
+[
+942,
+660,
+36,
+72
+],
+[
+921,
+493,
+63,
+48
+]
+],
+"target": [
+"bell",
+"clock"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2254
+]
+},
+"123": {
+"file": "relative_position__sa_5593.json",
+"bbox_xywh": [
+[
+1347,
+1303,
+46,
+129
+],
+[
+164,
+1199,
+103,
+44
+]
+],
+"target": [
+"orange luggage",
+"purple umbrella"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"124": {
+"file": "relative_position__sa_31586.json",
+"bbox_xywh": [
+[
+641,
+901,
+21,
+32
+]
+],
+"target": [
+"dog"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"125": {
+"file": "relative_position__sa_52228.json",
+"bbox_xywh": [
+[
+1484,
+57,
+208,
+125
+],
+[
+1515,
+254,
+47,
+96
+]
+],
+"target": [
+"shark doll",
+"banana doll"
+],
+"category": "relative_position",
+"img_wh": [
+2155,
+1500
+]
+},
+"126": {
+"file": "relative_position__sa_61121.json",
+"bbox_xywh": [
+[
+1268,
+929,
+35,
+37
+],
+[
+1529,
+935,
+32,
+35
+]
+],
+"target": [
+"baby carriage",
+"trash can"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"127": {
+"file": "relative_position__sa_53509.json",
+"bbox_xywh": [
+[
+2625,
+1002,
+192,
+76
+],
+[
+2388,
+835,
+80,
+46
+]
+],
+"target": [
+"seesaw",
+"red vehicle"
+],
+"category": "relative_position",
+"img_wh": [
+2933,
+1500
+]
+},
+"128": {
+"file": "relative_position__sa_10313.json",
+"bbox_xywh": [
+[
+1772,
+1152,
+144,
+100
+],
+[
+1479,
+984,
+42,
+103
+]
+],
+"target": [
+"umbrella",
+"traffic light"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"129": {
+"file": "relative_position__sa_23098.json",
+"bbox_xywh": [
+[
+1040,
+971,
+28,
+41
+],
+[
+1974,
+1002,
+21,
+24
+]
+],
+"target": [
+"cyclist",
+"woman's handbag"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"130": {
+"file": "relative_position__sa_7826.json",
+"bbox_xywh": [
+[
+124,
+960,
+20,
+24
+],
+[
+648,
+1262,
+170,
+84
+]
+],
+"target": [
+"wristband",
+"dog"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2148
+]
+},
+"131": {
+"file": "relative_position__sa_25747.json",
+"bbox_xywh": [
+[
+1863,
+797,
+23,
+31
+]
+],
+"target": [
+"dog"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"132": {
+"file": "relative_position__sa_40188.json",
+"bbox_xywh": [
+[
+1344,
+942,
+19,
+20
+],
+[
+763,
+766,
+20,
+59
+]
+],
+"target": [
+"soccer ball",
+"water dispenser"
+],
+"category": "relative_position",
+"img_wh": [
+2258,
+1500
+]
+},
+"133": {
+"file": "relative_position__sa_3194.json",
+"bbox_xywh": [
+[
+875,
+1231,
+161,
+112
+],
+[
+1723,
+916,
+97,
+97
+]
+],
+"target": [
+"dog",
+"scooter"
+],
+"category": "relative_position",
+"img_wh": [
+2247,
+1500
+]
+},
+"134": {
+"file": "relative_position__sa_5156.json",
+"bbox_xywh": [
+[
+1312,
+823,
+50,
+73
+],
+[
+1443,
+837,
+45,
+54
+]
+],
+"target": [
+"trash can",
+"black chair"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2250
+]
+},
+"135": {
+"file": "relative_position__sa_69634.json",
+"bbox_xywh": [
+[
+308,
+381,
+22,
+33
+],
+[
+208,
+400,
+23,
+50
+]
+],
+"target": [
+"person in blue",
+"person with white trousers"
+],
+"category": "relative_position",
+"img_wh": [
+2000,
+1500
+]
+},
+"136": {
+"file": "relative_position__sa_24031.json",
+"bbox_xywh": [
+[
+1850,
+702,
+19,
+35
+]
+],
+"target": [
+"dog"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"137": {
+"file": "relative_position__sa_80084.json",
+"bbox_xywh": [
+[
+578,
+1001,
+95,
+96
+]
+],
+"target": [
+"blue bench"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"138": {
+"file": "relative_position__sa_3796.json",
+"bbox_xywh": [
+[
+847,
+1051,
+59,
+88
+],
+[
+239,
+787,
+67,
+72
+]
+],
+"target": [
+"dog",
+"bicycle"
+],
+"category": "relative_position",
+"img_wh": [
+2247,
+1500
+]
+},
+"139": {
+"file": "relative_position__sa_23264.json",
+"bbox_xywh": [
+[
+1429,
+688,
+83,
+35
+],
+[
+1193,
+717,
+80,
+30
+]
+],
+"target": [
+"blue truck",
+"white vehicle"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"140": {
+"file": "relative_position__sa_56362.json",
+"bbox_xywh": [
+[
+254,
+2150,
+70,
+92
+],
+[
+193,
+2140,
+27,
+88
+]
+],
+"target": [
+"bucket",
+"plunger"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2250
+]
+},
+"141": {
+"file": "relative_position__sa_64554.json",
+"bbox_xywh": [
+[
+1209,
+1053,
+28,
+83
+],
+[
+35,
+1078,
+21,
+55
+]
+],
+"target": [
+"white statue",
+"green statue"
+],
+"category": "relative_position",
+"img_wh": [
+2265,
+1500
+]
+},
+"142": {
+"file": "relative_position__sa_31038.json",
+"bbox_xywh": [
+[
+366,
+248,
+26,
+61
+]
+],
+"target": [
+"man with green shorts"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"143": {
+"file": "relative_position__sa_30441.json",
+"bbox_xywh": [
+[
+26,
+1355,
+39,
+121
+]
+],
+"target": [
+"man with yellow cap"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2250
+]
+},
+"144": {
+"file": "relative_position__sa_6887.json",
+"bbox_xywh": [
+[
+629,
+962,
+38,
+50
+],
+[
+1465,
+872,
+113,
+81
+]
+],
+"target": [
+"green handbag",
+"blue umbrella"
+],
+"category": "relative_position",
+"img_wh": [
+2246,
+1500
+]
+},
+"145": {
+"file": "relative_position__sa_59351.json",
+"bbox_xywh": [
+[
+1518,
+1015,
+70,
+70
+],
+[
+1676,
+1047,
+52,
+47
+]
+],
+"target": [
+"shopping cart",
+"dog"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"146": {
+"file": "relative_position__sa_62287.json",
+"bbox_xywh": [
+[
+339,
+1062,
+147,
+219
+],
+[
+776,
+890,
+35,
+51
+]
+],
+"target": [
+"towel",
+"switch"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2250
+]
+},
+"147": {
+"file": "relative_position__sa_34291.json",
+"bbox_xywh": [
+[
+83,
+89,
+88,
+40
+],
+[
+631,
+16,
+90,
+38
+]
+],
+"target": [
+"silver vehicle",
+"red vehicle"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"148": {
+"file": "relative_position__sa_31784.json",
+"bbox_xywh": [
+[
+1487,
+939,
+125,
+271
+]
+],
+"target": [
+"shovel"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"149": {
+"file": "relative_position__sa_3053.json",
+"bbox_xywh": [
+[
+1065,
+1169,
+71,
+119
+],
+[
+517,
+1158,
+96,
+93
+]
+],
+"target": [
+"yellow trash can",
+"motorcycle"
+],
+"category": "relative_position",
+"img_wh": [
+2230,
+1500
+]
+},
+"150": {
+"file": "relative_position__sa_36787.json",
+"bbox_xywh": [
+[
+20,
+760,
+68,
+117
+]
+],
+"target": [
+"suitcase"
+],
+"category": "relative_position",
+"img_wh": [
+2241,
+1500
+]
+},
+"151": {
+"file": "relative_position__sa_25678.json",
+"bbox_xywh": [
+[
+1456,
+983,
+17,
+24
+]
+],
+"target": [
+"red chair"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"152": {
+"file": "relative_position__sa_51681.json",
+"bbox_xywh": [
+[
+636,
+619,
+75,
+91
+],
+[
+734,
+656,
+95,
+42
+]
+],
+"target": [
+"faucet",
+"bowl"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"153": {
+"file": "relative_position__sa_65804.json",
+"bbox_xywh": [
+[
+2638,
+618,
+33,
+18
+],
+[
+114,
+736,
+54,
+22
+]
+],
+"target": [
+"white truck",
+"red truck"
+],
+"category": "relative_position",
+"img_wh": [
+4755,
+1500
+]
+},
+"155": {
+"file": "relative_position__sa_64142.json",
+"bbox_xywh": [
+[
+194,
+700,
+25,
+40
+]
+],
+"target": [
+"motorcyclist"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"156": {
+"file": "relative_position__sa_24971.json",
+"bbox_xywh": [
+[
+451,
+1180,
+27,
+20
+],
+[
+313,
+1189,
+10,
+15
+]
+],
+"target": [
+"baby carriage",
+"cone"
+],
+"category": "relative_position",
+"img_wh": [
+2247,
+1500
+]
+},
+"157": {
+"file": "relative_position__sa_7626.json",
+"bbox_xywh": [
+[
+2970,
+869,
+71,
+116
+],
+[
+2515,
+1021,
+19,
+24
+]
+],
+"target": [
+"sky wheel",
+"person on the horse"
+],
+"category": "relative_position",
+"img_wh": [
+3143,
+1304
+]
+},
+"158": {
+"file": "relative_position__sa_58331.json",
+"bbox_xywh": [
+[
+2069,
+1127,
+44,
+83
+],
+[
+1701,
+1136,
+70,
+161
+]
+],
+"target": [
+"pillar box",
+"man with the cane"
+],
+"category": "relative_position",
+"img_wh": [
+2245,
+1500
+]
+},
+"159": {
+"file": "relative_position__sa_57960.json",
+"bbox_xywh": [
+[
+1324,
+1416,
+32,
+40
+]
+],
+"target": [
+"motorcycle"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2250
+]
+},
+"160": {
+"file": "relative_position__sa_83235.json",
+"bbox_xywh": [
+[
+2012,
+909,
+62,
+47
+]
+],
+"target": [
+"blue luggage"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"161": {
+"file": "relative_position__sa_23575.json",
+"bbox_xywh": [
+[
+675,
+959,
+50,
+28
+],
+[
+837,
+954,
+39,
+51
+]
+],
+"target": [
+"small red car",
+"baby carriage"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"162": {
+"file": "relative_position__sa_24464.json",
+"bbox_xywh": [
+[
+1151,
+1305,
+28,
+29
+],
+[
+1938,
+1275,
+26,
+35
+]
+],
+"target": [
+"woman with a backpack",
+"person with a beanie"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"163": {
+"file": "relative_position__sa_4953.json",
+"bbox_xywh": [
+[
+1195,
+717,
+33,
+73
+],
+[
+1244,
+746,
+29,
+82
+]
+],
+"target": [
+"kid with black shirt",
+"kid with blue shirt"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"164": {
+"file": "relative_position__sa_65606.json",
+"bbox_xywh": [
+[
+824,
+1208,
+32,
+26
+]
+],
+"target": [
+"yellow car"
+],
+"category": "relative_position",
+"img_wh": [
+3371,
+1448
+]
+},
+"165": {
+"file": "relative_position__sa_87051.json",
+"bbox_xywh": [
+[
+46,
+1039,
+55,
+45
+]
+],
+"target": [
+"green bucket"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"166": {
+"file": "relative_position__sa_45802.json",
+"bbox_xywh": [
+[
+39,
+967,
+23,
+53
+],
+[
+82,
+976,
+62,
+38
+]
+],
+"target": [
+"blue bottle",
+"carton"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"167": {
+"file": "relative_position__sa_23298.json",
+"bbox_xywh": [
+[
+169,
+1048,
+26,
+27
+]
+],
+"target": [
+"wheelchair"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"168": {
+"file": "relative_position__sa_69550.json",
+"bbox_xywh": [
+[
+624,
+1229,
+15,
+21
+],
+[
+569,
+1206,
+28,
+47
+]
+],
+"target": [
+"dog",
+"blue bicycle"
+],
+"category": "relative_position",
+"img_wh": [
+1500,
+2250
+]
+},
+"169": {
+"file": "relative_position__sa_61594.json",
+"bbox_xywh": [
+[
+1259,
+751,
+90,
+15
+],
+[
+1445,
+734,
+36,
+70
+]
+],
+"target": [
+"keyboard",
+"guitar"
+],
+"category": "relative_position",
+"img_wh": [
+2254,
+1500
+]
+},
+"170": {
+"file": "relative_position__sa_5613.json",
+"bbox_xywh": [
+[
+2136,
+1099,
+76,
+51
+]
+],
+"target": [
+"dog"
+],
+"category": "relative_position",
+"img_wh": [
+2248,
+1500
+]
+},
+"171": {
+"file": "relative_position__sa_40977.json",
+"bbox_xywh": [
+[
+627,
+707,
+41,
+18
+],
+[
+989,
+806,
+23,
+27
+]
+],
+"target": [
+"vehicle",
+"blue umbrella"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"172": {
+"file": "relative_position__sa_79958.json",
+"bbox_xywh": [
+[
+1112,
+686,
+21,
+47
+],
+[
+1345,
+831,
+65,
+31
+]
+],
+"target": [
+"steel ladder",
+"wagon"
+],
+"category": "relative_position",
+"img_wh": [
+2543,
+1500
+]
+},
+"173": {
+"file": "relative_position__sa_5465.json",
+"bbox_xywh": [
+[
+1909,
+610,
+99,
+33
+]
+],
+"target": [
+"red vehicle"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"174": {
+"file": "relative_position__sa_77731.json",
+"bbox_xywh": [
+[
+1107,
+693,
+282,
+149
+],
+[
+401,
+738,
+30,
+35
+]
+],
+"target": [
+"slide",
+"life buoy"
+],
+"category": "relative_position",
+"img_wh": [
+2000,
+1500
+]
+},
+"175": {
+"file": "relative_position__sa_29022.json",
+"bbox_xywh": [
+[
+634,
+606,
+38,
+31
+],
+[
+1746,
+786,
+69,
+48
+]
+],
+"target": [
+"green surfboard",
+"purple umbrella"
+],
+"category": "relative_position",
+"img_wh": [
+2251,
+1500
+]
+},
+"176": {
+"file": "relative_position__sa_71151.json",
+"bbox_xywh": [
+[
+675,
+723,
+62,
+227
+],
+[
+728,
+760,
+118,
+215
+]
+],
+"target": [
+"broom",
+"folded chair"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"177": {
+"file": "relative_position__sa_49792.json",
+"bbox_xywh": [
+[
+1054,
+1004,
+15,
+15
+]
+],
+"target": [
+"soccer ball"
+],
+"category": "relative_position",
+"img_wh": [
+2667,
+1500
+]
+},
+"178": {
+"file": "relative_position__sa_64257.json",
+"bbox_xywh": [
+[
+678,
+870,
+32,
+42
+],
+[
+1819,
+868,
+44,
+26
+]
+],
+"target": [
+"cyclist",
+"baby carriage"
+],
+"category": "relative_position",
+"img_wh": [
+2622,
+1500
+]
+},
+"179": {
+"file": "relative_position__sa_86732.json",
+"bbox_xywh": [
+[
+1904,
+906,
+46,
+54
+],
+[
+882,
+899,
+22,
+62
+]
+],
+"target": [
+"bucket",
+"cyclist"
+],
+"category": "relative_position",
+"img_wh": [
+2666,
+1500
+]
+},
+"180": {
+"file": "relative_position__sa_34785.json",
+"bbox_xywh": [
+[
+904,
+1165,
+45,
+46
+],
+[
+1014,
+1195,
+23,
+51
+]
+],
+"target": [
+"yellow van",
+"telephone booth"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"181": {
+"file": "relative_position__sa_46221.json",
+"bbox_xywh": [
+[
+1593,
+759,
+24,
+18
+],
+[
+1558,
+714,
+21,
+23
+]
+],
+"target": [
+"red balloon",
+"white balloon"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"182": {
+"file": "relative_position__sa_6531.json",
+"bbox_xywh": [
+[
+1391,
+749,
+58,
+50
+],
+[
+1463,
+712,
+74,
+39
+]
+],
+"target": [
+"black vehicle",
+"silver vehicle"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"183": {
+"file": "relative_position__sa_3222.json",
+"bbox_xywh": [
+[
+297,
+885,
+41,
+87
+]
+],
+"target": [
+"water bottle"
+],
+"category": "relative_position",
+"img_wh": [
+2000,
+1500
+]
+},
+"184": {
+"file": "relative_position__sa_33280.json",
+"bbox_xywh": [
+[
+3535,
+763,
+62,
+114
+],
+[
+487,
+763,
+46,
+82
+]
+],
+"target": [
+"scooter",
+"cyclist"
+],
+"category": "relative_position",
+"img_wh": [
+3976,
+1500
+]
+},
+"185": {
+"file": "relative_position__sa_53377.json",
+"bbox_xywh": [
+[
+1417,
+820,
+23,
+22
+],
+[
+1510,
+666,
+66,
+176
+]
+],
+"target": [
+"volleyball",
+"man with white cap"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"186": {
+"file": "relative_position__sa_7621.json",
+"bbox_xywh": [
+[
+702,
+387,
+71,
+101
+],
+[
+1457,
+409,
+86,
+60
+]
+],
+"target": [
+"blue mask",
+"black mask"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"187": {
+"file": "relative_position__sa_42676.json",
+"bbox_xywh": [
+[
+932,
+802,
+23,
+197
+],
+[
+1688,
+888,
+49,
+31
+]
+],
+"target": [
+"street lamp",
+"blue van"
+],
+"category": "relative_position",
+"img_wh": [
+2250,
+1500
+]
+},
+"188": {
+"file": "relative_position__sa_40555.json",
+"bbox_xywh": [
+[
+1166,
+1060,
+33,
+31
+],
+[
+1227,
+986,
+31,
+28
+]
+],
+"target": [
+"yellow umbrella",
+"pink umbrella"
+],
+"category": "relative_position",
+"img_wh": [
+2643,
+1500
+]
+},
+"189": {
+"file": "relative_position__sa_57152.json",
+"bbox_xywh": [
+[
+671,
+978,
+20,
+25
+],
+[
+570,
+980,
+26,
+29
+]
+],
+"target": [
+"red stool",
+"red suitcase"
+],
+"category": "relative_position",
+"img_wh": [
+2394,
+1500
+]
+},
+"190": {
+"file": "relative_position__sa_78272.json",
+"bbox_xywh": [
+[
+1901,
+1187,
+92,
+110
+]
+],
+"target": [
+"white chair"
+],
+"category": "relative_position",
+"img_wh": [
+2436,
+1500
+]
+},
+"8": {
+"file": "direct_attributes__sa_44097.json",
+"bbox_xywh": [
+[
+2029,
+1196,
+45,
+45
+]
+],
+"target": [
+"plastic stool"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2500,
+1500
+]
+},
+"24": {
+"file": "direct_attributes__sa_38155.json",
+"bbox_xywh": [
+[
+221,
+737,
+107,
+40
+]
+],
+"target": [
+"car"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2248,
+1500
+]
+},
+"25": {
+"file": "direct_attributes__sa_28073.json",
+"bbox_xywh": [
+[
+1861,
+953,
+45,
+30
+]
+],
+"target": [
+"bicycle"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2250,
+1500
+]
+},
+"43": {
+"file": "direct_attributes__sa_43391.json",
+"bbox_xywh": [
+[
+314,
+920,
+108,
+50
+]
+],
+"target": [
+"car"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+4031,
+1500
+]
+},
+"49": {
+"file": "direct_attributes__sa_29744.json",
+"bbox_xywh": [
+[
+495,
+842,
+24,
+21
+]
+],
+"target": [
+"plastic stool"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2250,
+1500
+]
+},
+"57": {
+"file": "direct_attributes__sa_30179.json",
+"bbox_xywh": [
+[
+1348,
+1353,
+46,
+41
+]
+],
+"target": [
+"bicycle"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2250,
+1500
+]
+},
+"69": {
+"file": "direct_attributes__sa_10720.json",
+"bbox_xywh": [
+[
+1448,
+343,
+76,
+122
+]
+],
+"target": [
+"oil painting"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2330,
+1500
+]
+},
+"74": {
+"file": "direct_attributes__sa_64897.json",
+"bbox_xywh": [
+[
+308,
+792,
+36,
+28
+]
+],
+"target": [
+"umbrella"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+2254,
+1500
+]
+},
+"76": {
+"file": "direct_attributes__sa_60786.json",
+"bbox_xywh": [
+[
+1103,
+1370,
+23,
+21
+]
+],
+"target": [
+"umbrella"
+],
+"category": "direct_attributes",
+"via": "image",
+"img_wh": [
+1500,
+2241
+]
+},
+"154": {
+"file": "relative_position__sa_62783.json",
+"bbox_xywh": [
+[
+532,
+1033,
+43,
+99
+],
+[
+794,
+1073,
+24,
+57
+]
+],
+"target": [
+"telephone booth",
+"pillar box"
+],
+"category": "relative_position",
+"via": "image",
+"img_wh": [
+2256,
+1500
+]
+}
+}

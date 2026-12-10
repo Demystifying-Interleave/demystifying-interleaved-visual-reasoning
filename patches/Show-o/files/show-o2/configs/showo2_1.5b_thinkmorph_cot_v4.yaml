@@ -1,0 +1,154 @@
+# v4 (2026-11-25) = v3 with the TARGET TAG STRUCTURE unified to ThinkMorph's own
+# (both thoughts wrapped in <think></think>, <answer> right after -- data from
+# convert_thinkmorph_to_showo2.py --target-style thinkmorph). Everything else identical to v3,
+# so v4-vs-v3 isolates the effect of the tag structure.
+wandb:
+  entity: null
+  resume: 'auto'
+
+experiment:
+    project: "showo2-thinkmorph-cot"
+    name: "showo2-1.5b-thinkmorph-cot-v4"
+    output_dir: "${oc.env:LUMM_ROOT}/unified_latent_x/runs/showo2_sft_v4/ckpt"
+    output_dataloader_state_dir: null
+    max_train_examples_t2i: 60000000
+    max_train_examples_mmu: null
+    save_every: 1000
+    generate_every: 1000
+    log_every: 10
+    val_every: 500
+    log_grad_norm_every: 500
+    resume_from_checkpoint: 'latest'
+
+model:
+    vae_model:
+        type: "wan21"
+        pretrained_model_path: "${oc.env:LUMM_ROOT}/models/wan2.1_vae/Wan2.1_VAE.pth"
+
+    showo:
+        model_name: "Showo2"
+        load_from_showo: True
+        pretrained_model_path: "${oc.env:LUMM_ROOT}/models/show-o2-1.5B"
+        llm_model_path: "Qwen/Qwen2.5-1.5B-Instruct"
+        llm_vocab_size: null
+        hidden_size: 1536
+        image_latent_dim: 16
+        image_latent_height: 27
+        image_latent_width: 27
+        hq_image_latent_height: 64
+        hq_image_latent_width: 64
+        mixed_modal_latent_height: 27
+        mixed_modal_latent_width: 27
+        patch_size: 2
+        num_diffusion_layers: 10
+        clip_latent_dim: 1152
+        add_qk_norm: True
+        add_time_embeds: True
+        # Unfreeze everything (incl. the LLM) -- ThinkMorph/Bagel's own SFT recipe
+        # doesn't freeze the LLM or the understanding-side encoder either
+        # (freeze_llm=False, freeze_vit=False in their TRAIN.md); teaching
+        # "when to think / generate / continue" is a language-and-control-flow
+        # behavior change, not just visual-fusion adaptation.
+        frozen_params: null
+        params_not_load: null
+
+    clip:
+        pretrained_model_path: "google/siglip-so400m-patch14-384"
+
+    gradient_checkpointing: True
+
+dataset:
+    samp_probs: null
+    accumulation: 1
+    mixed_loader_mode: "sequential_max_size_cycle"
+    params:
+        train_mixed_modal_shards_path_or_url: ""
+        annotation_path: "${oc.env:LUMM_ROOT}/data/thinkmorph_showo2_v4/train_annotations.json"
+        val_annotation_path: "${oc.env:LUMM_ROOT}/data/thinkmorph_showo2_v4/val_annotations.json"
+        is_clip_encoder: False
+        default_system_prompt: ""
+        add_caption_prompt: True
+        validation_prompts_file: "prompts/t2i_prompts.txt"
+        shuffle_buffer_size: 1000
+        num_workers: 4
+        pin_memory: True
+        persistent_workers: True
+
+    preprocessing:
+        max_seq_length: 1280
+        max_hq_seq_length: 4352
+        # 4096 fits every ThinkMorph example in full (2x731 image tokens + <=~930 text);
+        # 2048 forced the 194-token per-segment truncation diagnosed in
+        # docs/sft_diagnostic_vilau_showo2.md -- never lower this back.
+        max_mixed_modal_seq_length: 4096
+        resolution: 432
+        mixed_modal_resolution: 432
+        hq_resolution: 1024
+        num_t2i_image_tokens: 729
+        num_mmu_image_tokens: 729
+        num_hq_image_tokens: 4096
+        num_mixed_modal_tokens: 729
+        num_video_tokens: 3645
+        latent_height: ${model.showo.image_latent_height}
+        latent_width: ${model.showo.image_latent_width}
+        hq_latent_height: ${model.showo.hq_image_latent_height}
+        hq_latent_width: ${model.showo.hq_image_latent_width}
+        mixed_modal_latent_height: ${model.showo.mixed_modal_latent_height}
+        mixed_modal_latent_width: ${model.showo.mixed_modal_latent_width}
+        min_res: [ 256, 256 ]
+        random_und_or_gen: 0.0
+        max_num_images: 2
+        pad_to_square: True
+
+optimizer:
+    name: adamw
+    params:
+        learning_rate: 0.00002
+        scale_lr: False
+        beta1: 0.9
+        beta2: 0.999
+        weight_decay: 0.0
+        epsilon: 1e-8
+
+lr_scheduler:
+    scheduler: "constant_with_warmup"
+    params:
+        learning_rate: ${optimizer.params.learning_rate}
+        warmup_steps: 250
+
+transport:
+    path_type: "Linear"
+    prediction: "velocity"
+    loss_weight: null
+    train_eps: null
+    sample_eps: null
+    snr_type: "lognorm"
+    sampling_method: "euler"
+    guidance_scale: 5.0
+    num_inference_steps: 50
+    atol: 1e-6
+    rtol: 1e-3
+    reverse: False
+    do_shift: True
+    time_shifting_factor: 3.0
+
+training:
+    # 4xH200 variant (GPUs 4-7 are occupied): steps here count MICRO-batches
+    # (4 gpus x batch 2 = 8 samples each); accum 2 keeps the effective batch at 16.
+    # 15500 micro-steps = 7750 optimizer steps = ~5 epochs over 24.8K examples.
+    gradient_accumulation_steps: 2
+    batch_size: 1
+    batch_size_mmu: 1
+    batch_size_mixed_modal: 2
+    mixed_precision: "bf16"
+    enable_tf32: True
+    seed: 10000
+    max_train_steps: 15500
+    cond_dropout_prob: 0.1
+    label_smoothing: 0.0
+    max_grad_norm: 1.0
+    ntp_coeff: 0.5
+    flow_coeff: 1.0
+    und_max_t0: 1.0
+    # nominal; with 2 samples per micro-batch and >=1 flow target kept, the effective rate is 0.375
+    clean_reasoning_image_prob: 0.5

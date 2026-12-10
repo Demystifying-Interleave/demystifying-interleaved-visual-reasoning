@@ -1,0 +1,679 @@
+{
+ "_doc": "Thinking images generated per item, standard mode, 30 subsets (maze = training-format prompt for ThinkMorph, original for SenseNova). ThinkMorph counted from its eval logs (one denoising progress bar per image, checked against images_generated on 1,739 items); SenseNova from images_generated (cap 8). Built 2026-12-08; SenseNova U1/U1-IL/U1.5 extended subsets still partial.",
+ "ThinkMorph-7B": {
+  "VisPuzzle": {
+   "n": 400,
+   "mean": 0.502,
+   "pct0": 49.8,
+   "pct2": 0.0
+  },
+  "ChartQA_h_bar": {
+   "n": 444,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "ChartQA_v_bar": {
+   "n": 382,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VStarBench": {
+   "n": 191,
+   "mean": 0.979,
+   "pct0": 2.1,
+   "pct2": 0.0
+  },
+  "BLINK_Jigsaw": {
+   "n": 150,
+   "mean": 0.213,
+   "pct0": 78.7,
+   "pct2": 0.0
+  },
+  "MMVP": {
+   "n": 300,
+   "mean": 0.95,
+   "pct0": 5.7,
+   "pct2": 0.3
+  },
+  "BLINK": {
+   "n": 1901,
+   "mean": 0.549,
+   "pct0": 45.7,
+   "pct2": 0.4
+  },
+  "SAT_circular": {
+   "n": 300,
+   "mean": 0.64,
+   "pct0": 36.0,
+   "pct2": 0.0
+  },
+  "CV-Bench-2D": {
+   "n": 1438,
+   "mean": 0.964,
+   "pct0": 3.8,
+   "pct2": 0.1
+  },
+  "CV-Bench-3D": {
+   "n": 1200,
+   "mean": 0.905,
+   "pct0": 9.5,
+   "pct2": 0.0
+  },
+  "VSP_maze": {
+   "n": 600,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "BabyVision": {
+   "n": 388,
+   "mean": 1.003,
+   "pct0": 1.5,
+   "pct2": 1.3
+  },
+  "CountQA": {
+   "n": 1528,
+   "mean": 0.998,
+   "pct0": 0.3,
+   "pct2": 0.1
+  },
+  "EmbSpatial": {
+   "n": 3640,
+   "mean": 0.999,
+   "pct0": 0.1,
+   "pct2": 0.0
+  },
+  "FSC147": {
+   "n": 1190,
+   "mean": 0.997,
+   "pct0": 0.8,
+   "pct2": 0.3
+  },
+  "MIHBench_count": {
+   "n": 800,
+   "mean": 0.703,
+   "pct0": 30.2,
+   "pct2": 0.4
+  },
+  "MMERealWorld_Lite": {
+   "n": 1919,
+   "mean": 0.993,
+   "pct0": 0.9,
+   "pct2": 0.1
+  },
+  "MathVerse_VI": {
+   "n": 788,
+   "mean": 0.943,
+   "pct0": 6.6,
+   "pct2": 0.5
+  },
+  "MultihopSpatial": {
+   "n": 1500,
+   "mean": 1.001,
+   "pct0": 0.0,
+   "pct2": 0.1
+  },
+  "OmniSpatial": {
+   "n": 1533,
+   "mean": 0.988,
+   "pct0": 2.0,
+   "pct2": 0.5
+  },
+  "PixmoCount": {
+   "n": 534,
+   "mean": 0.993,
+   "pct0": 0.7,
+   "pct2": 0.0
+  },
+  "STARE_2d_va": {
+   "n": 306,
+   "mean": 0.974,
+   "pct0": 2.6,
+   "pct2": 0.0
+  },
+  "STARE_3d_va": {
+   "n": 306,
+   "mean": 0.964,
+   "pct0": 3.6,
+   "pct2": 0.0
+  },
+  "STARE_tangram_puzzle": {
+   "n": 532,
+   "mean": 0.69,
+   "pct0": 31.0,
+   "pct2": 0.0
+  },
+  "SpatialMQA": {
+   "n": 1076,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VLMTunnel_circuit": {
+   "n": 450,
+   "mean": 1.002,
+   "pct0": 0.2,
+   "pct2": 0.2
+  },
+  "VLMTunnel_scavenger": {
+   "n": 450,
+   "mean": 1.049,
+   "pct0": 1.1,
+   "pct2": 3.3
+  },
+  "VisuLogic": {
+   "n": 1000,
+   "mean": 0.896,
+   "pct0": 10.6,
+   "pct2": 0.1
+  },
+  "HallusionBench": {
+   "n": 951,
+   "mean": 0.897,
+   "pct0": 10.4,
+   "pct2": 0.1
+  },
+  "MathVerse_TD": {
+   "n": 788,
+   "mean": 0.926,
+   "pct0": 8.0,
+   "pct2": 0.5
+  }
+ },
+ "SenseNova U1-SFT": {
+  "MMVP": {
+   "n": 300,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VStarBench": {
+   "n": 191,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VisPuzzle": {
+   "n": 400,
+   "mean": 1.028,
+   "pct0": 19.0,
+   "pct2": 15.0
+  },
+  "ChartQA_h_bar": {
+   "n": 444,
+   "mean": 0.41,
+   "pct0": 59.7,
+   "pct2": 0.7
+  },
+  "ChartQA_v_bar": {
+   "n": 382,
+   "mean": 0.44,
+   "pct0": 56.5,
+   "pct2": 0.5
+  },
+  "CV-Bench-2D": {
+   "n": 1438,
+   "mean": 0.997,
+   "pct0": 1.4,
+   "pct2": 0.6
+  },
+  "CV-Bench-3D": {
+   "n": 1200,
+   "mean": 1.078,
+   "pct0": 6.5,
+   "pct2": 11.6
+  },
+  "BLINK": {
+   "n": 1901,
+   "mean": 1.172,
+   "pct0": 24.5,
+   "pct2": 29.2
+  },
+  "BLINK_Jigsaw": {
+   "n": 150,
+   "mean": 1.633,
+   "pct0": 6.7,
+   "pct2": 68.7
+  },
+  "SAT_circular": {
+   "n": 300,
+   "mean": 0.793,
+   "pct0": 22.0,
+   "pct2": 1.0
+  },
+  "VSP_maze": {
+   "n": 600,
+   "mean": 0.832,
+   "pct0": 46.2,
+   "pct2": 4.8
+  },
+  "STARE_2d_va": {
+   "n": 306,
+   "mean": 0.288,
+   "pct0": 74.5,
+   "pct2": 0.7
+  },
+  "STARE_3d_va": {
+   "n": 306,
+   "mean": 0.046,
+   "pct0": 95.4,
+   "pct2": 0.0
+  },
+  "STARE_tangram_puzzle": {
+   "n": 532,
+   "mean": 2.026,
+   "pct0": 0.9,
+   "pct2": 30.1
+  },
+  "EmbSpatial": {
+   "n": 3640,
+   "mean": 1.01,
+   "pct0": 0.2,
+   "pct2": 0.7
+  },
+  "MultihopSpatial": {
+   "n": 1500,
+   "mean": 0.972,
+   "pct0": 3.2,
+   "pct2": 0.2
+  },
+  "OmniSpatial": {
+   "n": 1533,
+   "mean": 0.835,
+   "pct0": 27.4,
+   "pct2": 4.0
+  },
+  "SpatialMQA": {
+   "n": 1076,
+   "mean": 0.949,
+   "pct0": 5.1,
+   "pct2": 0.0
+  },
+  "MMERealWorld_Lite": {
+   "n": 1919,
+   "mean": 0.992,
+   "pct0": 5.0,
+   "pct2": 1.3
+  },
+  "HallusionBench": {
+   "n": 951,
+   "mean": 0.948,
+   "pct0": 15.4,
+   "pct2": 6.6
+  },
+  "PixmoCount": {
+   "n": 534,
+   "mean": 1.655,
+   "pct0": 0.2,
+   "pct2": 22.3
+  },
+  "CountQA": {
+   "n": 1528,
+   "mean": 1.737,
+   "pct0": 0.6,
+   "pct2": 27.2
+  },
+  "MIHBench_count": {
+   "n": 800,
+   "mean": 1.314,
+   "pct0": 9.9,
+   "pct2": 41.2
+  },
+  "FSC147": {
+   "n": 1190,
+   "mean": 2.208,
+   "pct0": 3.9,
+   "pct2": 33.3
+  },
+  "VLMTunnel_circuit": {
+   "n": 450,
+   "mean": 0.787,
+   "pct0": 21.3,
+   "pct2": 0.0
+  },
+  "VLMTunnel_scavenger": {
+   "n": 450,
+   "mean": 0.958,
+   "pct0": 4.2,
+   "pct2": 0.0
+  },
+  "BabyVision": {
+   "n": 388,
+   "mean": 1.25,
+   "pct0": 22.9,
+   "pct2": 16.2
+  },
+  "MathVerse_VI": {
+   "n": 788,
+   "mean": 0.995,
+   "pct0": 3.8,
+   "pct2": 1.4
+  },
+  "MathVerse_TD": {
+   "n": 788,
+   "mean": 0.976,
+   "pct0": 2.5,
+   "pct2": 0.1
+  },
+  "VisuLogic": {
+   "n": 1000,
+   "mean": 0.934,
+   "pct0": 33.1,
+   "pct2": 10.5
+  }
+ },
+ "SenseNova U1": {
+  "MMVP": {
+   "n": 300,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VStarBench": {
+   "n": 191,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VisPuzzle": {
+   "n": 400,
+   "mean": 1.042,
+   "pct0": 19.0,
+   "pct2": 14.2
+  },
+  "ChartQA_h_bar": {
+   "n": 444,
+   "mean": 0.412,
+   "pct0": 59.7,
+   "pct2": 0.9
+  },
+  "ChartQA_v_bar": {
+   "n": 382,
+   "mean": 0.442,
+   "pct0": 56.5,
+   "pct2": 0.8
+  },
+  "CV-Bench-2D": {
+   "n": 1438,
+   "mean": 0.993,
+   "pct0": 1.4,
+   "pct2": 0.4
+  },
+  "CV-Bench-3D": {
+   "n": 1200,
+   "mean": 1.064,
+   "pct0": 6.5,
+   "pct2": 10.7
+  },
+  "BLINK": {
+   "n": 1901,
+   "mean": 1.166,
+   "pct0": 24.5,
+   "pct2": 29.1
+  },
+  "BLINK_Jigsaw": {
+   "n": 150,
+   "mean": 1.647,
+   "pct0": 6.7,
+   "pct2": 70.7
+  },
+  "SAT_circular": {
+   "n": 300,
+   "mean": 0.793,
+   "pct0": 22.0,
+   "pct2": 0.7
+  },
+  "VSP_maze": {
+   "n": 600,
+   "mean": 0.75,
+   "pct0": 46.2,
+   "pct2": 3.8
+  },
+  "STARE_2d_va": {
+   "n": 306,
+   "mean": 0.239,
+   "pct0": 76.1,
+   "pct2": 0.0
+  },
+  "STARE_3d_va": {
+   "n": 306,
+   "mean": 0.052,
+   "pct0": 95.4,
+   "pct2": 0.3
+  },
+  "STARE_tangram_puzzle": {
+   "n": 532,
+   "mean": 2.028,
+   "pct0": 0.6,
+   "pct2": 30.5
+  },
+  "EmbSpatial": {
+   "n": 3640,
+   "mean": 1.009,
+   "pct0": 0.2,
+   "pct2": 0.7
+  },
+  "MultihopSpatial": {
+   "n": 1500,
+   "mean": 0.976,
+   "pct0": 3.0,
+   "pct2": 0.3
+  },
+  "OmniSpatial": {
+   "n": 1533,
+   "mean": 0.849,
+   "pct0": 27.3,
+   "pct2": 4.2
+  },
+  "MMERealWorld_Lite": {
+   "n": 450,
+   "mean": 0.984,
+   "pct0": 4.9,
+   "pct2": 0.7
+  }
+ },
+ "SenseNova U1-Interleaved": {
+  "MMVP": {
+   "n": 300,
+   "mean": 1.0,
+   "pct0": 0.0,
+   "pct2": 0.0
+  },
+  "VStarBench": {
+   "n": 191,
+   "mean": 1.005,
+   "pct0": 0.0,
+   "pct2": 0.5
+  },
+  "VisPuzzle": {
+   "n": 400,
+   "mean": 1.27,
+   "pct0": 1.0,
+   "pct2": 17.8
+  },
+  "ChartQA_h_bar": {
+   "n": 444,
+   "mean": 0.198,
+   "pct0": 81.1,
+   "pct2": 0.7
+  },
+  "ChartQA_v_bar": {
+   "n": 382,
+   "mean": 0.209,
+   "pct0": 81.7,
+   "pct2": 1.6
+  },
+  "CV-Bench-2D": {
+   "n": 1438,
+   "mean": 1.009,
+   "pct0": 0.1,
+   "pct2": 0.4
+  },
+  "CV-Bench-3D": {
+   "n": 1200,
+   "mean": 1.066,
+   "pct0": 0.1,
+   "pct2": 6.6
+  },
+  "BLINK": {
+   "n": 1901,
+   "mean": 1.346,
+   "pct0": 12.5,
+   "pct2": 34.4
+  },
+  "BLINK_Jigsaw": {
+   "n": 150,
+   "mean": 1.987,
+   "pct0": 0.0,
+   "pct2": 98.7
+  },
+  "SAT_circular": {
+   "n": 300,
+   "mean": 0.94,
+   "pct0": 11.0,
+   "pct2": 3.7
+  },
+  "VSP_maze": {
+   "n": 600,
+   "mean": 0.892,
+   "pct0": 54.7,
+   "pct2": 8.3
+  },
+  "STARE_2d_va": {
+   "n": 306,
+   "mean": 0.618,
+   "pct0": 47.1,
+   "pct2": 2.9
+  },
+  "STARE_3d_va": {
+   "n": 306,
+   "mean": 0.536,
+   "pct0": 46.4,
+   "pct2": 0.0
+  },
+  "STARE_tangram_puzzle": {
+   "n": 532,
+   "mean": 2.4,
+   "pct0": 0.0,
+   "pct2": 49.4
+  },
+  "EmbSpatial": {
+   "n": 3640,
+   "mean": 1.037,
+   "pct0": 0.0,
+   "pct2": 1.8
+  },
+  "MultihopSpatial": {
+   "n": 1500,
+   "mean": 1.018,
+   "pct0": 0.0,
+   "pct2": 0.7
+  },
+  "OmniSpatial": {
+   "n": 534,
+   "mean": 1.129,
+   "pct0": 2.1,
+   "pct2": 6.6
+  }
+ },
+ "SenseNova U1.5": {
+  "MMVP": {
+   "n": 300,
+   "mean": 0.993,
+   "pct0": 0.7,
+   "pct2": 0.0
+  },
+  "VStarBench": {
+   "n": 191,
+   "mean": 0.969,
+   "pct0": 3.1,
+   "pct2": 0.0
+  },
+  "VisPuzzle": {
+   "n": 400,
+   "mean": 1.07,
+   "pct0": 5.0,
+   "pct2": 9.0
+  },
+  "ChartQA_h_bar": {
+   "n": 444,
+   "mean": 0.529,
+   "pct0": 51.8,
+   "pct2": 1.1
+  },
+  "ChartQA_v_bar": {
+   "n": 382,
+   "mean": 0.576,
+   "pct0": 49.7,
+   "pct2": 1.6
+  },
+  "CV-Bench-2D": {
+   "n": 1438,
+   "mean": 0.946,
+   "pct0": 5.8,
+   "pct2": 0.1
+  },
+  "CV-Bench-3D": {
+   "n": 1200,
+   "mean": 0.773,
+   "pct0": 27.9,
+   "pct2": 3.5
+  },
+  "BLINK": {
+   "n": 1901,
+   "mean": 1.175,
+   "pct0": 28.2,
+   "pct2": 28.0
+  },
+  "BLINK_Jigsaw": {
+   "n": 150,
+   "mean": 2.0,
+   "pct0": 0.0,
+   "pct2": 99.3
+  },
+  "SAT_circular": {
+   "n": 300,
+   "mean": 0.643,
+   "pct0": 36.7,
+   "pct2": 1.0
+  },
+  "VSP_maze": {
+   "n": 600,
+   "mean": 1.71,
+   "pct0": 33.0,
+   "pct2": 28.7
+  },
+  "STARE_2d_va": {
+   "n": 306,
+   "mean": 0.34,
+   "pct0": 82.0,
+   "pct2": 3.6
+  },
+  "STARE_3d_va": {
+   "n": 306,
+   "mean": 0.944,
+   "pct0": 13.1,
+   "pct2": 5.2
+  },
+  "STARE_tangram_puzzle": {
+   "n": 532,
+   "mean": 1.541,
+   "pct0": 7.5,
+   "pct2": 22.0
+  },
+  "EmbSpatial": {
+   "n": 3640,
+   "mean": 1.027,
+   "pct0": 0.1,
+   "pct2": 1.5
+  },
+  "MultihopSpatial": {
+   "n": 647,
+   "mean": 0.91,
+   "pct0": 10.7,
+   "pct2": 1.4
+  }
+ }
+}

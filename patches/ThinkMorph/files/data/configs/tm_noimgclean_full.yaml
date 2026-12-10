@@ -1,0 +1,25 @@
+# unified_latent_x training ablation, FULL data (no held-out split, as the released ThinkMorph-7B):
+#   noimgclean = T6' (T6 rows with t0/t1 rewritten as one pure-text CoT, prep_thinkmorph_train.py noimgclean).
+# Use with LUMM_TM_TRAIN=$LUMM_DATA/thinkmorph_train_full. Transform args as ThinkMorph's released
+# interleaved_reasoning.yaml; num_used_data = parquet files per family (100 rows each; search 6990 -> 70).
+tm_noimgclean:
+  dataset_names:
+  - tm_chart
+  - tm_jigsaw
+  - tm_nav
+  - tm_search
+  image_transform_args:
+    image_stride: 16
+    max_image_size: 1024
+    min_image_size: 512
+  vit_image_transform_args:
+    image_stride: 14
+    max_image_size: 518
+    min_image_size: 224
+  is_mandatory: True
+  num_used_data:
+  - 60
+  - 60
+  - 60
+  - 70
+  weight: 1

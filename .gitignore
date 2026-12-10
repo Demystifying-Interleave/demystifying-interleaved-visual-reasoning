@@ -1,0 +1,56 @@
+# Large data / artifacts — never push
+checkpoints/
+datasets/
+results/
+logs/
+outputs/
+outputs_latent/
+experiments/
+tmp/
+.claude/
+
+# Upstream-only reference repos (clone separately if needed)
+thinkmorph_repo/
+VLMEvalKit/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+
+# Model / checkpoint files (don't accidentally push weights)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Logs / cache
+*.log
+.cache/
+
+# Local scratch
+*.tmp
+*.bak
+
+# Training data / converted datasets (12 GB, server-side artifacts)
+data/
+
+# code directories that the data/ and datasets/ patterns above would hide (2026-11-22: these were never committed)
+!patches/**/datasets/
+!patches/**/data/
+!scripts/data/
+scripts/data/__pycache__/

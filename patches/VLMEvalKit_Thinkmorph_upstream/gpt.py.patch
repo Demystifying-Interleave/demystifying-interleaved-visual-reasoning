@@ -1,0 +1,8 @@
+108c108
+<                 assert isinstance(key, str) and key.startswith('sk-'), (
+---
+>                 assert isinstance(key, str) and len(key) > 0, (  # [latent-umm] CommonStack keys start with 'ak-'
+160c160
+<         self.logger.info(f'Using API Base: {self.api_base}; API Key: {self.key}')
+---
+>         self.logger.info(f'Using API Base: {self.api_base}; API Key: {str(self.key)[:5]}***')  # [latent-umm] never log the key

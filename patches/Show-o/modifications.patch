@@ -1,0 +1,88 @@
+diff --git a/show-o2/datasets/__init__.py b/show-o2/datasets/__init__.py
+index abc69da..efe8db8 100644
+--- a/show-o2/datasets/__init__.py
++++ b/show-o2/datasets/__init__.py
+@@ -2,4 +2,5 @@ from .mixed_dataloader import MixedDataLoader
+ from .image_text_dataset import create_imagetext_dataloader
+ from .imagenet_dataset import create_imagenet_dataloader
+ from .mmu_dataset import MMUDataset
+-from .vist_dataset import VISTDataset
+\ No newline at end of file
++from .vist_dataset import VISTDataset
++from .thinkmorph_dataset import ThinkMorphCoTDataset
+\ No newline at end of file
+diff --git a/show-o2/datasets/utils.py b/show-o2/datasets/utils.py
+index 3e0c76b..0670595 100644
+--- a/show-o2/datasets/utils.py
++++ b/show-o2/datasets/utils.py
+@@ -156,6 +156,70 @@ def format_interleaved_sequence(image_list, text_token_list, bos_id, eos_id, boi
+     return text_tokens, text_labels, modality_positions, text_mask, image_mask
+ 
+ 
++def format_interleaved_sequence_masked(image_list, text_token_list, text_need_loss_list, image_need_loss_list,
++                                       bos_id, eos_id, boi_id, eoi_id, pad_id, img_pad_id,
++                                       num_image_tokens, max_seq_len, max_num_images):
++    """Sibling of format_interleaved_sequence (kept separate; that one is still used
++    by stage-1/2 pretraining scripts). Same sequence-building logic, but:
++      - text_labels for a text chunk are set to -100 (IGNORE_INDEX) when
++        text_need_loss_list[k] is False, instead of always being the real tokens
++        (VIST-style visual storytelling wants every caption to contribute to the
++        loss; our ThinkMorph-style QA data does not want the question echoed back).
++      - also returns an `image_need_loss` bool tensor, one entry per image slot
++        (padded to max_num_images, aligned with `modality_positions`), consumed by
++        the deterministic-masking patch in train_thinkmorph_cot.py's
++        prepare_latents_and_labels (see PLAN §Show-o2 training).
++    `image_list` must be padded with None so it's positionally aligned 1:1 with
++    `text_token_list` (a text-only trailing segment has no paired image);
++    `image_need_loss_list` has one entry per REAL (non-None) image, in order.
++    """
++    text_tokens = []
++    text_labels = []
++    modality_positions = []
++    image_need_loss = []
++
++    cur_len = 1  # bos token
++    img_idx = 0
++    for txt_token, need_loss, image in zip(text_token_list, text_need_loss_list, image_list):
++        if txt_token is not None:
++            text_tokens.extend(txt_token)
++            if need_loss:
++                text_labels.extend(copy.deepcopy(txt_token))
++            else:
++                text_labels.extend([-100] * len(txt_token))
++            cur_len += len(txt_token)
++
++        if image is not None:
++            text_tokens.extend([boi_id] + [img_pad_id] * num_image_tokens + [eoi_id])
++            text_labels.extend([boi_id] + [img_pad_id] * num_image_tokens + [eoi_id])
++            modality_positions.append((cur_len + 1, num_image_tokens))
++            image_need_loss.append(bool(image_need_loss_list[img_idx]))
++            img_idx += 1
++            cur_len = cur_len + 1 + num_image_tokens + 1
++
++    text_labels = [bos_id] + text_labels + [eos_id]
++    text_tokens = [bos_id] + text_tokens + [eos_id]
++
++    text_labels = text_labels + [-100] * (max_seq_len - len(text_labels))
++    text_tokens = text_tokens + [pad_id] * (max_seq_len - len(text_tokens))
++    text_tokens = torch.tensor(text_tokens)
++    text_labels = torch.tensor(text_labels)
++
++    if len(modality_positions) < max_num_images:
++        modality_positions += [(0, 0) for _ in range(max_num_images - len(modality_positions))]
++        image_need_loss += [False for _ in range(max_num_images - len(image_need_loss))]
++
++    modality_positions = torch.tensor(modality_positions)
++    image_need_loss = torch.tensor(image_need_loss, dtype=torch.bool)
++
++    text_mask = torch.where((text_tokens != img_pad_id) & (text_tokens != pad_id),
++                            torch.ones_like(text_tokens), torch.zeros_like(text_tokens))
++    image_mask = torch.where(text_tokens == img_pad_id,
++                             torch.ones_like(text_tokens), torch.zeros_like(text_tokens))
++
++    return text_tokens, text_labels, modality_positions, text_mask, image_mask, image_need_loss
++
++
+ def resize_crop(image, image_height, image_width):
+     aspect_ratio = image_width / image_height
+     if isinstance(image, torch.Tensor) and image.ndim == 4:

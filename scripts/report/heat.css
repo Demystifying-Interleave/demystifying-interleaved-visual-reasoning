@@ -1,0 +1,17 @@
+/* heat map: one square per cell, fixed heights so the grid never depends on table row metrics */
+.hm { display: grid; column-gap: 4px; row-gap: 4px; align-items: stretch; }
+.hm .rl { display: flex; align-items: center; justify-content: flex-end; padding-right: 14px; font-size: 24px; line-height: 1.2; color: var(--ink); white-space: nowrap; }
+.hm .cl { display: flex; align-items: flex-end; justify-content: center; text-align: center; font-size: 22px; line-height: 1.2; color: var(--ink); padding-bottom: 4px; }
+.hm .cl.v { display: block; writing-mode: vertical-rl; text-orientation: sideways; transform: rotate(180deg); text-align: left; height: 176px; padding: 6px 0 0 0; white-space: nowrap; margin-inline: auto; }
+.hm .cat { font-size: 22px; line-height: 1.2; font-weight: 700; color: var(--blue); text-align: center; border-bottom: 2px solid var(--rule); padding-bottom: 4px; }
+.hm .c { height: 44px; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 22px; font-variant-numeric: tabular-nums; color: var(--ink); background: var(--paper2); }
+.hm .c.ref { background: var(--paper2); font-weight: 700; }
+.hm .c.na { background: transparent; border: 2px dashed var(--rule); color: var(--muted); font-size: 20px; }
+.hm .c.b { font-weight: 700; }
+.hm .gap { margin-left: 12px; }
+.hm .sep { margin-top: 12px; }
+.hmkey { display: flex; align-items: center; gap: 12px; font-size: 22px; color: var(--muted); }
+.hmkey .sw { width: 36px; height: 22px; border-radius: 4px; }
+.hm.s .c { font-size: 20px; letter-spacing: -0.02em; padding: 0; }
+.hm .cl:not(.v) { flex-direction: row; justify-content: center; align-items: flex-end; gap: 0; }
+.hm.t .c { height: 38px; font-size: 20px; } .hm.t .rl { font-size: 22px; }
