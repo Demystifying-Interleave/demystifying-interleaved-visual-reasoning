@@ -45,7 +45,8 @@
       '<span class="klab">' + esc(hi) + '</span>';
   });
 
-  /* ---------- Setup: 6 categories x 30 benchmarks board */
+  /* ---------- Setup: 6 categories x NB benchmarks board */
+  var NB = D.categories.reduce(function (n, c) { return n + c.benches.length; }, 0);
   var setupGrid = $("#setup-bench-grid");
   if (setupGrid) {
     setupGrid.innerHTML = D.categories.map(function (c) {
@@ -57,7 +58,7 @@
     }).join("");
   }
 
-  /* ---------- Pure HTML 30-benchmark CSS-grid heatmap */
+  /* ---------- Pure HTML NB-benchmark CSS-grid heatmap */
   var daggerSet = {};
   (D.daggerBenches || []).forEach(function (b) { daggerSet[b] = true; });
 
@@ -66,7 +67,7 @@
     var scale = opts.scale || 25;
     var lw = opts.lw || 176;
     var useDagger = !!opts.dagger;
-    var cols = lw + "px " + Array(31).join("minmax(0,1fr) ") + "52px";
+    var cols = lw + "px " + Array(NB + 1).join("minmax(0,1fr) ") + "52px";
     var h = ['<div class="hm hm30" style="grid-template-columns:' + cols + '">', '<div></div>'];
 
     // Category header row
@@ -83,7 +84,7 @@
         h.push('<div class="cl v' + (gi && j === 0 ? ' gap' : '') + '">' + esc(nm) + '</div>');
       });
     });
-    h.push('<div class="cl v gap">30 Benchmarks</div>');
+    h.push('<div class="cl v gap">' + NB + ' Benchmarks</div>');
 
     // Data rows
     rows.forEach(function (row) {
@@ -112,16 +113,16 @@
       });
 
       // Mean cell
-      if (got.length < 30) {
+      if (got.length < NB) {
         var subMean = got.length ? (got.reduce(function (a, b) { return a + b; }, 0) / got.length) : 0;
-        var mTip = got.length + " / 30 benchmarks evaluated" + (got.length ? " (mean over " + got.length + ": " + (row.kind === "abs" ? subMean.toFixed(1) + "%" : fmtSigned(subMean, 1) + " pts") + ")" : "");
+        var mTip = got.length + " / " + NB + " benchmarks evaluated" + (got.length ? " (mean over " + got.length + ": " + (row.kind === "abs" ? subMean.toFixed(1) + "%" : fmtSigned(subMean, 1) + " pts") + ")" : "");
         h.push('<div class="c na gap' + sp + '" data-tip="' + esc(mTip) + '">' + got.length + '</div>');
       } else {
-        var m = got.reduce(function (a, b) { return a + b; }, 0) / 30;
+        var m = got.reduce(function (a, b) { return a + b; }, 0) / NB;
         if (row.kind === "abs") {
-          h.push('<div class="c ref b gap' + sp + '" data-tip="' + esc(row.label + " \u00b7 30-benchmark mean: " + m.toFixed(1) + "%") + '">' + m.toFixed(1) + '</div>');
+          h.push('<div class="c ref b gap' + sp + '" data-tip="' + esc(row.label + " \u00b7 " + NB + "-benchmark mean: " + m.toFixed(1) + "%") + '">' + m.toFixed(1) + '</div>');
         } else {
-          h.push('<div class="c b gap' + sp + '" style="' + cellStyle(m, scale) + '" data-tip="' + esc(row.label + " \u00b7 30-benchmark mean: " + fmtSigned(m, 1) + " pts") + '">' + fmtSigned(m, 1) + '</div>');
+          h.push('<div class="c b gap' + sp + '" style="' + cellStyle(m, scale) + '" data-tip="' + esc(row.label + " \u00b7 " + NB + "-benchmark mean: " + fmtSigned(m, 1) + " pts") + '">' + fmtSigned(m, 1) + '</div>');
         }
       }
     });

@@ -111,7 +111,8 @@
   var dcEl = $("#hm-draw");
   if (dcEl && D.drawCount) {
     var DC = D.drawCount, cats = D.categories;
-    var cols = "176px " + Array(31).join("minmax(0,1fr) ");
+    var nb = cats.reduce(function (n, c) { return n + c.benches.length; }, 0);
+    var cols = "176px " + Array(nb + 1).join("minmax(0,1fr) ");
     var h = ['<div class="hm hm30" style="grid-template-columns:' + cols + '"><div></div>'];
     cats.forEach(function (c, gi) { h.push('<div class="cat' + (gi ? " gap" : "") + '" style="grid-column:span ' + c.benches.length + '">' + esc(c.label) + "</div>"); });
     h.push("<div></div>");

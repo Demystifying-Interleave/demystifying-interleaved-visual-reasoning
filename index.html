@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Demystifying Interleaved Visual Reasoning</title>
-  <meta name="description" content="Unified multimodal models that draw an image in the middle of their reasoning rarely depend on it. Evidence from four model families, 30 benchmarks, 17 image replacements and eight controlled retrainings.">
+  <meta name="description" content="Unified multimodal models that draw an image in the middle of their reasoning rarely depend on it. Evidence from four model families, 36 benchmarks, 17 image replacements and controlled retrainings.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
@@ -48,7 +48,7 @@
 <section id="abstract" class="tight">
   <div class="wrap"><div class="prose">
     <h2 class="abs-h">Abstract</h2>
-    <p class="abstract">Unified multimodal models can interleave text with images they generate themselves: midway through a chain of thought the model draws an intermediate &ldquo;thinking image&rdquo;, reads it back and continues reasoning. Fine-tuning BAGEL-7B on interleaved traces (ThinkMorph-7B) raises its mean accuracy on our 30-benchmark suite from 45.9% to 54.2%, and such gains are commonly attributed to the drawn image. Here we test that attribution directly. Across four model families, the format in which the image is fed back&mdash;decoded pixels or raw generation latents&mdash;leaves accuracy unchanged on 29 of 30 benchmarks. Replacing the image with a blank, noise or another item&rsquo;s drawing, while holding the preceding text fixed, changes ThinkMorph&rsquo;s accuracy substantially on only one benchmark, maze navigation, and changes SenseNova-U1&rsquo;s nowhere. Retraining ThinkMorph from BAGEL with the thinking images removed, blacked out or averaged costs 1&ndash;3 points on the 30-benchmark mean, almost entirely on visual simulation. On counting, SenseNova-U1 is 13.6 points less accurate when it draws than when it answers directly. The drawn image therefore helps only when the intermediate state can be rendered and the answer read directly from it; elsewhere, the benefit of interleaved training is largely independent of the image.</p>
+    <p class="abstract">Unified multimodal models can interleave text with images they generate themselves: midway through a chain of thought the model draws an intermediate &ldquo;thinking image&rdquo;, reads it back and continues reasoning. Fine-tuning BAGEL-7B on interleaved traces (ThinkMorph-7B) raises its mean accuracy on our 36-benchmark suite from 44.4% to 51.1%, and such gains are commonly attributed to the drawn image. Here we test that attribution directly. Across four model families, the format in which the image is fed back&mdash;decoded pixels or raw generation latents&mdash;leaves accuracy unchanged on 35 of 36 benchmarks. Replacing the image with a blank, noise or another item&rsquo;s drawing, while holding the preceding text fixed, changes ThinkMorph&rsquo;s accuracy substantially on only one benchmark, maze navigation, and changes SenseNova-U1&rsquo;s nowhere. Retraining ThinkMorph from BAGEL with the thinking images removed, blacked out or averaged costs 1&ndash;3 points on the 36-benchmark mean, almost entirely on visual simulation. On counting, SenseNova-U1 is 8.8 points less accurate when it draws than when it answers directly. The drawn image therefore helps only when the intermediate state can be rendered and the answer read directly from it; elsewhere, the benefit of interleaved training is largely independent of the image.</p>
   </div></div>
 </section>
 
@@ -68,7 +68,7 @@
     <div class="prose">
       <div class="sec-idx">2 &middot; Experimental setup</div>
       <h2>Three ways to use the drawing</h2>
-      <p>We evaluate ThinkMorph-7B; four SenseNova-U1 models (U1, U1-SFT, U1-Interleaved and U1.5, 8B each, which draw without task-specific fine-tuning); and Show-o2-1.5B and VILA-U-7B, which we fine-tuned on ThinkMorph&rsquo;s data. Each model is run in three modes (Fig.&nbsp;1). In <code>standard</code> mode, the default, the generated image is decoded to pixels and encoded again; in ThinkMorph this produces two parallel token streams, ViT tokens for understanding and VAE latents for generation. In <code>latent</code> mode the generation latents are placed back into the context without decoding. In <code>direct</code> mode image generation is disabled and the model answers from the question and the input image. The 30 benchmarks span six categories; significance is assessed with paired exact McNemar tests on the same items.</p>
+      <p>We evaluate ThinkMorph-7B; four SenseNova-U1 models (U1, U1-SFT, U1-Interleaved and U1.5, 8B each, which draw without task-specific fine-tuning); and Show-o2-1.5B and VILA-U-7B, which we fine-tuned on ThinkMorph&rsquo;s data. Each model is run in three modes (Fig.&nbsp;1). In <code>standard</code> mode, the default, the generated image is decoded to pixels and encoded again; in ThinkMorph this produces two parallel token streams, ViT tokens for understanding and VAE latents for generation. In <code>latent</code> mode the generation latents are placed back into the context without decoding. In <code>direct</code> mode image generation is disabled and the model answers from the question and the input image. The 36 benchmarks span six categories; significance is assessed with paired exact McNemar tests on the same items.</p>
     </div>
     <figure class="fig">
       <div class="fig-title"><b>Fig. 1 |</b> One maze, three ways of feeding the drawing back.</div>
@@ -76,7 +76,7 @@
         <source src="assets/vid/modes-av1.mp4" type='video/mp4; codecs="av01.0.08M.08"'>
         <source src="assets/vid/modes.mp4" type="video/mp4">
       </video>
-      <figcaption>ThinkMorph-7B on a 6&times;6 maze. The model writes its reasoning, generates the thinking image over 25 denoising steps and passes it to the language model. Bars give accuracy on all 600 mazes (training-format prompt) in each mode. Removing the ViT stream (<code>latent</code>) costs 51.5 points on the maze but only 0.3 points on average on the other 29 benchmarks.</figcaption>
+      <figcaption>ThinkMorph-7B on a 6&times;6 maze. The model writes its reasoning, generates the thinking image over 25 denoising steps and passes it to the language model. Bars give accuracy on all 600 mazes (training-format prompt) in each mode. Removing the ViT stream (<code>latent</code>) costs 51.5 points on the maze but only 0.1 points on average on the other 35 benchmarks.</figcaption>
     </figure>
     <div class="frame">
       <div class="frame-top"><div class="frame-title">Benchmarks</div></div>
@@ -110,11 +110,11 @@
     <div class="prose">
       <div class="sec-idx">4 &middot; Q1 &middot; Feedback format</div>
       <h2>Decoding the drawing to pixels is unnecessary, except on the maze</h2>
-      <p>If the drawn image carried information that the model needed in pixel form, feeding back raw generation latents should cost accuracy. It does not. For ThinkMorph, <code>latent</code> and <code>standard</code> differ by less than five points on 29 of 30 benchmarks (mean difference &minus;0.3 points excluding the maze); for SenseNova U1-SFT, all 30 benchmarks are within five points (mean &minus;0.7). The single exception is ThinkMorph on the maze, where accuracy falls from 73.3% to 21.8%. We show in &sect;5.4 that this drop arises because <code>latent</code> mode omits the ViT copy of the image, through which ThinkMorph reads the maze drawing; restoring it reduces the gap to &minus;0.7 points.</p>
+      <p>If the drawn image carried information that the model needed in pixel form, feeding back raw generation latents should cost accuracy. It does not. For ThinkMorph, <code>latent</code> and <code>standard</code> differ by less than five points on 35 of 36 benchmarks (mean difference &minus;0.1 points excluding the maze); for SenseNova U1-SFT, 35 of 36 benchmarks are within five points and the remaining one, MMVP, within six (mean &minus;0.8). The single exception is ThinkMorph on the maze, where accuracy falls from 73.3% to 21.8%. We show in &sect;5.4 that this drop arises because <code>latent</code> mode omits the ViT copy of the image, through which ThinkMorph reads the maze drawing; restoring it reduces the gap to &minus;0.7 points.</p>
       <p>The <code>direct</code> rows answer a related question: how much does drawing at all help? For ThinkMorph, the largest gains from drawing are on visual simulation (maze, STARE 3D and tangram). Several large gaps on other benchmarks (marked &dagger;) are format effects: in <code>direct</code> mode ThinkMorph leaves 11&ndash;59% of answers unparseable. SenseNova models are frequently more accurate without drawing, most markedly on counting.</p>
     </div>
     <figure class="fig">
-      <div class="fig-title"><b>Fig. 3 |</b> Accuracy in each inference mode across 30 benchmarks.</div>
+      <div class="fig-title"><b>Fig. 3 |</b> Accuracy in each inference mode across 36 benchmarks.</div>
       <div class="frame">
         <div class="frame-top"><div class="frame-title">a &nbsp;ThinkMorph-7B</div></div>
         <div class="hm-scroll" id="hm-tm"></div>
@@ -138,7 +138,7 @@
     </figure>
     <div class="keyfind">
       <div class="kf-label">Key finding 1</div>
-      <p>Whether the drawing returns as pixels or as generation latents makes no difference to accuracy on 29 of 30 benchmarks, in both ThinkMorph and SenseNova. The one exception is explained by a missing input stream, not by the loss of pixel information.</p>
+      <p>Whether the drawing returns as pixels or as generation latents makes no difference to accuracy on 35 of 36 benchmarks, in both ThinkMorph and SenseNova. The one exception is explained by a missing input stream, not by the loss of pixel information.</p>
     </div>
   </div>
 </section>
@@ -353,7 +353,7 @@
     <div class="prose">
       <div class="sec-idx">7 &middot; Q3 &middot; What interleaved training teaches</div>
       <h2>Most of the training gain survives without the images</h2>
-      <p>To ask what interleaved training contributes beyond the image, we retrained BAGEL-7B with ThinkMorph&rsquo;s recipe (16 accelerators, 8,000 steps), changing one component at a time (Fig.&nbsp;10a). Our reproduction, T1, matches the released ThinkMorph to within 0.2 points on the 30-benchmark mean. Relative to T1, removing the thinking images from the training traces (with or without rewriting the text to remove references to drawing), replacing them with black or task-mean images, or keeping them as inputs without a generation loss reduces the mean by 1.1&ndash;2.9 points (Fig.&nbsp;10b). The losses concentrate on visual simulation&mdash;maze, jigsaw and STARE 3D. ThinkMorph&rsquo;s own text-only recipe (T2), evaluated with its text-only reasoning, loses 2.8 points, the same as removing the images. Training on answers alone costs 7.9 points overall, yet is not worse on the maze and reaches 98.8% on VisPuzzle.</p>
+      <p>To ask what interleaved training contributes beyond the image, we retrained BAGEL-7B with ThinkMorph&rsquo;s recipe (16 accelerators, 8,000 steps), changing one component at a time (Fig.&nbsp;10a). Our reproduction, T1, matches the released ThinkMorph to within 0.4 points on the 36-benchmark mean. Relative to T1, removing the thinking images from the training traces (with or without rewriting the text to remove references to drawing), replacing them with black or task-mean images, or keeping them as inputs without a generation loss reduces the mean by 0.9&ndash;2.6 points (Fig.&nbsp;10b). The losses concentrate on visual simulation&mdash;maze, jigsaw and STARE 3D. ThinkMorph&rsquo;s own text-only recipe (T2), evaluated with its text-only reasoning, loses 2.3 points, about the same as removing the images. Training on answers alone costs 6.9 points overall, yet is not worse on the maze and reaches 98.8% on VisPuzzle.</p>
     </div>
     <figure class="fig">
       <div class="fig-title"><b>Fig. 10 |</b> Controlled retraining from BAGEL-7B.</div>
@@ -431,6 +431,12 @@
               <td>Whether text-only reasoning restores <code>direct</code> without hurting <code>standard</code></td>
             </tr>
             <tr>
+              <td><code>mixtext_nosys</code></td>
+              <td>As <code>mixtext</code>, but the text-only copies carry no system prompt (the interleaved copies keep it)</td>
+              <td>As <code>mixtext</code></td>
+              <td>Whether the shared system prompt is why <code>mixtext</code> stops drawing at test time</td>
+            </tr>
+            <tr>
               <td><code>nomaze</code></td>
               <td>T1 traces without the maze task (Spatial_Navigation, 6,000 items removed; 18,990 remain)</td>
               <td>As T1</td>
@@ -454,7 +460,7 @@
       </div>
       <div class="frame">
         <div class="frame-top">
-          <div class="frame-title">b &nbsp;Difference from the reference on 30 benchmarks</div>
+          <div class="frame-title">b &nbsp;Difference from the reference on 36 benchmarks</div>
           <div class="seg small" id="training-tabs">
             <button class="on" data-tr="standard">Each model&rsquo;s own mode</button>
             <button data-tr="direct">All in direct mode</button>
@@ -544,11 +550,11 @@
       <p>Taken together, these results narrow the conditions under which visual chain-of-thought contributes to accuracy. The image helps when the intermediate state can be rendered and the answer read directly from the rendering, as in maze navigation and visual simulation; there, ThinkMorph reads a correct drawing reliably, and the quality of the drawing limits accuracy. Elsewhere, the answer is largely settled before the image is drawn, the image can be replaced without loss, and models trained without images retain most of the benefit. Drawing can also be detrimental, as SenseNova&rsquo;s counting results show. Claims that unified models &ldquo;reason in images&rdquo; should therefore be supported by interventions on the image itself, not by the accuracy of interleaved models alone.</p>
     </div>
     <div class="summary">
-      <div class="sum-item"><div class="sum-n">1</div><div><b>Feedback format does not matter.</b> Pixels and generation latents give the same accuracy on 29 of 30 benchmarks, provided the image reaches the visual encoder.</div></div>
+      <div class="sum-item"><div class="sum-n">1</div><div><b>Feedback format does not matter.</b> Pixels and generation latents give the same accuracy on 35 of 36 benchmarks, provided the image reaches the visual encoder.</div></div>
       <div class="sum-item"><div class="sum-n">2</div><div><b>The drawing is rarely used.</b> Blanking it changes ThinkMorph&rsquo;s accuracy only on the maze and SenseNova&rsquo;s nowhere; answers are fixed before drawing.</div></div>
       <div class="sum-item"><div class="sum-n">3</div><div><b>It helps in a narrow case.</b> When the answer can be read off the image, ThinkMorph uses a correct drawing; drawing accurately is the bottleneck.</div></div>
-      <div class="sum-item"><div class="sum-n">4</div><div><b>Training gains are largely image-independent.</b> Retraining without the images costs 1&ndash;3 points; text-only training costs 2.8.</div></div>
-      <div class="sum-item warm"><div class="sum-n">5</div><div><b>Drawing can hurt.</b> SenseNova loses 13.6 points on counting and 6.2 on HallusionBench when it draws.</div></div>
+      <div class="sum-item"><div class="sum-n">4</div><div><b>Training gains are largely image-independent.</b> Retraining without the images costs 1&ndash;3 points; text-only training costs 2.3.</div></div>
+      <div class="sum-item warm"><div class="sum-n">5</div><div><b>Drawing can hurt.</b> SenseNova loses 8.8 points on counting and 6.2 on HallusionBench when it draws.</div></div>
     </div>
   </div>
 </section>
