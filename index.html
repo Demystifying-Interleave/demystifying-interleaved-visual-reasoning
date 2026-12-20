@@ -426,15 +426,9 @@
             </tr>
             <tr>
               <td><code>mixtext</code></td>
-              <td>T1 traces, plus every item again as a T2 text-only CoT sample (1:1)</td>
+              <td>T1 traces, plus every item again as a T2 text-only CoT sample (1:1); the text-only copies carry no system prompt, the interleaved copies keep it</td>
               <td>As T1 on the interleaved copies; none on the text-only copies</td>
               <td>Whether text-only reasoning restores <code>direct</code> without hurting <code>standard</code></td>
-            </tr>
-            <tr>
-              <td><code>mixtext_nosys</code></td>
-              <td>As <code>mixtext</code>, but the text-only copies carry no system prompt (the interleaved copies keep it)</td>
-              <td>As <code>mixtext</code></td>
-              <td>Whether the shared system prompt is why <code>mixtext</code> stops drawing at test time</td>
             </tr>
             <tr>
               <td><code>nomaze</code></td>

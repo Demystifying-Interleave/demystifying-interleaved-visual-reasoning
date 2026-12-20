@@ -913,3 +913,9 @@ body.v3 { font: 400 16.5px/1.7 var(--sans); }
   .keyfind p { font-size: 18px; }
   .abstract { font-size: 16.5px !important; }
 }
+
+/* the 6 benchmarks added 2026-12-16 */
+.hm .cl.nw { color: var(--accent); font-weight: 700; }
+.bchip.nw { color: var(--accent); border-color: var(--accent); font-weight: 600; }
+.hm-new { margin: 8px 0 0; font-size: 11.5px; line-height: 1.45; color: var(--muted); }
+.hm-new b { color: var(--accent); }

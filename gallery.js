@@ -116,7 +116,8 @@
     var h = ['<div class="hm hm30" style="grid-template-columns:' + cols + '"><div></div>'];
     cats.forEach(function (c, gi) { h.push('<div class="cat' + (gi ? " gap" : "") + '" style="grid-column:span ' + c.benches.length + '">' + esc(c.label) + "</div>"); });
     h.push("<div></div>");
-    cats.forEach(function (c, gi) { c.benches.forEach(function (b, j) { h.push('<div class="cl v' + (gi && j === 0 ? " gap" : "") + '">' + esc(b[1]) + "</div>"); }); });
+    var NW = window.SITE_NEW || { set: {}, note: "" };
+    cats.forEach(function (c, gi) { c.benches.forEach(function (b, j) { var nw = NW.set[b[0]]; h.push('<div class="cl v' + (gi && j === 0 ? " gap" : "") + (nw ? " nw" : "") + '">' + esc(b[1] + (nw ? " *" : "")) + "</div>"); }); });
     DC.models.forEach(function (m) {
       h.push('<div class="rl">' + esc(m.replace("SenseNova ", "")) + "</div>");
       cats.forEach(function (c, gi) {
@@ -132,6 +133,7 @@
       });
     });
     h.push("</div>");
+    h.push(NW.note);
     dcEl.innerHTML = h.join("");
     var tb = $("#tbl-draw tbody");
     if (tb) tb.innerHTML = DC.summary.map(function (r) {

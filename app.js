@@ -47,15 +47,24 @@
 
   /* ---------- Setup: 6 categories x NB benchmarks board */
   var NB = D.categories.reduce(function (n, c) { return n + c.benches.length; }, 0);
+  // The 6 subsets added 2026-12-16 carry a "*" and the accent colour in every board and heat map
+  var newSet = {};
+  (D.newBenches || []).forEach(function (b) { newSet[b] = true; });
+  var NEW_NOTE = '<p class="hm-new"><b>*</b> Added later (6 benchmarks): perspective taking (ViewSpatial Person, MindCube), ' +
+    'path tracing (TopViewRS Path, m2sv) and multi-view counting (All-Angles Count, VSI Count). ' +
+    'Only these 6 add &ldquo;Think step by step.&rdquo; to the question, in every mode.</p>';
+  window.SITE_NEW = { set: newSet, note: NEW_NOTE };
   var setupGrid = $("#setup-bench-grid");
   if (setupGrid) {
     setupGrid.innerHTML = D.categories.map(function (c) {
       return '<div class="bcat">' +
         '<div class="bcat-hd"><b>' + esc(c.label) + '</b><span>' + c.benches.length + '</span></div>' +
         '<div class="bcat-list">' +
-          c.benches.map(function (b) { return '<span class="bchip">' + esc(b[1]) + '</span>'; }).join("") +
+          c.benches.map(function (b) {
+            return newSet[b[0]] ? '<span class="bchip nw">' + esc(b[1]) + ' *</span>' : '<span class="bchip">' + esc(b[1]) + '</span>';
+          }).join("") +
         '</div></div>';
-    }).join("");
+    }).join("") + (D.newBenches ? '<div style="grid-column:1/-1">' + NEW_NOTE + '</div>' : "");
   }
 
   /* ---------- Pure HTML NB-benchmark CSS-grid heatmap */
@@ -80,8 +89,8 @@
     h.push('<div></div>');
     D.categories.forEach(function (cat, gi) {
       cat.benches.forEach(function (b, j) {
-        var nm = b[1] + (useDagger && daggerSet[b[0]] ? " \u2020" : "");
-        h.push('<div class="cl v' + (gi && j === 0 ? ' gap' : '') + '">' + esc(nm) + '</div>');
+        var nm = b[1] + (useDagger && daggerSet[b[0]] ? " \u2020" : "") + (newSet[b[0]] ? " *" : "");
+        h.push('<div class="cl v' + (gi && j === 0 ? ' gap' : '') + (newSet[b[0]] ? ' nw' : '') + '">' + esc(nm) + '</div>');
       });
     });
     h.push('<div class="cl v gap">' + NB + ' Benchmarks</div>');
@@ -128,6 +137,7 @@
     });
 
     h.push('</div>');
+    if (D.newBenches) h.push(NEW_NOTE);
     el.innerHTML = h.join("");
   }
 
